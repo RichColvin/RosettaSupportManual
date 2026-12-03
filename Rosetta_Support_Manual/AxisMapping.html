@@ -26,7 +26,7 @@
   <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li class="toc-l0"><a href="#Plugs-and-channels-fixed-wiring">Plugs and channels (fixed wiring)</a></li><li class="toc-l0"><a href="#Default-roles">Default roles</a></li><li class="toc-l0"><a href="#Earlier-8-channel-development-boxes">Earlier 8-channel (development) boxes</a></li><li class="toc-l0"><a href="#How-roles-become-LinuxCNC-joints">How roles become LinuxCNC joints</a></li></ul></nav>
   <div class="content">
 
-<p>The Rosetta has up to 10 motor plugs: 6 on the <strong>base box</strong> (channels 00 - 05) and 4 on the optional <strong>expansion box</strong> (channels 06 - 09).  Each plug is wired to one <strong>channel</strong>, a step generator on that box's Mesa 7i92TH card.  The operator chooses which <strong>role</strong> each channel plays - any of the axes X, Z, U, V, W, A, B, C or the spindles Sp0, Sp1 - on the Axis Selection tab of the Settings program.  With both boxes there is one channel for each of the 10 roles.
+<p>The <span class="rosetta">Rosetta</span> has up to 10 motor plugs: 6 on the <strong>base box</strong> (channels 00 - 05) and 4 on the optional <strong>expansion box</strong> (channels 06 - 09).  Each plug is wired to one <strong>channel</strong>, a step generator on that box's Mesa 7i92TH card.  The operator chooses which <strong>role</strong> each channel plays - any of the axes X, Z, U, V, W, A, B, C or the spindles Sp0, Sp1 - on the Axis Selection tab of the Settings program.  With both boxes there is one channel for each of the 10 roles.
 </p>
 <p class="vspace">Channels 06 - 09 are only used when <strong>Expansion Box - Connected</strong> is ticked on the Axis Selection tab (saved as <strong>expansion_box</strong> in RosettaSet_v1.ini).  Without it, those channels are greyed out and any role on them is left out of the configuration.
 </p>
@@ -96,7 +96,7 @@
 <p>An earlier 8-channel box is used as a base box: channels 00 - 05 work, and its other two plugs are not used.  On such a box, channels 06 and 07 now mean the expansion box's first two plugs, so a role saved on 06 or 07 (the old default was Sp0 and Sp1 there) is left out until it is moved to a base channel on the Axis Selection tab.  The rest of a saved assignment is kept as it was.
 </p>
 <h1 id="How-roles-become-LinuxCNC-joints">How roles become LinuxCNC joints</h1>
-<p>Joint numbers are <strong>not fixed</strong> - they are worked out at every launch by Rosetta_Setup/Rosetta_Generate_Local_Ini.py (see <a href="LaunchingRosetta.html">Launching Rosetta</a>):
+<p>Joint numbers are <strong>not fixed</strong> - they are worked out at every launch by Rosetta_Setup/Rosetta_Generate_Local_Ini.py (see <a href="LaunchingRosetta.html">Launching <span class="rosetta">Rosetta</span></a>):
 </p><ul><li>The axis letters in use are numbered 0, 1, 2 ... in the order <strong>X, Z, B, U, V, W, A, C</strong>, skipping any that aren't on a channel in use.  With the default roles and no expansion box that gives X=0, Z=1, B=2, W=3.  With the expansion box connected it gives X=0, Z=1, B=2, U=3, V=4, W=5, A=6, C=7.
 </li><li>A role is only "in use" if its channel is in use - so a role on channels 06 - 09 counts only when the expansion box is connected.
 </li><li>The spindles in use become LinuxCNC spindle 0 and 1, in the order Sp0, Sp1.
@@ -119,13 +119,13 @@
 
 
   </div>
-<!--pager--><nav class="pager" aria-label="Previous and next page"><a class="pager-prev" href="3DPrintableFiles.html"><span>Previous</span>3D Printable Files</a><a class="pager-contents" href="index.html"><span>Support Manual</span>Contents</a><a class="pager-next" href="HardwareBuild.html"><span>Next</span>Hardware Build for the Rosetta</a></nav><!--/pager-->
+<!--pager--><nav class="pager" aria-label="Previous and next page"><a class="pager-prev" href="3DPrintableFiles.html"><span>Previous</span>3D Printable Files</a><a class="pager-contents" href="index.html"><span>Support Manual</span>Contents</a><a class="pager-next" href="HardwareBuild.html"><span>Next</span>Hardware Build for the <span class="rosetta">Rosetta</span></a></nav><!--/pager-->
 </main>
 <footer class="site-footer">
   <p>Links marked <span class="online-eg">↗</span><span class="local-only"> and shown in brown</span> open on the Internet. Without a connection, use another computer or a phone.
      The latest version of this manual is at <a class="online" href="https://rosetta.colvintools.com/Rosetta_Support_Manual/" target="_blank" rel="noopener">https://rosetta.colvintools.com/Rosetta_Support_Manual/</a>.</p>
   <div class="footer-links">
-    <div><a href="../Rosetta_User_Manual/Overview.html">About the Rosetta System</a><br>
+    <div><a href="../Rosetta_User_Manual/Overview.html">About the <span class="rosetta">Rosetta</span> System</a><br>
       <a class="online" href="https://rosetta.colvintools.com/TermsofUse.html" target="_blank" rel="noopener">Terms of Use</a></div>
     <div class="footer-contact">Questions or comments?<br>
       <a href="mailto:ColvinTools@Gmail.com">ColvinTools@Gmail.com</a></div>

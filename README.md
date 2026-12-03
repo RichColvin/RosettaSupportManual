@@ -23,6 +23,9 @@ installed on every Rosetta), it is not copied to the Raspberry Pi.
 1. Edit the HTML pages in `Rosetta_Support_Manual/` directly. Each page carries its
    own header and footer; links between pages and to pictures are relative; links
    that need the Internet are `https://` links with `class="online"` (shown with ↗).
+   "Rosetta" meaning the system is written `<span class="rosetta">Rosetta</span>`,
+   shown in Libre Baskerville (the logo's font, in `Rosetta_Support_Manual/fonts/`) -
+   not in `<title>`, code, file names, paths or addresses.
 2. After editing, adding or renaming a page, run:
 
    ```bash

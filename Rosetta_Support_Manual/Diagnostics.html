@@ -29,7 +29,7 @@
 <h1 id="Errors-in-LinuxCNC">Errors in LinuxCNC</h1>
 <p>One of the best tools to use when trying to diagnose errors in LinuxCNC, especially for Glade, is to run the system in diagnostic mode by adding the “-d” option.
 </p>
-<p class="vspace"><span style="color: red;"><strong>Do not run Rosetta.ini directly.</strong></span>  Rosetta is always started through the launch script, which first generates <strong>Rosetta.local.ini</strong> and the <strong>.local.hal</strong> files from this machine's settings (see <a href="LaunchingRosetta.html">Launching Rosetta</a>).  Running Rosetta.ini directly would start LinuxCNC with the default axis layout, only the base box's card, and without the operator's limit switches, E-stop button, signal tower, lost-card E-stop, jog speeds, or units.
+<p class="vspace"><span style="color: red;"><strong>Do not run Rosetta.ini directly.</strong></span>  <span class="rosetta">Rosetta</span> is always started through the launch script, which first generates <strong>Rosetta.local.ini</strong> and the <strong>.local.hal</strong> files from this machine's settings (see <a href="LaunchingRosetta.html">Launching <span class="rosetta">Rosetta</span></a>).  Running Rosetta.ini directly would start LinuxCNC with the default axis layout, only the base box's card, and without the operator's limit switches, E-stop button, signal tower, lost-card E-stop, jog speeds, or units.
 </p>
 <p class="vspace">To run in diagnostic mode, open a command prompt and enter this:
 </p>
@@ -60,7 +60,7 @@ linuxcnc -d Rosetta.local.ini
   <p>Links marked <span class="online-eg">↗</span><span class="local-only"> and shown in brown</span> open on the Internet. Without a connection, use another computer or a phone.
      The latest version of this manual is at <a class="online" href="https://rosetta.colvintools.com/Rosetta_Support_Manual/" target="_blank" rel="noopener">https://rosetta.colvintools.com/Rosetta_Support_Manual/</a>.</p>
   <div class="footer-links">
-    <div><a href="../Rosetta_User_Manual/Overview.html">About the Rosetta System</a><br>
+    <div><a href="../Rosetta_User_Manual/Overview.html">About the <span class="rosetta">Rosetta</span> System</a><br>
       <a class="online" href="https://rosetta.colvintools.com/TermsofUse.html" target="_blank" rel="noopener">Terms of Use</a></div>
     <div class="footer-contact">Questions or comments?<br>
       <a href="mailto:ColvinTools@Gmail.com">ColvinTools@Gmail.com</a></div>

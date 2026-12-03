@@ -23,30 +23,30 @@
 <main class="page">
   <p class="crumbs"><a href="index.html">Support Manual</a> <span aria-hidden="true">›</span> <span>Software Installation and Setup for Debian 13 Trixie</span></p>
   <h1>Software Installation and Setup for Debian 13 Trixie</h1>
-  <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li class="toc-l0"><a href="#Prerequisites">Prerequisites</a></li><li class="toc-l0"><a href="#Part-1-Build-the-Boot-Drive-for-LinuxCNC">Part 1 - Build the Boot Drive for LinuxCNC</a></li><li class="toc-l1"><a href="#1-1-Get-the-Raspberry-Pi-Imager">1.1 Get the Raspberry Pi Imager</a></li><li class="toc-l1"><a href="#1-2-Download-the-LinuxCNC-Image-File">1.2 Download the LinuxCNC Image File</a></li><li class="toc-l1"><a href="#1-3-Create-the-Boot-Disk-for-the-Raspberry-Pi">1.3 Create the Boot Disk for the Raspberry Pi</a></li><li class="toc-l0"><a href="#Part-2-Configure-Linux-on-the-Raspberry-Pi">Part 2 - Configure Linux on the Raspberry Pi</a></li><li class="toc-l1"><a href="#2-1-Start-the-Raspberry-Pi">2.1 Start the Raspberry Pi</a></li><li class="toc-l1"><a href="#2-2-Set-System-Defaults">2.2 Set System Defaults</a></li><li class="toc-l1"><a href="#2-3-Set-Wired-Network-Connection-Test-Network-Connections">2.3 Set Wired Network Connection &amp; Test Network Connections</a></li><li class="toc-l1"><a href="#2-4-Set-Rest-of-System-Options">2.4 Set Rest of System Options</a></li><li class="toc-l1"><a href="#2-5-Download-the-Files-Needed">2.5 Download the Files Needed</a></li><li class="toc-l1"><a href="#2-6-Clean-Up-the-Desktop">2.6 Clean Up the Desktop</a></li><li class="toc-l0"><a href="#Part-3-Setup-LinuxCNC">Part 3 - Setup LinuxCNC</a></li><li class="toc-l1"><a href="#3-1-Run-the-Automated-Install-Base-Box">3.1 Run the Automated Install (Base Box)</a></li><li class="toc-l2"><a href="#3-1-1-Move-the-Base-Card-s-Jumpers">3.1.1 Move the Base Card&#x27;s Jumpers</a></li><li class="toc-l1"><a href="#3-2-Add-the-Expansion-Box">3.2 Add the Expansion Box</a></li><li class="toc-l1"><a href="#3-3-If-a-Script-Fails-Doing-It-by-Hand">3.3 If a Script Fails - Doing It by Hand</a></li><li class="toc-l2"><a href="#3-3-1-Set-Up-a-Mesa-Card-by-Hand">3.3.1 Set Up a Mesa Card by Hand</a></li><li class="toc-l2"><a href="#3-3-2-Undo-Put-a-Card-or-the-Raspberry-Pi-Back">3.3.2 Undo: Put a Card or the Raspberry Pi Back</a></li><li class="toc-l2"><a href="#3-3-3-Automated-Install-Programs">3.3.3 Automated Install Programs</a></li><li class="toc-l1"><a href="#3-4-The-Weekly-Virus-Scan">3.4 The Weekly Virus Scan</a></li><li class="toc-l1"><a href="#3-5-Set-the-Wallpaper">3.5 Set the Wallpaper</a></li><li class="toc-l1"><a href="#3-6-Desktop-Icons-and-Applications-Menu">3.6 Desktop Icons and Applications Menu</a></li><li class="toc-l1"><a href="#3-7-Set-Rosetta-to-Auto-start-When-Starting-up-the-System">3.7 Set Rosetta to Auto-start When Starting up the System</a></li><li class="toc-l1"><a href="#3-8-Turn-off-Hidden-Files-in-Thunar">3.8 Turn off Hidden Files in Thunar</a></li><li class="toc-l1"><a href="#3-9-Reboot">3.9 Reboot</a></li><li class="toc-l0"><a href="#Part-4-Install-Development-System-Applications">Part 4 - Install Development System Applications</a></li><li class="toc-l1"><a href="#4-1-Glade">4.1 Glade</a></li><li class="toc-l1"><a href="#4-2-GIMP">4.2 GIMP</a></li><li class="toc-l0"><a href="#Part-5-Other-Notes">Part 5 - Other Notes</a></li><li class="toc-l1"><a href="#5-1-To-SSH-In">5.1 To SSH In</a></li><li class="toc-l1"><a href="#5-2-To-Unzip">5.2 To Unzip</a></li></ul></nav>
+  <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li class="toc-l0"><a href="#Prerequisites">Prerequisites</a></li><li class="toc-l0"><a href="#Part-1-Build-the-Boot-Drive-for-LinuxCNC">Part 1 - Build the Boot Drive for LinuxCNC</a></li><li class="toc-l1"><a href="#1-1-Get-the-Raspberry-Pi-Imager">1.1 Get the Raspberry Pi Imager</a></li><li class="toc-l1"><a href="#1-2-Download-the-LinuxCNC-Image-File">1.2 Download the LinuxCNC Image File</a></li><li class="toc-l1"><a href="#1-3-Create-the-Boot-Disk-for-the-Raspberry-Pi">1.3 Create the Boot Disk for the Raspberry Pi</a></li><li class="toc-l0"><a href="#Part-2-Configure-Linux-on-the-Raspberry-Pi">Part 2 - Configure Linux on the Raspberry Pi</a></li><li class="toc-l1"><a href="#2-1-Start-the-Raspberry-Pi">2.1 Start the Raspberry Pi</a></li><li class="toc-l1"><a href="#2-2-Set-System-Defaults">2.2 Set System Defaults</a></li><li class="toc-l1"><a href="#2-3-Set-Wired-Network-Connection-Test-Network-Connections">2.3 Set Wired Network Connection &amp; Test Network Connections</a></li><li class="toc-l1"><a href="#2-4-Set-Rest-of-System-Options">2.4 Set Rest of System Options</a></li><li class="toc-l1"><a href="#2-5-Download-the-Files-Needed">2.5 Download the Files Needed</a></li><li class="toc-l1"><a href="#2-6-Clean-Up-the-Desktop">2.6 Clean Up the Desktop</a></li><li class="toc-l0"><a href="#Part-3-Setup-LinuxCNC">Part 3 - Setup LinuxCNC</a></li><li class="toc-l1"><a href="#3-1-Run-the-Automated-Install-Base-Box">3.1 Run the Automated Install (Base Box)</a></li><li class="toc-l2"><a href="#3-1-1-Move-the-Base-Card-s-Jumpers">3.1.1 Move the Base Card&#x27;s Jumpers</a></li><li class="toc-l1"><a href="#3-2-Add-the-Expansion-Box">3.2 Add the Expansion Box</a></li><li class="toc-l1"><a href="#3-3-If-a-Script-Fails-Doing-It-by-Hand">3.3 If a Script Fails - Doing It by Hand</a></li><li class="toc-l2"><a href="#3-3-1-Set-Up-a-Mesa-Card-by-Hand">3.3.1 Set Up a Mesa Card by Hand</a></li><li class="toc-l2"><a href="#3-3-2-Undo-Put-a-Card-or-the-Raspberry-Pi-Back">3.3.2 Undo: Put a Card or the Raspberry Pi Back</a></li><li class="toc-l2"><a href="#3-3-3-Automated-Install-Programs">3.3.3 Automated Install Programs</a></li><li class="toc-l1"><a href="#3-4-The-Weekly-Virus-Scan">3.4 The Weekly Virus Scan</a></li><li class="toc-l1"><a href="#3-5-Set-the-Wallpaper">3.5 Set the Wallpaper</a></li><li class="toc-l1"><a href="#3-6-Desktop-Icons-and-Applications-Menu">3.6 Desktop Icons and Applications Menu</a></li><li class="toc-l1"><a href="#3-7-Set-Rosetta-to-Auto-start-When-Starting-up-the-System">3.7 Set <span class="rosetta">Rosetta</span> to Auto-start When Starting up the System</a></li><li class="toc-l1"><a href="#3-8-Turn-off-Hidden-Files-in-Thunar">3.8 Turn off Hidden Files in Thunar</a></li><li class="toc-l1"><a href="#3-9-Reboot">3.9 Reboot</a></li><li class="toc-l0"><a href="#Part-4-Install-Development-System-Applications">Part 4 - Install Development System Applications</a></li><li class="toc-l1"><a href="#4-1-Glade">4.1 Glade</a></li><li class="toc-l1"><a href="#4-2-GIMP">4.2 GIMP</a></li><li class="toc-l0"><a href="#Part-5-Other-Notes">Part 5 - Other Notes</a></li><li class="toc-l1"><a href="#5-1-To-SSH-In">5.1 To SSH In</a></li><li class="toc-l1"><a href="#5-2-To-Unzip">5.2 To Unzip</a></li></ul></nav>
   <div class="content">
-<p class="note"><strong>Note:</strong> ~ is the Linux shorthand for the home folder of whoever is logged in: /home/<em>username</em>.  On a Rosetta that is /home/rosetta, or /home/reuben on machines built before November 2026, so commands written with ~ work on both.  The terminal and the file manager's address bar understand ~; a few other places don't (G-code's LOGOPEN, for one) and need the full path.</p>
+<p class="note"><strong>Note:</strong> ~ is the Linux shorthand for the home folder of whoever is logged in: /home/<em>username</em>.  On a <span class="rosetta">Rosetta</span> that is /home/rosetta, or /home/reuben on machines built before November 2026, so commands written with ~ work on both.  The terminal and the file manager's address bar understand ~; a few other places don't (G-code's LOGOPEN, for one) and need the full path.</p>
 
-<p>This page covers installing and setting up the Rosetta software on the Raspberry Pi, and setting up the Mesa cards in the base box and the optional expansion box.  Build the hardware first - see <a href="HardwareBuild.html">Hardware Build</a>.
+<p>This page covers installing and setting up the <span class="rosetta">Rosetta</span> software on the Raspberry Pi, and setting up the Mesa cards in the base box and the optional expansion box.  Build the hardware first - see <a href="HardwareBuild.html">Hardware Build</a>.
 </p>
 
 <table border="0" width="100%"><tr><td valign="top">
 <hr/>
 </td></tr></table>
 <h1 id="Prerequisites">Prerequisites</h1>
-<p>To get the software downloaded for installing and setting up Rosetta, you will need:
+<p>To get the software downloaded for installing and setting up <span class="rosetta">Rosetta</span>, you will need:
 </p><ol><li>Computer connected to the internet with Linux, macOS, or Windows.
 </li><li>microSD card reader/writer on that computer.
 </li><li>Authority on that computer to install Raspberry Pi Imager
 </li></ol><p class="vspace">You will also need:
-</p><ol><li>The Rosetta hardware, built as described in <a href="HardwareBuild.html">Hardware Build</a>, with each Mesa card's W5/W6 jumpers at the factory setting (both down).
+</p><ol><li>The <span class="rosetta">Rosetta</span> hardware, built as described in <a href="HardwareBuild.html">Hardware Build</a>, with each Mesa card's W5/W6 jumpers at the factory setting (both down).
 </li><li>A WiFi network with internet access.
 </li></ol>
 <table border="0" width="100%"><tr><td valign="top">
 <hr/>
 </td></tr></table>
 <h1 id="Part-1-Build-the-Boot-Drive-for-LinuxCNC">Part 1 - Build the Boot Drive for LinuxCNC</h1>
-<p>There are several distinct paths for setting up LinuxCNC on Rosetta. You may have access to a system that is already completely set up. Or you may install a pre-configured Rosetta installation onto an SD card. This document currently focus on the most bare option which begins with a standard LinuxCNC image and then customizes it for Rosetta. 
+<p>There are several distinct paths for setting up LinuxCNC on <span class="rosetta">Rosetta</span>. You may have access to a system that is already completely set up. Or you may install a pre-configured <span class="rosetta">Rosetta</span> installation onto an SD card. This document currently focus on the most bare option which begins with a standard LinuxCNC image and then customizes it for <span class="rosetta">Rosetta</span>. 
 </p>
 
 <h2 id="1-1-Get-the-Raspberry-Pi-Imager">1.1 Get the Raspberry Pi Imager</h2>
@@ -136,7 +136,7 @@ The Raspberry Pi has two network connections, and each has its own job:
 </td></tr></table>
 <p class="vspace">Click <strong>Next</strong>, and then enter this information.  
 </p>
-<p class="vspace">Use the username “<em>rosetta</em>”.  (Machines built before November 2026 used “reuben”.  Rosetta works with any username, but the same one on every machine keeps support simple.)
+<p class="vspace">Use the username “<em>rosetta</em>”.  (Machines built before November 2026 used “reuben”.  <span class="rosetta">Rosetta</span> works with any username, but the same one on every machine keeps support simple.)
 </p>
 
 <table style="width: calc(100% - 60px); border-collapse: collapse; border: 0px solid darkgray; margin-left: 40px;"><tr><td style="width: 125px; background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Username</span>
@@ -270,8 +270,8 @@ git clone https://github.com/RichColvin/Rosetta
 
 <table style="width: calc(100% - 60px); border-collapse: collapse; border: 0px solid darkgray; margin-left: 40px;"><tr><td style="width: 330px; background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> “Connect ONLY the card being set up…”</span>
 </td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> Check that only the base card is connected, then press <strong>Enter</strong>.
-</td></tr><tr><td style="background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> “Write the Rosetta firmware to it (needed on a new card)?”</span>
-</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <strong>y</strong> for a new card.  <strong>N</strong> if the card already has the Rosetta firmware.
+</td></tr><tr><td style="background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> “Write the <span class="rosetta">Rosetta</span> firmware to it (needed on a new card)?”</span>
+</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <strong>y</strong> for a new card.  <strong>N</strong> if the card already has the <span class="rosetta">Rosetta</span> firmware.
 </td></tr><tr><td style="background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> “Store 10.10.10.10 as this card’s address?”</span>
 </td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <strong>y</strong>
 </td></tr><tr><td style="background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> “Move the Pi’s wired connection to 10.10.10.100 now?”</span>
@@ -284,9 +284,9 @@ git clone https://github.com/RichColvin/Rosetta
 </td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <strong>y</strong>
 </td></tr></table>
 <p class="vspace">The rest of the install runs by itself.  It installs the programs listed in <a href="#ByHandInstall">3.3.3</a> and sets up the desktop and menus (see <a href="#3-6-Desktop-Icons-and-Applications-Menu">3.6</a>):
-</p><ul><li>the <strong>Rosetta</strong> and <strong>Gcode</strong> folder shortcuts, in the file manager's Places list and as two Turk's head launchers on the bottom panel,
-</li><li>the <strong>Rosetta</strong> menu under Applications,
-</li><li>the <strong>Rosetta</strong>, <strong>Rosetta Settings</strong>, <strong>Rosetta User Manual</strong> and <strong>Rosetta Gcode Library</strong> icons on the desktop, and
+</p><ul><li>the <strong><span class="rosetta">Rosetta</span></strong> and <strong>Gcode</strong> folder shortcuts, in the file manager's Places list and as two Turk's head launchers on the bottom panel,
+</li><li>the <strong><span class="rosetta">Rosetta</span></strong> menu under Applications,
+</li><li>the <strong><span class="rosetta">Rosetta</span></strong>, <strong><span class="rosetta">Rosetta</span> Settings</strong>, <strong><span class="rosetta">Rosetta</span> User Manual</strong> and <strong><span class="rosetta">Rosetta</span> Gcode Library</strong> icons on the desktop, and
 </li><li><strong>Shut Down</strong>, at the bottom of the Applications menu and on the bottom panel.
 </li></ul><p class="vspace">Last, it <strong>checks the install</strong>.  Each check is listed as <strong>OK</strong>, <strong>WARN</strong> (works, but worth a look - e.g. no serial number) or <strong>FAIL</strong>.  The list is also saved in <em>~/Documents/Rosetta_Install_Check.txt</em>.  The base card can't answer yet (its jumper is moved next), so that is only a WARN for now.  If anything says FAIL, see <a href="#3-3-If-a-Script-Fails-Doing-It-by-Hand">3.3</a>.
 </p>
@@ -335,10 +335,10 @@ git clone https://github.com/RichColvin/Rosetta
 <p>bash ~/linuxcnc/configs/Rosetta/Rosetta_Change_Network.sh check
 </p></td></tr></table>
 <div class="indent">It should say both <code>Card at 10.10.10.10 answers.</code> and <code>Card at 10.10.10.11 answers.</code>
-</div><ol><li value="9"> Open the <strong>Rosetta Settings</strong> program.  On the <strong>Axis Selection</strong> tab, tick <strong>Expansion Box - Connected</strong>.  Channels 06 - 09 can now be assigned.  (The change takes effect the next time Rosetta starts.)
+</div><ol><li value="9"> Open the <strong><span class="rosetta">Rosetta</span> Settings</strong> program.  On the <strong>Axis Selection</strong> tab, tick <strong>Expansion Box - Connected</strong>.  Channels 06 - 09 can now be assigned.  (The change takes effect the next time <span class="rosetta">Rosetta</span> starts.)
 </li></ol><p class="vspace"><a id="ByHand"></a>
 </p><h2 id="3-3-If-a-Script-Fails-Doing-It-by-Hand"><span style="color: #b22222;"> 3.3 If a Script Fails - Doing It by Hand</span></h2>
-<p>Use these steps if the automated install or the network script (<strong>Rosetta_Change_Network.sh</strong>) stops with an error.  Start at the step where it stopped.  Close Rosetta (LinuxCNC) first - the network steps can't be done while it is running.
+<p>Use these steps if the automated install or the network script (<strong>Rosetta_Change_Network.sh</strong>) stops with an error.  Start at the step where it stopped.  Close <span class="rosetta">Rosetta</span> (LinuxCNC) first - the network steps can't be done while it is running.
 </p>
 <p class="vspace"><span style="background-color: yellow;">If no errors were encountered, proceed to <a href="#Step_3.4">step 3.4</a>.</span>
 </p>
@@ -375,7 +375,7 @@ sudo nmcli con up "Wired Ethernet"
 <p>mesaflash --device 7i92t --addr 192.168.1.121 --readhmid
 </p></td></tr></table>
 <div class="indent">This lists the card's details.  If it says no board was found, check the cable, the card's power and its jumpers.
-</div><p class="vspace"><strong>Step 4 - Write the Rosetta firmware</strong> (a new card only):
+</div><p class="vspace"><strong>Step 4 - Write the <span class="rosetta">Rosetta</span> firmware</strong> (a new card only):
 </p>
 
 <table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
@@ -513,12 +513,12 @@ sudo apt install chromium -y
 <table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>~/linuxcnc/configs/Rosetta/Rosetta_Setup/Rosetta_Set_Machine_Name.sh --install
 </p></td></tr></table>
-<p class="vspace"><span style="color: navy;"> <strong>Set up the Rosetta menu and desktop icons</strong></span>
+<p class="vspace"><span style="color: navy;"> <strong>Set up the <span class="rosetta">Rosetta</span> menu and desktop icons</strong></span>
 </p>
 <table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>~/linuxcnc/configs/Rosetta/Rosetta_Setup/Rosetta_Add_Menu_And_Desktop.sh --force
 </p></td></tr></table>
-<p class="vspace"><span style="color: navy;"> <strong>Add the Rosette Designer to the Rosetta menu</strong></span>
+<p class="vspace"><span style="color: navy;"> <strong>Add the Rosette Designer to the <span class="rosetta">Rosetta</span> menu</strong></span>
 </p>
 <table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>~/linuxcnc/configs/Rosetta/Rosetta_Setup/Rosetta_Add_Rosette_Designer.sh --force
@@ -528,7 +528,7 @@ sudo apt install chromium -y
 <table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>~/linuxcnc/configs/Rosetta/Rosetta_Setup/Rosetta_Add_Shut_Down.sh --force
 </p></td></tr></table>
-<p class="vspace"><span style="color: navy;"> <strong>Add the Geometric Chuck Designer to the Rosetta menu</strong></span>
+<p class="vspace"><span style="color: navy;"> <strong>Add the Geometric Chuck Designer to the <span class="rosetta">Rosetta</span> menu</strong></span>
 </p>
 <table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>~/linuxcnc/configs/Rosetta/Rosetta_Setup/Rosetta_Add_GeoChuck_Designer.sh --force
@@ -543,11 +543,11 @@ sudo apt install chromium -y
 <table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>python3 ~/linuxcnc/configs/Rosetta/Rosetta_Setup/Rosetta_Install_Check.py
 </p></td></tr></table>
-<p class="vspace">The menu and desktop steps must be run from a terminal emulator on the Raspberry Pi's own screen, not over SSH - they can't mark the desktop icons as trusted without it.  Run them in the order above: the Rosetta menu first, since the next three add to it.
+<p class="vspace">The menu and desktop steps must be run from a terminal emulator on the Raspberry Pi's own screen, not over SSH - they can't mark the desktop icons as trusted without it.  Run them in the order above: the <span class="rosetta">Rosetta</span> menu first, since the next three add to it.
 </p>
 <p class="vspace"><a id="Step_3.4"></a>
 </p><h2 id="3-4-The-Weekly-Virus-Scan">3.4 The Weekly Virus Scan</h2>
-<p>The automated install does this - nothing to do by hand.  It schedules a virus scan each Monday at 03:00 (skipped while Rosetta is running), and ClamAV keeps its virus signatures up to date by itself.  The install check confirms both.  See <a href="VirusScanning.html#Scheduling-the-Weekly-Scan">Virus Scanning - Scheduling the Weekly Scan</a> for what it does and how to read the results.
+<p>The automated install does this - nothing to do by hand.  It schedules a virus scan each Monday at 03:00 (skipped while <span class="rosetta">Rosetta</span> is running), and ClamAV keeps its virus signatures up to date by itself.  The install check confirms both.  See <a href="VirusScanning.html#Scheduling-the-Weekly-Scan">Virus Scanning - Scheduling the Weekly Scan</a> for what it does and how to read the results.
 </p>
 <h2 id="3-5-Set-the-Wallpaper">3.5 Set the Wallpaper</h2>
 <p>Open the file manager. From the folder
@@ -565,24 +565,24 @@ sudo apt install chromium -y
 <p>The automated install does this - nothing to do by hand.  (Until November 2026 it was done here with <strong>Create Launcher</strong> and MenuLibre.)  The install sets up:
 </p>
 <table style="width: calc(100% - 60px); margin-right: 10px; border-collapse: collapse; border: 0px solid darkgray; margin-left: 40px;"><tr><td style="width: 160px; background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Desktop</span>
-</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <strong>Rosetta</strong>, <strong>Rosetta Settings</strong>, <strong>Rosetta User Manual</strong> and <strong>Rosetta Gcode Library</strong> - ready to use, with no &ldquo;Untrusted application launcher&rdquo; question the first time.
-</td></tr><tr><td style="background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Applications &gt; Rosetta</span>
-</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> Rosetta, Rosetta Settings, Back Up to USB, Update Rosetta (runs in a terminal window), Rosette Designer, Geometric Chuck Designer, Rosetta User Manual and Rosetta Gcode Library.  The Rosetta menu sits above <strong>Terminal Emulator</strong>.
+</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <strong><span class="rosetta">Rosetta</span></strong>, <strong><span class="rosetta">Rosetta</span> Settings</strong>, <strong><span class="rosetta">Rosetta</span> User Manual</strong> and <strong><span class="rosetta">Rosetta</span> Gcode Library</strong> - ready to use, with no &ldquo;Untrusted application launcher&rdquo; question the first time.
+</td></tr><tr><td style="background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Applications &gt; <span class="rosetta">Rosetta</span></span>
+</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span class="rosetta">Rosetta</span>, <span class="rosetta">Rosetta</span> Settings, Back Up to USB, Update <span class="rosetta">Rosetta</span> (runs in a terminal window), Rosette Designer, Geometric Chuck Designer, <span class="rosetta">Rosetta</span> User Manual and <span class="rosetta">Rosetta</span> Gcode Library.  The <span class="rosetta">Rosetta</span> menu sits above <strong>Terminal Emulator</strong>.
 </td></tr><tr><td style="background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Applications menu</span>
 </td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <strong>Shut Down</strong> at the bottom.  Mail Reader, Games, Multimedia, Office and Science are hidden.
 </td></tr><tr><td style="background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Bottom panel</span>
-</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> The <strong>Rosetta</strong> and <strong>Gcode</strong> folders and <strong>Shut Down</strong>, after the File Manager.
+</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> The <strong><span class="rosetta">Rosetta</span></strong> and <strong>Gcode</strong> folders and <strong>Shut Down</strong>, after the File Manager.
 </td></tr><tr><td style="background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> File manager</span>
-</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <strong>Rosetta</strong> and <strong>Gcode</strong> in the Places list.
+</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <strong><span class="rosetta">Rosetta</span></strong> and <strong>Gcode</strong> in the Places list.
 </td></tr></table>
 <p class="vspace">The install check (<a href="#3-1-1-Move-the-Base-Card-s-Jumpers">3.1.1</a>) confirms each of these is there and opens what it should.  If one failed, run its step again from <a href="#ByHandInstall">3.3.3</a>.  Anything not finished is also tried again at each update.
 </p>
 <p class="vspace">MenuLibre is still installed, for anyone who wants to change the menus further.
 </p>
-<h2 id="3-7-Set-Rosetta-to-Auto-start-When-Starting-up-the-System">3.7 Set Rosetta to Auto-start When Starting up the System</h2>
+<h2 id="3-7-Set-Rosetta-to-Auto-start-When-Starting-up-the-System">3.7 Set <span class="rosetta">Rosetta</span> to Auto-start When Starting up the System</h2>
 <p><span style="background-color: yellow;">This is an optional step.</span>
 </p>
-<p class="vspace">If the owner wants Rosetta to open by itself when the computer is switched on, open <strong>Rosetta Settings</strong>, go to its <strong>Other</strong> page and tick <strong>Start Rosetta when the computer starts</strong>.  It is saved at once.  The owner can change it there at any time (see the User Manual's <a href="../Rosetta_User_Manual/Other.html#StartRosetta">Start Rosetta</a>).
+<p class="vspace">If the owner wants <span class="rosetta">Rosetta</span> to open by itself when the computer is switched on, open <strong><span class="rosetta">Rosetta</span> Settings</strong>, go to its <strong>Other</strong> page and tick <strong>Start <span class="rosetta">Rosetta</span> when the computer starts</strong>.  It is saved at once.  The owner can change it there at any time (see the User Manual's <a href="../Rosetta_User_Manual/Other.html#StartRosetta">Start <span class="rosetta">Rosetta</span></a>).
 </p>
 <p class="vspace">The tick box writes an entry in <code>~/.config/autostart</code>, the same as adding one by hand in <strong>Applications</strong> &gt; <strong>Settings</strong> &gt; <strong>Session and Startup</strong> &gt; <strong>Application Autostart</strong> did on machines built before November 2026.  On those machines the tick box shows the hand-made entry as ticked, so there is no need to add a second one.
 </p>
@@ -648,13 +648,13 @@ sudo apt install file-roller
 
 
   </div>
-<!--pager--><nav class="pager" aria-label="Previous and next page"><a class="pager-prev" href="HardwareBuildWithoutPCB.html"><span>Previous</span>Hardware Build - Without the Rosetta PCB</a><a class="pager-contents" href="index.html"><span>Support Manual</span>Contents</a><a class="pager-next" href="InstallationAndCheckoutList.html"><span>Next</span>Installation and Checkout List</a></nav><!--/pager-->
+<!--pager--><nav class="pager" aria-label="Previous and next page"><a class="pager-prev" href="HardwareBuildWithoutPCB.html"><span>Previous</span>Hardware Build - Without the <span class="rosetta">Rosetta</span> PCB</a><a class="pager-contents" href="index.html"><span>Support Manual</span>Contents</a><a class="pager-next" href="InstallationAndCheckoutList.html"><span>Next</span>Installation and Checkout List</a></nav><!--/pager-->
 </main>
 <footer class="site-footer">
   <p>Links marked <span class="online-eg">↗</span><span class="local-only"> and shown in brown</span> open on the Internet. Without a connection, use another computer or a phone.
      The latest version of this manual is at <a class="online" href="https://rosetta.colvintools.com/Rosetta_Support_Manual/" target="_blank" rel="noopener">https://rosetta.colvintools.com/Rosetta_Support_Manual/</a>.</p>
   <div class="footer-links">
-    <div><a href="../Rosetta_User_Manual/Overview.html">About the Rosetta System</a><br>
+    <div><a href="../Rosetta_User_Manual/Overview.html">About the <span class="rosetta">Rosetta</span> System</a><br>
       <a class="online" href="https://rosetta.colvintools.com/TermsofUse.html" target="_blank" rel="noopener">Terms of Use</a></div>
     <div class="footer-contact">Questions or comments?<br>
       <a href="mailto:ColvinTools@Gmail.com">ColvinTools@Gmail.com</a></div>

@@ -53,7 +53,7 @@ python3 Rosetta_Setup/Rosetta_Generate_Local_Ini.py
 <p>halcmd show all &gt; ~/all.txt
 </p></td></tr></table>
 <ol><li value="7"> Any error text from starting LinuxCNC in diagnostic mode (see <a href="Diagnostics.html">Diagnostics</a>).
-</li><li value="8"> The machine's serial number and version: the <strong>Rosetta O/S</strong> label on the side panel gives the version and date, and the serial number (if one was recorded) is in ~/.config/Rosetta/serial:
+</li><li value="8"> The machine's serial number and version: the <strong><span class="rosetta">Rosetta</span> O/S</strong> label on the side panel gives the version and date, and the serial number (if one was recorded) is in ~/.config/Rosetta/serial:
 </li></ol>
 <table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>cat ~/.config/Rosetta/serial <br class="clearboth"/>
@@ -62,7 +62,7 @@ tail -n 1 ~/.config/Rosetta/report_log.jsonl
 <div class="indent">The last line of report_log.jsonl is the most recent version report (sent at each update).
 </div><h1 id="LinuxCNC-won-t-start">LinuxCNC won't start</h1>
 <ul><li>Run the generator by hand (above).  If it reports a problem, it refuses to write the configuration.
-</li><li><strong>"Reserved file name found - startup stopped"</strong> - a file in the gcode folder starts with Rosetta or is named M100 - M199.  Rename it - see <a href="RosettaLaunch.html">Rosetta_Launch.sh</a>.
+</li><li><strong>"Reserved file name found - startup stopped"</strong> - a file in the gcode folder starts with <span class="rosetta">Rosetta</span> or is named M100 - M199.  Rename it - see <a href="RosettaLaunch.html">Rosetta_Launch.sh</a>.
 </li><li>Check the Mesa cards are reachable: run the network check above, or <strong>ping 10.10.10.10</strong> (base card) and <strong>ping 10.10.10.11</strong> (expansion card), then read a card with <strong>mesaflash --device 7i92t --addr 10.10.10.10 --readhmid</strong> (see <a href="Mesa7i92.html">Mesa 7i92</a>).
 </li><li>The Raspberry Pi's wired address should be <strong>10.10.10.100</strong> (<strong>ip -4 addr show eth0</strong>).  If it isn't, run <strong>Rosetta_Change_Network.sh pi</strong>.
 </li><li>A machine not yet moved to the 10.10.10.x network (Raspberry Pi on 192.168.1.120, card at its factory 192.168.1.121) still runs the base box, but the generator refuses to start with <strong>Expansion Box - Connected</strong> ticked.  Move it with Rosetta_Change_Network.sh (see <a href="InstallationAndSetupForDebian13Trixie.html">Installation and Setup for Debian 13 Trixie</a>, Part 3), or untick the expansion box.
@@ -72,11 +72,11 @@ tail -n 1 ~/.config/Rosetta/report_log.jsonl
 </li><li>Look for hm2 / gpio / num_inms errors in the diagnostic output.
 </li><li>The Raspberry Pi restarted by itself when the machine (or a box) was switched on: the Pi and the base card share one 5V supply - always switch the whole machine off and on together.  Afterwards run <strong>Rosetta_Change_Network.sh check</strong>.
 </li></ul><h1 id="Base-box-lost-contact-or-Expansion-box-lost-contact">"Base box lost contact" or "Expansion box lost contact"</h1>
-<p>If either Mesa card stops answering while LinuxCNC runs (a network cable, the switch, or a box's power), LinuxCNC drops into E-stop, lights the signal tower's red light and sounds the fault siren (if used), and shows which box it was.  (If it was the <strong>base</strong> box, the tower stays dark - its outputs are on the base card.)  Check that box's network cable, the switch and its power, then press F1.  While in E-stop, Rosetta tries to reconnect the card every few seconds; F1 resets the E-stop once the card answers again.
+<p>If either Mesa card stops answering while LinuxCNC runs (a network cable, the switch, or a box's power), LinuxCNC drops into E-stop, lights the signal tower's red light and sounds the fault siren (if used), and shows which box it was.  (If it was the <strong>base</strong> box, the tower stays dark - its outputs are on the base card.)  Check that box's network cable, the switch and its power, then press F1.  While in E-stop, <span class="rosetta">Rosetta</span> tries to reconnect the card every few seconds; F1 resets the E-stop once the card answers again.
 </p>
 <h1 id="Unexpected-realtime-delay">"Unexpected realtime delay"</h1>
 <p>LinuxCNC's 1 ms servo thread overran.  With two cards each cycle waits for both, so there is less spare time than with one.
-</p><ul><li>Close the web browser and other busy programs while Rosetta runs - a busy browser can take two of the Raspberry Pi's four cores.
+</p><ul><li>Close the web browser and other busy programs while <span class="rosetta">Rosetta</span> runs - a busy browser can take two of the Raspberry Pi's four cores.
 </li><li>Make sure nothing but the Raspberry Pi and the Mesa cards is on the switch.
 </li><li>Watch the servo thread's worst time with <strong>halcmd show thread</strong> (the <strong>servo-thread</strong> Max Time, in ns).  It should stay well under 1,000,000.
 </li><li>If it keeps happening, the next step is reserving a processor core for LinuxCNC (<strong>isolcpus</strong>) - ask for support.
@@ -91,10 +91,10 @@ tail -n 1 ~/.config/Rosetta/report_log.jsonl
 <p>See <a href="PanelAccessories.html">Panel Accessories</a>.  Limit Jacks 4 - 6 (on the expansion box) only work while the expansion box is connected and ticked.
 </p>
 <h1 id="The-customer-s-tool-table-or-custom-HAL-changes-disappeared-after-an-update">The customer's tool table or custom HAL changes disappeared after an update</h1>
-<p><strong>Update Rosetta</strong> sets local changes to tracked files (such as Rosetta_Custom/Rosetta_Tool.tbl and Rosetta_Custom/Rosetta_Custom.hal) aside before pulling and puts them back afterwards.  If the update changed the same lines, or the machine was updated before 30 September 2026 (when the update didn't put them back), they are still in the stash - see <a href="UpdatingRosetta.html">Updating Rosetta</a>.
+<p><strong>Update <span class="rosetta">Rosetta</span></strong> sets local changes to tracked files (such as Rosetta_Custom/Rosetta_Tool.tbl and Rosetta_Custom/Rosetta_Custom.hal) aside before pulling and puts them back afterwards.  If the update changed the same lines, or the machine was updated before 30 September 2026 (when the update didn't put them back), they are still in the stash - see <a href="UpdatingRosetta.html">Updating <span class="rosetta">Rosetta</span></a>.
 </p>
 <h1 id="Going-back-to-the-previous-version">Going back to the previous version</h1>
-<p>See <a href="UpdatingRosetta.html">Updating Rosetta</a>.  A machine already moved to the 10.10.10.x network needs its network put back before it runs a version from before the two-box design.
+<p>See <a href="UpdatingRosetta.html">Updating <span class="rosetta">Rosetta</span></a>.  A machine already moved to the 10.10.10.x network needs its network put back before it runs a version from before the two-box design.
 </p>
 
 <table border="0" width="100%"><tr><td valign="top">  
@@ -112,7 +112,7 @@ tail -n 1 ~/.config/Rosetta/report_log.jsonl
   <p>Links marked <span class="online-eg">↗</span><span class="local-only"> and shown in brown</span> open on the Internet. Without a connection, use another computer or a phone.
      The latest version of this manual is at <a class="online" href="https://rosetta.colvintools.com/Rosetta_Support_Manual/" target="_blank" rel="noopener">https://rosetta.colvintools.com/Rosetta_Support_Manual/</a>.</p>
   <div class="footer-links">
-    <div><a href="../Rosetta_User_Manual/Overview.html">About the Rosetta System</a><br>
+    <div><a href="../Rosetta_User_Manual/Overview.html">About the <span class="rosetta">Rosetta</span> System</a><br>
       <a class="online" href="https://rosetta.colvintools.com/TermsofUse.html" target="_blank" rel="noopener">Terms of Use</a></div>
     <div class="footer-contact">Questions or comments?<br>
       <a href="mailto:ColvinTools@Gmail.com">ColvinTools@Gmail.com</a></div>

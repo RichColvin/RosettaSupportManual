@@ -21,8 +21,8 @@
   </nav>
 </header>
 <main class="page">
-  <p class="crumbs"><a href="index.html">Support Manual</a> <span aria-hidden="true">›</span> <span>Launching Rosetta</span></p>
-  <h1>Launching Rosetta</h1>
+  <p class="crumbs"><a href="index.html">Support Manual</a> <span aria-hidden="true">›</span> <span>Launching <span class="rosetta">Rosetta</span></span></p>
+  <h1>Launching <span class="rosetta">Rosetta</span></h1>
   <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li class="toc-l0"><a href="#The-sequence">The sequence</a></li><li class="toc-l0"><a href="#Key-rules">Key rules</a></li><li class="toc-l0"><a href="#Which-card-address-is-used">Which card address is used</a></li><li class="toc-l0"><a href="#Roles-channels-and-joints">Roles, channels, and joints</a></li></ul></nav>
   <div class="content">
 
@@ -30,11 +30,11 @@
 </p>
 <h1 id="The-sequence">The sequence</h1>
 <ol><li>The desktop icon (and the Applications menu entry) runs <strong>Rosetta_Launch.sh</strong>.
-</li><li>Rosetta_Launch.sh runs <strong>Rosetta_Setup/Rosetta_Generate_Local_Ini.py</strong>.  It first checks the gcode folder for reserved file names (starting with Rosetta, or M100 - M199) and stops if it finds one (see <a href="RosettaLaunch.html">Rosetta_Launch.sh</a>).  It then reads this machine's settings from ~/Documents/<strong>RosettaSet_v1.ini</strong> and writes these generated files next to their templates:
+</li><li>Rosetta_Launch.sh runs <strong>Rosetta_Setup/Rosetta_Generate_Local_Ini.py</strong>.  It first checks the gcode folder for reserved file names (starting with <span class="rosetta">Rosetta</span>, or M100 - M199) and stops if it finds one (see <a href="RosettaLaunch.html">Rosetta_Launch.sh</a>).  It then reads this machine's settings from ~/Documents/<strong>RosettaSet_v1.ini</strong> and writes these generated files next to their templates:
 <ul><li><strong>Rosetta.local.ini</strong> - a copy of Rosetta.ini with the axis/channel assignment, jog speeds, measurement system, and backlash applied, and with its HALFILE / POSTGUI_HALFILE lines pointing at the files below;
 </li><li><strong>Rosetta.local.hal</strong> - a copy of Rosetta.hal with the Mesa card line rewritten (the base card at 10.10.10.10 alone, or both cards - 10.10.10.10 and 10.10.10.11 - when <strong>Expansion Box - Connected</strong> is ticked, plus the second card's read/write and watchdog lines), each role's block moved to its assigned channel, card and joint number, unassigned roles left out, and the limit jacks, E-stop button and signal tower wiring and the lost-card E-stop added (see <a href="PanelAccessories.html">Panel Accessories</a> and <a href="Mesa7i92.html">Mesa 7i92</a>);
 </li><li><strong>Rosetta_Display/Rosetta_PostGUI_v1.local.hal</strong> - a copy of Rosetta_PostGUI_v1.hal, plus the lines for the done/pause beeps and the fault siren;
-</li><li><strong>Rosetta_Display/Rosetta_Splash.local.ngc</strong> - the “Rosetta / ROSETTA” drawing shown in the preview at start-up (preview only - Run skips it).
+</li><li><strong>Rosetta_Display/Rosetta_Splash.local.ngc</strong> - the “<span class="rosetta">Rosetta</span> / ROSETTA” drawing shown in the preview at start-up (preview only - Run skips it).
 </li></ul></li><li>It then starts <strong>linuxcnc Rosetta.local.ini</strong>.
 </li><li>While LinuxCNC loads, <strong>Rosetta_Settings_Restore.py</strong> applies the saved scale, PID and velocity values to the HAL pins.
 </li><li>At shutdown, <strong>Rosetta_Shutdown.hal</strong> runs <strong>Rosetta_Scale_Persist.py</strong>, which saves the live values back to RosettaSet_v1.ini.
@@ -72,7 +72,7 @@ python3 Rosetta_Setup/Rosetta_Generate_Local_Ini.py
   <p>Links marked <span class="online-eg">↗</span><span class="local-only"> and shown in brown</span> open on the Internet. Without a connection, use another computer or a phone.
      The latest version of this manual is at <a class="online" href="https://rosetta.colvintools.com/Rosetta_Support_Manual/" target="_blank" rel="noopener">https://rosetta.colvintools.com/Rosetta_Support_Manual/</a>.</p>
   <div class="footer-links">
-    <div><a href="../Rosetta_User_Manual/Overview.html">About the Rosetta System</a><br>
+    <div><a href="../Rosetta_User_Manual/Overview.html">About the <span class="rosetta">Rosetta</span> System</a><br>
       <a class="online" href="https://rosetta.colvintools.com/TermsofUse.html" target="_blank" rel="noopener">Terms of Use</a></div>
     <div class="footer-contact">Questions or comments?<br>
       <a href="mailto:ColvinTools@Gmail.com">ColvinTools@Gmail.com</a></div>

@@ -35,20 +35,20 @@
 </td><td style="text-align: left; " valign="top"> <span style="color: #b22222;">A user ID &amp; password are required to access this report.</span> This report is only available to ColvinTools.
 </td></tr></table>
 <hr/>
-<p>Each Rosetta machine reports its serial number and the Rosetta O/S version it is running every time it is updated.  The reports are collected on the support manual web site, so we can see which machines are still in use, and which Rosetta O/S version each Rosetta system runs.  This will be quite useful when an owner calls for support.
+<p>Each <span class="rosetta">Rosetta</span> machine reports its serial number and the <span class="rosetta">Rosetta</span> O/S version it is running every time it is updated.  The reports are collected on the support manual web site, so we can see which machines are still in use, and which <span class="rosetta">Rosetta</span> O/S version each <span class="rosetta">Rosetta</span> system runs.  This will be quite useful when an owner calls for support.
 </p>
 <p class="vspace">This page covers the whole process, from setting a machine's serial number to managing the reports on the server.
 </p>
-<p class="vspace">To access the on-line report, use this web link:  <a class="online" href="https://rosetta.colvintools.com/Support/reb_report_view.php" rel="noopener" target="_blank" title="Opens on the Internet">Rosetta O/S Version Report</a> .
+<p class="vspace">To access the on-line report, use this web link:  <a class="online" href="https://rosetta.colvintools.com/Support/reb_report_view.php" rel="noopener" target="_blank" title="Opens on the Internet"><span class="rosetta">Rosetta</span> O/S Version Report</a> .
 </p>
 <div class="note"><p><strong>Key Note:</strong></p>
 <table border="0" style="border-collapse: collapse;"><tr><td style="width: 20px; text-align: right; padding-left: 5px; padding-right: 10px; " valign="top"> <span class="pmS1">②</span>
-</td><td style="text-align: left; " valign="top"> Each Rosetta system is identified by its Raspberry Pi's own hardware ID, not by the Rosetta serial number assigned to it when the system is built.  The serial number is only a label.  Changing a machine's serial number does not create a second machine in the tracker - its row simply shows the new serial number assigned to that system after its next update.
+</td><td style="text-align: left; " valign="top"> Each <span class="rosetta">Rosetta</span> system is identified by its Raspberry Pi's own hardware ID, not by the <span class="rosetta">Rosetta</span> serial number assigned to it when the system is built.  The serial number is only a label.  Changing a machine's serial number does not create a second machine in the tracker - its row simply shows the new serial number assigned to that system after its next update.
 </td></tr></table></div>
 <hr/>
 <h1 id="How-it-works">How it works</h1>
 <ol><li><strong>The serial number is set on the machine.</strong>  The installer (Step 11) asks for it.  Machines built before this feature are asked during their next update.  It can be skipped; the machine then asks again at every update until a number is entered.
-</li><li><strong>Every update sends a report.</strong>  After <strong>Update Rosetta</strong> (<strong>Rosetta_Update.sh</strong>) pulls the latest files, <strong>Rosetta_Update_Settings.py</strong> runs <strong>Rosetta_Report_Version.py</strong>, which builds the report and sends it to the server.
+</li><li><strong>Every update sends a report.</strong>  After <strong>Update <span class="rosetta">Rosetta</span></strong> (<strong>Rosetta_Update.sh</strong>) pulls the latest files, <strong>Rosetta_Update_Settings.py</strong> runs <strong>Rosetta_Report_Version.py</strong>, which builds the report and sends it to the server.
 </li><li><strong>The machine keeps its own copy.</strong>  Every report is written to a log on the machine first, whether or not it reaches the server.
 </li><li><strong>The server stores it.</strong> <strong>reb_report.php</strong> (on the server) adds each report it receives, as one line, to <strong>reb_reports.jsonl</strong> (on the server) .
 </li><li><strong>The tracker shows it.</strong> <strong>reb_report_view.php</strong> (the <a class="online" href="https://rosetta.colvintools.com/Support/reb_report_view.php" rel="noopener" target="_blank" title="Opens on the Internet">Machine Tracker</a>) shows one row per machine - its most recent report - newest first.  <span style="color: #b22222;">A user ID &amp; password are required to access this report.</span>
@@ -61,9 +61,9 @@
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>hardware_id</strong>
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> The Raspberry Pi's own serial number, built into the board (read from /proc/cpuinfo).  Every Pi's is different, so it identifies the machine - including a home-built one - with no chance of two machines clashing.  It changes only if the Pi itself is replaced (see below).
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>serial_number</strong>
-</td><td style="padding: 4px; vertical-align: top;" valign="top"> The Rosetta serial number entered by the owner or builder, e.g. <strong>4</strong> for S/N 4.  A label for talking to support - it doesn't have to be unique.  Empty if it was never set.
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> The <span class="rosetta">Rosetta</span> serial number entered by the owner or builder, e.g. <strong>4</strong> for S/N 4.  A label for talking to support - it doesn't have to be unique.  Empty if it was never set.
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>version</strong> and <strong>version_date</strong>
-</td><td style="padding: 4px; vertical-align: top;" valign="top"> The Rosetta O/S version and date shown at the bottom of the main panel, e.g. <em>1.0 beta 1.1</em> and <em>23 October 2026</em>.
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> The <span class="rosetta">Rosetta</span> O/S version and date shown at the bottom of the main panel, e.g. <em>1.0 beta 1.1</em> and <em>23 October 2026</em>.
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>reported_at</strong>
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> When the machine sent the report, by the machine's own clock (local time).
 </td></tr></table>
@@ -105,10 +105,10 @@
 <hr/>
 <h1 id="Common-tasks">Common tasks</h1>
 <h3 id="Change-a-machine-s-serial-number">Change a machine's serial number</h3>
-<p>On the machine, in a terminal (replace <strong><em>NewSN</em></strong> with the new serial number to be assigned to this Rosetta system):
+<p>On the machine, in a terminal (replace <strong><em>NewSN</em></strong> with the new serial number to be assigned to this <span class="rosetta">Rosetta</span> system):
 </p>
 <div class="indent"><code class="escaped">echo NewSN &gt; ~/.config/Rosetta/serial</code>
-</div><p class="vspace">Then either run <strong>Update Rosetta</strong>, or send a report straight away:
+</div><p class="vspace">Then either run <strong>Update <span class="rosetta">Rosetta</span></strong>, or send a report straight away:
 </p>
 <div class="indent"><code class="escaped">python3 ~/linuxcnc/configs/Rosetta/Rosetta_Setup/Rosetta_Report_Version.py</code>
 </div><p class="vspace">Nothing needs to change on the server.  The machine keeps the same row in the Machine Tracker, which now shows the new number.  The older lines in reb_reports.jsonl keep the old number; they can be left alone (see <em>Remove old or test reports</em> to tidy them).
@@ -147,7 +147,7 @@
   <p>Links marked <span class="online-eg">↗</span><span class="local-only"> and shown in brown</span> open on the Internet. Without a connection, use another computer or a phone.
      The latest version of this manual is at <a class="online" href="https://rosetta.colvintools.com/Rosetta_Support_Manual/" target="_blank" rel="noopener">https://rosetta.colvintools.com/Rosetta_Support_Manual/</a>.</p>
   <div class="footer-links">
-    <div><a href="../Rosetta_User_Manual/Overview.html">About the Rosetta System</a><br>
+    <div><a href="../Rosetta_User_Manual/Overview.html">About the <span class="rosetta">Rosetta</span> System</a><br>
       <a class="online" href="https://rosetta.colvintools.com/TermsofUse.html" target="_blank" rel="noopener">Terms of Use</a></div>
     <div class="footer-contact">Questions or comments?<br>
       <a href="mailto:ColvinTools@Gmail.com">ColvinTools@Gmail.com</a></div>

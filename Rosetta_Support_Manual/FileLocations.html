@@ -25,12 +25,12 @@
   <h1>File Locations</h1>
   <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li class="toc-l0"><a href="#Per-machine-files-not-in-the-repository">Per-machine files (not in the repository)</a></li><li class="toc-l0"><a href="#home-linuxcnc-configs-Rosetta">~/linuxcnc/configs/Rosetta</a></li><li class="toc-l0"><a href="#Rosetta-Custom">Rosetta_Custom/</a></li><li class="toc-l0"><a href="#Rosetta-Display">Rosetta_Display/</a></li><li class="toc-l0"><a href="#Rosetta-Setup">Rosetta_Setup/</a></li><li class="toc-l0"><a href="#Rosetta-Subroutines">Rosetta_Subroutines/</a></li><li class="toc-l0"><a href="#Other-files-in-the-top-folder">Other files in the top folder</a></li><li class="toc-l0"><a href="#docs">docs/</a></li></ul></nav>
   <div class="content">
-<p class="note"><strong>Note:</strong> ~ is the Linux shorthand for the home folder of whoever is logged in: /home/<em>username</em>.  On a Rosetta that is /home/rosetta, or /home/reuben on machines built before November 2026, so commands written with ~ work on both.  The terminal and the file manager's address bar understand ~; a few other places don't (G-code's LOGOPEN, for one) and need the full path.</p>
+<p class="note"><strong>Note:</strong> ~ is the Linux shorthand for the home folder of whoever is logged in: /home/<em>username</em>.  On a <span class="rosetta">Rosetta</span> that is /home/rosetta, or /home/reuben on machines built before November 2026, so commands written with ~ work on both.  The terminal and the file manager's address bar understand ~; a few other places don't (G-code's LOGOPEN, for one) and need the full path.</p>
 
-<p>All Rosetta files are kept in the Git repository on  <a class="online" href="https://github.com/RichColvin/Rosetta" rel="noopener" target="_blank" title="Opens on the Internet">GitHub</a> (web site), and installed at
+<p>All <span class="rosetta">Rosetta</span> files are kept in the Git repository on  <a class="online" href="https://github.com/RichColvin/Rosetta" rel="noopener" target="_blank" title="Opens on the Internet">GitHub</a> (web site), and installed at
 </p>
 <div class="indent">~/linuxcnc/configs/Rosetta
-</div><p class="vspace"><strong>Update Rosetta</strong> (<strong>Rosetta_Update.sh</strong>) pulls the latest versions of these files from GitHub - see <a href="UpdatingRosetta.html">Updating Rosetta</a>.  The only per-machine settings file lives outside the repository, in ~/Documents.
+</div><p class="vspace"><strong>Update <span class="rosetta">Rosetta</span></strong> (<strong>Rosetta_Update.sh</strong>) pulls the latest versions of these files from GitHub - see <a href="UpdatingRosetta.html">Updating <span class="rosetta">Rosetta</span></a>.  The only per-machine settings file lives outside the repository, in ~/Documents.
 </p>
 <hr/>
 <h1 id="Per-machine-files-not-in-the-repository">Per-machine files (not in the repository)</h1>
@@ -55,9 +55,9 @@
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> ~/<strong>Rosetta_Update.sh</strong>
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> An old copy left by the installer.  Not used - ignore it.
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> ~/linuxcnc/configs/Rosetta/<strong>Rosetta.local.ini</strong>, <strong>Rosetta.local.hal</strong>, Rosetta_Display/<strong>Rosetta_PostGUI_v1.local.hal</strong>, Rosetta_Display/<strong>Rosetta_Splash.local.ngc</strong>
-</td><td style="padding: 4px; vertical-align: top;" valign="top"> Generated at every launch from Rosetta.ini / Rosetta.hal / Rosetta_PostGUI_v1.hal and RosettaSet_v1.ini - these are what LinuxCNC actually loads.  <span style="color: red;">Never edit them</span> - they are overwritten at the next start.  See <a href="LaunchingRosetta.html">Launching Rosetta</a>.
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> Generated at every launch from Rosetta.ini / Rosetta.hal / Rosetta_PostGUI_v1.hal and RosettaSet_v1.ini - these are what LinuxCNC actually loads.  <span style="color: red;">Never edit them</span> - they are overwritten at the next start.  See <a href="LaunchingRosetta.html">Launching <span class="rosetta">Rosetta</span></a>.
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> ~/linuxcnc/configs/Rosetta/<strong>gcode/</strong>
-</td><td style="padding: 4px; vertical-align: top;" valign="top"> Operator's G-code programs (not in the repository).  AXIS's Open dialog starts here.  No file here may start with <strong>Rosetta</strong> or be named <strong>M100</strong> - <strong>M199</strong> - startup stops if one does (see <a href="RosettaLaunch.html">Rosetta_Launch.sh</a>).
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> Operator's G-code programs (not in the repository).  AXIS's Open dialog starts here.  No file here may start with <strong><span class="rosetta">Rosetta</span></strong> or be named <strong>M100</strong> - <strong>M199</strong> - startup stops if one does (see <a href="RosettaLaunch.html">Rosetta_Launch.sh</a>).
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> ~/linuxcnc/configs/Rosetta/<strong>sim.var</strong>
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> LinuxCNC's parameter file (written while it runs).
 </td></tr></table>
@@ -69,7 +69,7 @@
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> What the desktop icon runs: generates the .local files, then starts LinuxCNC on Rosetta.local.ini.
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> No
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>Rosetta_Settings.sh</strong>
-</td><td style="padding: 4px; vertical-align: top;" valign="top"> Starts the Rosetta Settings program.
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> Starts the <span class="rosetta">Rosetta</span> Settings program.
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> No
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>Rosetta_Change_Network.sh</strong>
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> Sets up the Mesa cards' addresses (base 10.10.10.10, expansion 10.10.10.11) and the Raspberry Pi's wired connection (10.10.10.100); <strong>check</strong> shows which cards answer.  See <a href="Mesa7i92.html">Mesa 7i92</a>.
@@ -107,7 +107,7 @@
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> LinuxCNC tool table.
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> Yes*
 </td></tr></table>
-<p><span style="color: red;">*</span> These are tracked in Git, so <strong>Update Rosetta</strong> stashes local changes to them - see <a href="UpdatingRosetta.html">Updating Rosetta</a>.
+<p><span style="color: red;">*</span> These are tracked in Git, so <strong>Update <span class="rosetta">Rosetta</span></strong> stashes local changes to them - see <a href="UpdatingRosetta.html">Updating <span class="rosetta">Rosetta</span></a>.
 </p>
 <h1 id="Rosetta-Display">Rosetta_Display/</h1>
 <table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="35%"> <span style="color: white;"> <strong>File</strong></span>
@@ -121,7 +121,7 @@
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>Rosetta_PostGUI_v1.hal</strong>
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> HAL wiring for the panel's ENA buttons and status (template for the .local copy).
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>Rosetta_Settings.py</strong>, <strong>Rosetta_Settings_v1.ui</strong>
-</td><td style="padding: 4px; vertical-align: top;" valign="top"> The standalone Rosetta Settings program.
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> The standalone <span class="rosetta">Rosetta</span> Settings program.
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>rosetta_settings_io.py</strong>
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> Shared reader/writer for RosettaSet_v1.ini.
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>Rosetta_Settings_Restore.py</strong>
@@ -143,13 +143,13 @@
 <table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="35%"> <span style="color: white;"> <strong>File</strong></span>
 </td><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>Purpose</strong></span>
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>Rosetta_Generate_Local_Ini.py</strong>
-</td><td style="padding: 4px; vertical-align: top;" valign="top"> Builds Rosetta.local.ini and the .local.hal files at each launch (see <a href="LaunchingRosetta.html">Launching Rosetta</a>).
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> Builds Rosetta.local.ini and the .local.hal files at each launch (see <a href="LaunchingRosetta.html">Launching <span class="rosetta">Rosetta</span></a>).
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>Rosetta_Install_Debian_13_Trixie.sh</strong>
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> Installer for new systems (<a href="InstallationAndSetupForDebian13Trixie.html">Installation and Setup for Debian 13 Trixie</a>); sets up the base card with Rosetta_Change_Network.sh.
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>Rosetta_Update_Settings.py</strong>
-</td><td style="padding: 4px; vertical-align: top;" valign="top"> Run by Rosetta_Update.sh: adds new settings to this machine's RosettaSet_v1.ini (see <a href="UpdatingRosetta.html">Updating Rosetta</a>).
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> Run by Rosetta_Update.sh: adds new settings to this machine's RosettaSet_v1.ini (see <a href="UpdatingRosetta.html">Updating <span class="rosetta">Rosetta</span></a>).
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>Rosetta_Add_Shortcuts.sh</strong>
-</td><td style="padding: 4px; vertical-align: top;" valign="top"> Adds the Rosetta and Gcode folder shortcuts, once.  Run by the installer and by updates.
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> Adds the <span class="rosetta">Rosetta</span> and Gcode folder shortcuts, once.  Run by the installer and by updates.
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>Rosetta_Set_Serial_Number.sh</strong>
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> Asks for this machine's serial number.  Run by the installer, and by updates until one is given.
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>Rosetta_Report_Version.py</strong>
@@ -193,7 +193,7 @@
   <p>Links marked <span class="online-eg">↗</span><span class="local-only"> and shown in brown</span> open on the Internet. Without a connection, use another computer or a phone.
      The latest version of this manual is at <a class="online" href="https://rosetta.colvintools.com/Rosetta_Support_Manual/" target="_blank" rel="noopener">https://rosetta.colvintools.com/Rosetta_Support_Manual/</a>.</p>
   <div class="footer-links">
-    <div><a href="../Rosetta_User_Manual/Overview.html">About the Rosetta System</a><br>
+    <div><a href="../Rosetta_User_Manual/Overview.html">About the <span class="rosetta">Rosetta</span> System</a><br>
       <a class="online" href="https://rosetta.colvintools.com/TermsofUse.html" target="_blank" rel="noopener">Terms of Use</a></div>
     <div class="footer-contact">Questions or comments?<br>
       <a href="mailto:ColvinTools@Gmail.com">ColvinTools@Gmail.com</a></div>

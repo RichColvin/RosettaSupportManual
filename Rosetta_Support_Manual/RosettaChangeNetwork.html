@@ -26,7 +26,7 @@
   <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li class="toc-l0"><a href="#Purpose">Purpose</a></li><li class="toc-l0"><a href="#How-it-is-run">How it is run</a></li><li class="toc-l1"><a href="#Parameters">Parameters</a></li><li class="toc-l0"><a href="#Setting-up-a-card-base-or-expansion">Setting up a card (base or expansion)</a></li><li class="toc-l0"><a href="#Programs-it-calls">Programs it calls</a></li><li class="toc-l0"><a href="#Files-it-references">Files it references</a></li><li class="toc-l0"><a href="#What-it-changes">What it changes</a></li><li class="toc-l0"><a href="#Notes-for-support">Notes for support</a></li><li class="toc-l0"><a href="#Related-pages">Related pages</a></li></ul></nav>
   <div class="content">
 
-<p><span style="color: navy;"><strong>Rosetta’s Key Programs:</strong></span> <a href="RosettaKeyPrograms.html">Overview</a> · <a href="RosettaLaunch.html">Rosetta_Launch.sh</a> · <a href="RosettaSettings.html">Rosetta_Settings.sh</a> · <a href="RosettaBackup.html">Rosetta_Backup.sh</a> · <a href="RosettaUpdate.html">Rosetta_Update.sh</a> · <a class="selflink" href="RosettaChangeNetwork.html">Rosetta_Change_Network.sh</a> · <a href="RosettaInstall.html">Rosetta_Install_Debian_13_Trixie.sh</a>
+<p><span style="color: navy;"><strong><span class="rosetta">Rosetta</span>’s Key Programs:</strong></span> <a href="RosettaKeyPrograms.html">Overview</a> · <a href="RosettaLaunch.html">Rosetta_Launch.sh</a> · <a href="RosettaSettings.html">Rosetta_Settings.sh</a> · <a href="RosettaBackup.html">Rosetta_Backup.sh</a> · <a href="RosettaUpdate.html">Rosetta_Update.sh</a> · <a class="selflink" href="RosettaChangeNetwork.html">Rosetta_Change_Network.sh</a> · <a href="RosettaInstall.html">Rosetta_Install_Debian_13_Trixie.sh</a>
 </p><hr/>
 <h1 id="Purpose">Purpose</h1>
 <p>Rosetta_Change_Network.sh sets up the private wired network between the Raspberry Pi and the Mesa 7i92 card(s) for the two-box hardware:
@@ -41,7 +41,7 @@
 </td></tr><tr><td style="padding: 4px;" valign="top"> Raspberry Pi wired connection ("Wired Ethernet")
 </td><td style="padding: 4px;" valign="top"> 10.10.10.100 - no gateway or DNS (the Pi's internet stays on Wi-Fi)
 </td></tr></table>
-<p class="vspace">It can also write the Rosetta firmware to a new card, put the Raspberry Pi back on the old 192.168.1.120 address, and check which cards answer.  See <a href="Mesa7i92.html">Mesa 7i92</a> for the cards and their W5/W6 jumpers.
+<p class="vspace">It can also write the <span class="rosetta">Rosetta</span> firmware to a new card, put the Raspberry Pi back on the old 192.168.1.120 address, and check which cards answer.  See <a href="Mesa7i92.html">Mesa 7i92</a> for the cards and their W5/W6 jumpers.
 </p>
 <h1 id="How-it-is-run">How it is run</h1>
 <p>From a terminal (there is no desktop icon).  Close LinuxCNC first - the script stops if it's running.
@@ -101,7 +101,7 @@
 </li><li><strong>The Pi's "Wired Ethernet" network connection</strong> (stored by NetworkManager, so it survives a restart), with autoconnect priority 10 so the Pi uses that one.  If the Pi has spare connections with the same name (from running the installer more than once), it offers to delete them.
 </li></ul><h1 id="Notes-for-support">Notes for support</h1>
 <ul><li><strong>Undo a card:</strong> put its W5/W6 jumpers back to the factory setting and it answers at 192.168.1.121 again.  Undo the Pi with <strong>back</strong>.
-</li><li><strong>Which address the software uses:</strong> at each launch, Rosetta_Generate_Local_Ini.py uses 192.168.1.121 for the base card while the Pi is on 192.168.1.x, and 10.10.10.10 otherwise - so a machine works before and after the move.  <strong>Expansion Box - Connected</strong> needs the 10.10.10.x network; with it ticked on 192.168.1.x, Rosetta refuses to start and says why.
+</li><li><strong>Which address the software uses:</strong> at each launch, Rosetta_Generate_Local_Ini.py uses 192.168.1.121 for the base card while the Pi is on 192.168.1.x, and 10.10.10.10 otherwise - so a machine works before and after the move.  <strong>Expansion Box - Connected</strong> needs the 10.10.10.x network; with it ticked on 192.168.1.x, <span class="rosetta">Rosetta</span> refuses to start and says why.
 </li><li><strong>"No card answered at 192.168.1.121"</strong>: check the cable, the card's power, that W5/W6 are at the factory setting, and that the Pi is on 192.168.1.x (<strong>check</strong>).
 </li><li><strong>"Changing the 'Wired Ethernet' connection failed"</strong>: list the connections with <strong>nmcli con show</strong>.
 </li><li>Try <strong>--dry-run</strong> first when unsure - it shows exactly what would be run.
@@ -109,7 +109,7 @@
 <ul><li><a href="Mesa7i92.html">Mesa 7i92</a>
 </li><li><a href="HardwareBuild.html">Hardware Build</a>
 </li><li><a href="RosettaInstall.html">Rosetta_Install_Debian_13_Trixie.sh</a>
-</li><li><a href="UpdatingRosetta.html">Updating Rosetta</a> - going back to software from before the two-box design
+</li><li><a href="UpdatingRosetta.html">Updating <span class="rosetta">Rosetta</span></a> - going back to software from before the two-box design
 </li></ul>
 <table border="0" width="100%"><tr><td valign="top">  
 </td></tr></table>
@@ -126,7 +126,7 @@
   <p>Links marked <span class="online-eg">↗</span><span class="local-only"> and shown in brown</span> open on the Internet. Without a connection, use another computer or a phone.
      The latest version of this manual is at <a class="online" href="https://rosetta.colvintools.com/Rosetta_Support_Manual/" target="_blank" rel="noopener">https://rosetta.colvintools.com/Rosetta_Support_Manual/</a>.</p>
   <div class="footer-links">
-    <div><a href="../Rosetta_User_Manual/Overview.html">About the Rosetta System</a><br>
+    <div><a href="../Rosetta_User_Manual/Overview.html">About the <span class="rosetta">Rosetta</span> System</a><br>
       <a class="online" href="https://rosetta.colvintools.com/TermsofUse.html" target="_blank" rel="noopener">Terms of Use</a></div>
     <div class="footer-contact">Questions or comments?<br>
       <a href="mailto:ColvinTools@Gmail.com">ColvinTools@Gmail.com</a></div>

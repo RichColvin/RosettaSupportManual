@@ -27,7 +27,7 @@
   <div class="content">
 
 <h1 id="Key-Notes">Key Notes</h1>
-<p>Rosetta's screens are built with GladeVCP.  All the files are in ~/linuxcnc/configs/Rosetta/Rosetta_Display.
+<p><span class="rosetta">Rosetta</span>'s screens are built with GladeVCP.  All the files are in ~/linuxcnc/configs/Rosetta/Rosetta_Display.
 </p>
 
 <table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="200px"> <span style="color: white;"> <strong>File</strong></span>
@@ -39,10 +39,10 @@
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>Rosetta_main.py</strong>
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> The one Python handler for all three panels above (each process runs its own copy).  Because they are separate processes, they can only share information through HAL pins or RosettaSet_v1.ini.
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>Rosetta_PostGUI_v1.hal</strong>
-</td><td style="padding: 4px; vertical-align: top;" valign="top"> Loaded after the GUI starts: wires the panel's ENA buttons and indicator pins into HAL.  (LinuxCNC actually loads the generated Rosetta_PostGUI_v1.local.hal copy - see <a href="LaunchingRosetta.html">Launching Rosetta</a>.)
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> Loaded after the GUI starts: wires the panel's ENA buttons and indicator pins into HAL.  (LinuxCNC actually loads the generated Rosetta_PostGUI_v1.local.hal copy - see <a href="LaunchingRosetta.html">Launching <span class="rosetta">Rosetta</span></a>.)
 </td></tr></table>
 <h1 id="The-Settings-program-is-not-GladeVCP">The Settings program is not GladeVCP</h1>
-<p>The <strong>Rosetta Settings</strong> program (<strong>Rosetta_Settings.py</strong> with <strong>Rosetta_Settings_v1.ui</strong>) is a standalone GTK program, run from the Applications menu or <strong>Rosetta_Settings.sh</strong>.  It only runs while LinuxCNC is <strong>not</strong> running, and writes its settings to ~/Documents/<strong>RosettaSet_v1.ini</strong>, which the next launch reads.  See <a href="RosettaSettings.html">Rosetta_Settings.sh</a>.
+<p>The <strong><span class="rosetta">Rosetta</span> Settings</strong> program (<strong>Rosetta_Settings.py</strong> with <strong>Rosetta_Settings_v1.ui</strong>) is a standalone GTK program, run from the Applications menu or <strong>Rosetta_Settings.sh</strong>.  It only runs while LinuxCNC is <strong>not</strong> running, and writes its settings to ~/Documents/<strong>RosettaSet_v1.ini</strong>, which the next launch reads.  See <a href="RosettaSettings.html">Rosetta_Settings.sh</a>.
 </p>
 <h1 id="Data-types">Data types</h1>
 <p>Widget and HAL pin data types must match - see <a href="DataTypes.html">Data Types</a>.
@@ -66,7 +66,7 @@
   <p>Links marked <span class="online-eg">↗</span><span class="local-only"> and shown in brown</span> open on the Internet. Without a connection, use another computer or a phone.
      The latest version of this manual is at <a class="online" href="https://rosetta.colvintools.com/Rosetta_Support_Manual/" target="_blank" rel="noopener">https://rosetta.colvintools.com/Rosetta_Support_Manual/</a>.</p>
   <div class="footer-links">
-    <div><a href="../Rosetta_User_Manual/Overview.html">About the Rosetta System</a><br>
+    <div><a href="../Rosetta_User_Manual/Overview.html">About the <span class="rosetta">Rosetta</span> System</a><br>
       <a class="online" href="https://rosetta.colvintools.com/TermsofUse.html" target="_blank" rel="noopener">Terms of Use</a></div>
     <div class="footer-contact">Questions or comments?<br>
       <a href="mailto:ColvinTools@Gmail.com">ColvinTools@Gmail.com</a></div>
