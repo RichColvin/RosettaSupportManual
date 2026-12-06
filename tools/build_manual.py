@@ -30,13 +30,29 @@
 #       Pages the contents page doesn't link get none.
 #   Running it twice changes nothing the second time. Standard library
 #   only. The same as the Rosetta repo's docs/build_manuals.py (User
-#   Manual and Gcode Library), without their software-version line.
+#   Manual and Gcode Library).
+#
+#   This manual has no software of its own to read a version from (it
+#   isn't shipped to the Pi - see the README), so its version line
+#   (between <!--version--> and <!--/version-->, same place as the
+#   other two manuals') is only ever set when asked for explicitly:
+#
+#       python3 tools/build_manual.py --version "O/S 1.0 Beta 1.25 - 06 December 2026"
+#
+#   Whenever Rosetta's version changes (the five O/S labels in the
+#   Rosetta repo, and docs/build_manuals.py run there), run this with
+#   the exact same text so the two stay in step - there is no automatic
+#   link between the two repositories. Run without --version and the
+#   version line already on each page is left exactly as it is.
 #
 # Version
 #   1.0 - 21 November 2026
 #   1.1 - 03 December 2026 - "Rosetta" in its own font: a
 #         <span class="rosetta"> joins its word to the text either side
 #         in the search index, and the Previous / Next links show it too
+#   1.2 - 06 December 2026 - --version, to set the header's version
+#         line by hand (kept in step with Rosetta's own by whoever
+#         bumps it, not read from anywhere automatically)
 #
 # Copyright (c) 2026 Colvin Tools and Brainwave Embedded.
 #
@@ -47,6 +63,7 @@ import html
 import json
 import os
 import re
+import sys
 from html.parser import HTMLParser
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -144,6 +161,14 @@ def parse(path):
 
 
 def main():
+    version = None
+    args = sys.argv[1:]
+    if args:
+        if args[0] == "--version" and len(args) == 2:
+            version = args[1]
+        else:
+            sys.exit("Usage: build_manual.py [--version \"O/S 1.0 Beta 1.25 - 06 December 2026\"]")
+
     base = os.path.join(REPO, FOLDER)
     pages = {f: parse(os.path.join(base, f)) for f in sorted(os.listdir(base)) if f.endswith(".html")}
 
@@ -180,9 +205,15 @@ def main():
         if "<!--pager-->" not in new:
             new = new.replace("</main>", "<!--pager--><!--/pager-->\n</main>", 1)
         new = re.sub(r"<!--pager-->.*?<!--/pager-->", lambda m: "<!--pager-->" + pager + "<!--/pager-->", new, flags=re.S)
+        if version is not None and "<!--version-->" in new:
+            stamp = html.escape(version)
+            new = re.sub(r"<!--version-->.*?<!--/version-->",
+                         lambda m: "<!--version-->" + stamp + "<!--/version-->", new, flags=re.S)
         if new != text:
             open(path, "w", encoding="utf-8").write(new)
     print("%s: %d pages, %d in contents order, search index %d KB" % (FOLDER, len(pages), len(order), len(js) // 1024))
+    if version is not None:
+        print("Version line set to:", version)
 
 
 if __name__ == "__main__":

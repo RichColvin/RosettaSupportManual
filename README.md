@@ -16,7 +16,7 @@ installed on every Rosetta), it is not copied to the Raspberry Pi.
 | `Rosetta_Support_Manual/` | The manual: plain HTML pages, `index.html` is the contents page. Open any page in a browser — no web server needed. |
 | `Rosetta_Support_Manual/rosetta-docs.css`, `rosetta-docs.js` | The look and the search / picture zoom, the same as the User Manual's except for the **dark grey header** (the User Manual's is navy, so readers can tell at a glance which manual they're in). |
 | `Rosetta_Support_Manual/search-index.js` | Made by the build tool — don't edit. |
-| `tools/build_manual.py` | Rebuilds the search index and each page's Previous / Next links. |
+| `tools/build_manual.py` | Rebuilds the search index and each page's Previous / Next links, and (with `--version`) the header's version line. |
 
 ## Editing
 
@@ -37,6 +37,18 @@ installed on every Rosetta), it is not copied to the Raspberry Pi.
 3. If you change `rosetta-docs.css` or `rosetta-docs.js`, make the same change in the
    Rosetta repo's `Rosetta_User_Manual/` and `Rosetta_Gcode_Library/` copies (apart
    from the header colour, `--header`), so the manuals stay alike.
+4. This manual's header shows the same version line as the other two, but there's no
+   automatic link between the two repositories - it isn't shipped to the Pi, so there's
+   nothing on a machine to read a version from. Whenever Rosetta's version changes (the
+   five O/S labels, and `docs/build_manuals.py` run in the Rosetta repo), run this here
+   too, with the exact same text:
+
+   ```bash
+   python3 tools/build_manual.py --version "O/S 1.0 Beta 1.25 - 06 December 2026"
+   ```
+
+   Leaving off `--version` (step 2, above) never changes the version line already on a
+   page - only an explicit `--version` does.
 
 ## History
 
