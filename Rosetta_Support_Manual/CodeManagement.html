@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Code Management – Rosetta Support Manual</title>
+<link rel="stylesheet" href="rosetta-docs.css">
+<script src="search-index.js" defer></script>
+<script src="rosetta-docs.js" defer></script>
+<link rel="icon" type="image/png" href="Images/RosettaLogo.png">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html">
+    <img src="Images/RosettaLogo-White.png" alt="" width="44" height="44">
+    <span class="brand-lines"><span class="brand-text"><span class="brand-name">Rosetta</span> <span class="brand-section">Support Manual</span></span></span>
+  </a>
+  <nav class="site-nav" aria-label="Manuals">
+    <a href="index.html">Contents</a>
+    <a href="https://rosetta.colvintools.com/Rosetta_User_Manual/">User Manual</a>
+  </nav>
+</header>
+<main class="page">
+  <p class="crumbs"><a href="index.html">Support Manual</a> <span aria-hidden="true">›</span> <span>Code Management</span></p>
+  <h1>Code Management</h1>
+  <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li class="toc-l0"><a href="#GitHub-Repositories">GitHub Repositories</a></li><li class="toc-l0"><a href="#Branches-in-the-Rosetta-Repository">Branches in the Rosetta Repository</a></li><li class="toc-l0"><a href="#Who-Can-Push-Where">Who Can Push Where</a></li><li class="toc-l0"><a href="#From-GitHub-to-the-Website-GoDaddy">From GitHub to the Website (GoDaddy)</a></li><li class="toc-l1"><a href="#What-Isnt-Published-From-GitHub">What Isn't Published From GitHub</a></li><li class="toc-l0"><a href="#The-Machine-Tracker">The Machine Tracker</a></li><li class="toc-l0"><a href="#The-Old-Rose-Engine-Butler-Repository">The Old Rose Engine Butler Repository</a></li></ul></nav>
+  <div class="content">
+
+<p>How <span class="rosetta">Rosetta</span>'s code, documentation, and website fit together: the GitHub repositories, how a change in one of them ends up on the live website, and where to look when something isn't where you expect it.
+</p>
+
+<table border="0" width="100%"><tr><td valign="top">
+<hr/>
+</td></tr></table>
+<h1 id="GitHub-Repositories">GitHub Repositories</h1>
+<p>All under <a class="online" href="https://github.com/RichColvin" rel="noopener" target="_blank" title="Opens on the Internet">github.com/RichColvin</a>:
+</p>
+<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="20%"> <span style="color: white;"> <strong>Repository</strong></span>
+</td><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>What It Holds</strong></span>
+</td><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="15%"> <span style="color: white;"> <strong>On the Pi?</strong></span>
+</td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>Rosetta</strong>
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> The LinuxCNC configuration itself - every Rosetta_*.py/.sh/.hal/.ini file, the installer, and the User Manual and Gcode Library (Rosetta_User_Manual/, Rosetta_Gcode_Library/).
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> Yes - <strong>git clone</strong>d straight onto every machine; <strong>Update <span class="rosetta">Rosetta</span></strong> is a <strong>git pull</strong>.
+</td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>RosettaSupportManual</strong>
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> This manual (Rosetta_Support_Manual/) - more technical topics than the User Manual, not meant to be a machine's starting point.
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> No - website only.
+</td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>Rosetta-Website</strong>
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> The rest of rosetta.colvintools.com that isn't a manual - its home page, About This Site, Terms of Use, the Forum link, and the publish script itself (publish/rosetta_publish.sh - see below).
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> No - website only.
+</td></tr></table>
+<p class="note"><strong>Note:</strong> the same GoDaddy account, and the same publish script, also serves four sites that have nothing to do with <span class="rosetta">Rosetta</span> - Sharpening-Handbook, BKBoK, ColvinGardens and ColvinTools, each its own repository under the same GitHub account. They're mentioned here only so that a change to <strong>publish/rosetta_publish.sh</strong> is understood to affect all five sites, not just this one.
+</p>
+
+<table border="0" width="100%"><tr><td valign="top">
+<hr/>
+</td></tr></table>
+<h1 id="Branches-in-the-Rosetta-Repository">Branches in the Rosetta Repository</h1>
+<p>RosettaSupportManual and Rosetta-Website each only ever have a <strong>main</strong> branch. The Rosetta repository is where the branching happens:
+</p><ul><li><strong>main</strong> - what every machine in the field updates to. <strong>Rosetta_Update.sh</strong> pulls whichever branch a machine is on, and that should always be <strong>main</strong> for a customer's machine.
+</li><li><strong>dev-rich</strong> - everyday development: fixes, small features, and <strong>docs/Rosetta_Tracker.md</strong> (a running list, in the repository itself, of what's open, untested, or recently settled - not published anywhere on the website). <strong>main</strong> is fast-forwarded to it (never merged the other way) once something on it is ready for the field.
+</li><li>Longer-running feature branches, started from <strong>dev-rich</strong> and merged back into it when finished, so work that isn't ready for the field yet doesn't hold up everyday fixes.
+</li></ul><p class="vspace">As of 06 December 2026:
+</p>
+<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="20%"> <span style="color: white;"> <strong>Branch</strong></span>
+</td><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>Status</strong></span>
+</td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>main</strong>, <strong>dev-rich</strong>
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> Identical - <strong>main</strong> is caught up to <strong>dev-rich</strong>.
+</td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>dev</strong>, <strong>cjp-dev</strong>, <strong>holtzapffel</strong>, <strong>rosette-3d</strong>, <strong>roy-geochuck</strong>
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> Already fully merged into <strong>dev-rich</strong> - nothing on them isn't already on <strong>main</strong>. Safe to delete; left alone here only because nobody has needed to yet.
+</td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>dev-chuck</strong>
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>Not</strong> merged - its last commit (02 August 2026, before the <strong>dev-rich</strong> convention started on 12 October 2026) predates most of what's since been built. Check with Chuck before touching it; it may simply be abandoned.
+</td></tr></table>
+
+<table border="0" width="100%"><tr><td valign="top">
+<hr/>
+</td></tr></table>
+<h1 id="Who-Can-Push-Where">Who Can Push Where</h1>
+<p>GitHub access is per-repository, not per-account-in-general: an account (or its SSH key) that can push to one Colvin Tools repository isn't automatically able to push to another one, even under the same GitHub organization/owner. The Rosetta Pi's own SSH key, for instance, could push to <strong>Rosetta</strong> from the start, but needed to be added as a collaborator on <strong>RosettaSupportManual</strong> separately the first time it needed to push there.
+</p>
+<p class="vspace">If a push fails with <strong>"Permission to ... denied"</strong>, that's the usual cause - add the account as a collaborator on that specific repository (its GitHub page, Settings &gt; Collaborators), not a sign anything is broken.
+</p>
+
+<table border="0" width="100%"><tr><td valign="top">
+<hr/>
+</td></tr></table>
+<h1 id="From-GitHub-to-the-Website-GoDaddy">From GitHub to the Website (GoDaddy)</h1>
+<p>rosetta.colvintools.com is hosted on GoDaddy (cPanel), on the same account as colvintools.com and a few unrelated sites. A cPanel cron job runs <strong>Rosetta-Website</strong>'s <strong>publish/rosetta_publish.sh</strong> every 15 minutes, which keeps the live site in step with each repository's <strong>main</strong> branch - nobody uploads anything by hand for what this script covers.
+</p>
+<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="25%"> <span style="color: white;"> <strong>From (repo, branch)</strong></span>
+</td><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>To (on the website)</strong></span>
+</td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> Rosetta (main), Rosetta_User_Manual/
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> rosetta.colvintools.com/Rosetta_User_Manual/
+</td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> Rosetta (main), Rosetta_Gcode_Library/
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> rosetta.colvintools.com/Rosetta_Gcode_Library/
+</td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> RosettaSupportManual (main), Rosetta_Support_Manual/
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> rosetta.colvintools.com/Rosetta_Support_Manual/
+</td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> Rosetta-Website (main), everything else in the repo
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> rosetta.colvintools.com itself (home page, About This Site, Terms of Use, …)
+</td></tr></table>
+<p class="vspace">A manual folder is made an <em>exact</em> copy of the repository's - a page deleted in GitHub disappears from the site too. <strong>Edit pages in GitHub, not in cPanel's File Manager</strong> - a hand edit to a published manual page is silently overwritten the next time that repository changes.
+</p>
+<p class="vspace">A change reaches the website only once it's on <strong>main</strong> - pushing to <strong>dev-rich</strong> alone does nothing here. Expect up to about 15 minutes after a push to <strong>main</strong> before it shows up live.
+</p>
+<h2 id="What-Isnt-Published-From-GitHub">What Isn't Published From GitHub</h2>
+<p>Three things on the Rosetta site are deliberately left alone by the publish script, and are <strong>not</strong> in any GitHub repository:
+</p><ul><li>The <strong>Forum</strong> (colvintools.com/Rosetta/Forum/) - a separate PmWiki installation, outside this whole publishing mechanism.
+</li><li><strong>/Support/</strong> - the version-report scripts (<strong>reb_report.php</strong>, <strong>reb_report_view.php</strong>), their data (<strong>reb_reports.jsonl</strong>), and the <strong>.htaccess</strong>/<strong>.htpasswd</strong> protecting the <a href="MachineTracker.html">Machine Tracker</a>. These are changed by hand through GoDaddy's File Manager (or FTP) - see <a href="MachineTracker.html">Machine Tracker</a> for the full list of files and what each does. Because they aren't version-controlled, there's no history of changes to them and no backup beyond whatever copy happens to exist locally - worth keeping that in mind before editing one by hand.
+</li><li>The old <strong>/UserManual/</strong> and <strong>/Gcode/</strong> folders - left as redirect-only <strong>.htaccess</strong> files, sending old PmWiki addresses to the current manual pages.
+</li></ul>
+
+<table border="0" width="100%"><tr><td valign="top">
+<hr/>
+</td></tr></table>
+<h1 id="The-Machine-Tracker">The Machine Tracker</h1>
+<p>Each machine reports its serial number and software version at every update, to <strong>/Support/reb_report.php</strong>; the <a href="MachineTracker.html">Machine Tracker</a> page shows the latest report from every machine that's checked in. It's part of the same GoDaddy hosting as the manuals, but - like the rest of <strong>/Support/</strong> - isn't published from GitHub; see <a href="MachineTracker.html">Machine Tracker (Serial Numbers and Version Reports)</a> for how it works, what's reported, and the common tasks (changing a serial number, removing old reports, and so on).
+</p>
+
+<table border="0" width="100%"><tr><td valign="top">
+<hr/>
+</td></tr></table>
+<h1 id="The-Old-Rose-Engine-Butler-Repository">The Old Rose Engine Butler Repository</h1>
+<p>Before 02 November 2026 this was <strong>RoseEngineButler/RoseEngineButler</strong> on GitHub; it was renamed and transferred to <strong>RichColvin/Rosetta</strong>, and GitHub keeps the old address forwarding to the new one automatically.
+</p>
+<p class="vspace"><span style="color: #b22222;"><strong>Never create a new repository at the old RoseEngineButler/RoseEngineButler address.</strong></span> Doing so would take over the name GitHub is currently using for the forward, breaking it for anyone (or anything) still using the old address.
+</p>
+
+<table border="0" width="100%"><tr><td valign="top">
+</td></tr></table>
+
+
+
+
+  </div>
+<!--pager--><nav class="pager" aria-label="Previous and next page"><a class="pager-prev" href="InstallationAndCheckoutList.html"><span>Previous</span>Installation and Checkout List</a><a class="pager-contents" href="index.html"><span>Support Manual</span>Contents</a><a class="pager-next" href="DataTypes.html"><span>Next</span>Data Types</a></nav><!--/pager-->
+</main>
+<footer class="site-footer">
+  <p>Links marked <span class="online-eg">↗</span><span class="local-only"> and shown in brown</span> open on the Internet. Without a connection, use another computer or a phone.
+     The latest version of this manual is at <a class="online" href="https://rosetta.colvintools.com/Rosetta_Support_Manual/" target="_blank" rel="noopener">https://rosetta.colvintools.com/Rosetta_Support_Manual/</a>.</p>
+  <div class="footer-links">
+    <div><a href="../Rosetta_User_Manual/Overview.html">About the <span class="rosetta">Rosetta</span> System</a><br>
+      <a class="online" href="https://rosetta.colvintools.com/TermsofUse.html" target="_blank" rel="noopener">Terms of Use</a></div>
+    <div class="footer-contact">Questions or comments?<br>
+      <a href="mailto:ColvinTools@Gmail.com">ColvinTools@Gmail.com</a></div>
+  </div>
+  <p class="copyright">Copyright © 2026 Colvin Tools and Brainwave Embedded.</p>
+</footer>
+</body>
+</html>
