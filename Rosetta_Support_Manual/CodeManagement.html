@@ -39,7 +39,10 @@
 </td><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>What It Holds</strong></span>
 </td><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="15%"> <span style="color: white;"> <strong>On the Pi?</strong></span>
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>Rosetta</strong>
-</td><td style="padding: 4px; vertical-align: top;" valign="top"> The LinuxCNC configuration itself - every Rosetta_*.py/.sh/.hal/.ini file, the installer, and the User Manual and Gcode Library (Rosetta_User_Manual/, Rosetta_Gcode_Library/).
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> The LinuxCNC configuration itself - every Rosetta_*.py/.sh/.hal/.ini file and the installer - plus:
+<ul><li><strong>Rosetta_User_Manual/</strong> - the User Manual
+</li><li><strong>Rosetta_Gcode_Library/</strong> - the Gcode Library
+</li></ul>
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> Yes - <strong>git clone</strong>d straight onto every machine; <strong>Update <span class="rosetta">Rosetta</span></strong> is a <strong>git pull</strong>.
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>RosettaSupportManual</strong>
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> This manual (Rosetta_Support_Manual/) - more technical topics than the User Manual, not meant to be a machine's starting point.
@@ -105,7 +108,7 @@
 <p>Three things on the Rosetta site are deliberately left alone by the publish script, and are <strong>not</strong> in any GitHub repository:
 </p><ul><li>The <strong>Forum</strong> (colvintools.com/Rosetta/Forum/) - a separate PmWiki installation, outside this whole publishing mechanism.
 </li><li><strong>/Support/</strong> - the version-report scripts (<strong>reb_report.php</strong>, <strong>reb_report_view.php</strong>), their data (<strong>reb_reports.jsonl</strong>), and the <strong>.htaccess</strong>/<strong>.htpasswd</strong> protecting the <a href="MachineTracker.html">Machine Tracker</a>. These are changed by hand through GoDaddy's File Manager (or FTP) - see <a href="MachineTracker.html">Machine Tracker</a> for the full list of files and what each does. Because they aren't version-controlled, there's no history of changes to them and no backup beyond whatever copy happens to exist locally - worth keeping that in mind before editing one by hand.
-</li><li>The old <strong>/UserManual/</strong> and <strong>/Gcode/</strong> folders - left as redirect-only <strong>.htaccess</strong> files, sending old PmWiki addresses to the current manual pages.
+</li><li>The old <strong>/UserManual/</strong> and <strong>/Gcode/</strong> folders - left as redirect-only <strong>.htaccess</strong> files, sending old PmWiki addresses to the current manual pages. These moved because the manuals themselves were rewritten from PmWiki to plain HTML - the same rewrite that let them be put onto the operator's Rosetta desktop for offline use (see the User Manual's build tool, <strong>docs/build_manuals.py</strong>, in the Rosetta repository).
 </li></ul>
 
 <table border="0" width="100%"><tr><td valign="top">
