@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Building a New System – Rosetta Support Manual</title>
+<link rel="stylesheet" href="rosetta-docs.css">
+<script src="search-index.js" defer></script>
+<script src="rosetta-docs.js" defer></script>
+<link rel="icon" type="image/png" href="Images/RosettaLogo.png">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html">
+    <img src="Images/RosettaLogo-White.png" alt="" width="44" height="44">
+    <span class="brand-lines"><span class="brand-text"><span class="brand-name">Rosetta</span> <span class="brand-section">Support Manual</span></span></span>
+  </a>
+  <nav class="site-nav" aria-label="Manuals">
+    <a href="index.html">Contents</a>
+    <a href="https://rosetta.colvintools.com/Rosetta_User_Manual/">User Manual</a>
+  </nav>
+</header>
+<main class="page">
+  <p class="crumbs"><a href="index.html">Support Manual</a> <span aria-hidden="true">›</span> <span>Building a New System</span></p>
+  <h1>Building a New System</h1>
+  <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li class="toc-l0"><a href="#A-Word-About-Hardware">A Word About Hardware</a></li><li class="toc-l0"><a href="#The-Tasks">The Tasks</a></li></ul></nav>
+  <div class="content">
+
+<p>This page is the starting point for building your own <span class="rosetta">Rosetta</span> from scratch: hardware, software, checkout, and getting it running. The tasks below are in the order most builders follow; each links to the page with the full detail. <em>See also <a href="RosettaKeyPrograms.html"><span class="rosetta">Rosetta</span>'s Key Programs</a> once it's running, and the <a class="online" href="https://colvintools.com/Rosetta/Forum/index.php" rel="noopener" target="_blank" title="Opens on the Internet">User Forum</a> for other builders' experience.</em>
+</p>
+
+<h1 id="A-Word-About-Hardware">A Word About Hardware</h1>
+<table style="border-collapse: collapse; border: 0px solid darkgray; margin-bottom: 12px;"><tr><td style="text-align: left; vertical-align: top; padding: 10px; border-style: solid; border-color: black; border-width: thin; background-color: #fff2cc;" valign="top">
+<p><span class="rosetta">Rosetta</span>'s hardware, firmware, cabling diagrams, installer, and update scripts are all built around one specific set of parts - see <a href="HardwareParts.html">Hardware Parts</a> - centered on the Raspberry Pi 5, the Mesa 7i92TH Ethernet Anything I/O card, and StepperOnline DM542T digital stepper drives. Building your own system with that hardware is exactly what the rest of this page is for, and everything from wiring through software is written up for it.
+</p>
+<p class="vspace">We also want people to be free to build a system with different hardware if they'd rather - that's a reasonable thing to want to do, and it's your machine to build as you choose. Going in with a clear idea of what that choice means is worth it, though:
+</p><ul><li>You're largely on your own to make it work. We're glad to help with a standard build in the same depth as always, but we have limited or no ability to help diagnose or support a different hardware combination.
+</li><li>Software updates may not work on your system. Updates assume the standard hardware's addressing, firmware, and pin mapping, and may not apply cleanly - or at all - to something else, so plan on maintaining that part of the system yourself too.
+</li><li>The Mesa card's firmware and pin mapping (and everything built on top of it in the HAL file) are custom to this hardware's wiring. A different card, or a generic I/O board, won't match it without rework of your own.
+</li><li>The installer and update scripts assume this exact hardware and OS (Raspberry Pi 5, Debian 13 Trixie). Running them against something else is likely to fail partway through, possibly leaving the system partly configured.
+</li><li>The E-Stop, limit switch, and signal tower wiring is safety-related. If you substitute parts there, have the wiring checked by someone qualified before relying on it.
+</li></ul></td></tr></table>
+
+<h1 id="The-Tasks">The Tasks</h1>
+<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px; width: 30px;" valign="top"> <span style="color: white;"> <strong>#</strong></span>
+</td><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px; width: 220px;" valign="top"> <span style="color: white;"> <strong>Task</strong></span>
+</td><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>What It Covers</strong></span>
+</td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> 1
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> <a href="HardwareBuild.html">Decide how to build it</a>
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> With the <span class="rosetta">Rosetta</span> PCB (less wiring, the signal tower's relays built in), or without it (the Mesa card's headers brought out to screw-terminal breakout boards). Both give the same machine and run the same software.
+</td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> 2
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> <a href="HardwareParts.html">Get the parts</a>
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> One parts list for both builds, marked with which build each part is for and which are only needed for the optional expansion box.
+</td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> 3
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> <a href="HardwareBuildCommonSteps.html">Build the hardware</a>
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> The base box (and, if wanted, the expansion box): case, power, network, the Mesa card(s), the stepper drives and motors, and - <a href="HardwareBuildWithRosettaPCB.html">with the PCB</a> or <a href="HardwareBuildWithoutPCB.html">without it</a> - the E-Stop, limit switch, and signal tower wiring if used.
+</td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> 4
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> <a href="InstallationAndSetupForDebian13Trixie.html">Install and set up the software</a>
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> Puts Debian 13 Trixie and LinuxCNC on the Raspberry Pi, sets up networking to the Mesa card(s) at their permanent addresses, and runs <span class="rosetta">Rosetta</span>'s own installer.
+</td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> 5
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> <a href="InstallationAndCheckoutList.html">Complete the Installation and Checkout List</a>
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> A printable checklist to work through and keep with the machine, confirming every part of a new build actually works before it's relied on.
+</td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> 6
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> <a href="LaunchingRosetta.html">Understand how <span class="rosetta">Rosetta</span> starts up</a>
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> What happens, in order, each time <span class="rosetta">Rosetta</span> launches - useful background for the new system you've just brought up, and for any troubleshooting later.
+</td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> 7
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> <a href="RosettaUpdate.html">Keep it updated</a>
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> <em>Rosetta_Update.sh</em> pulls the latest software and lists what changed - something to run regularly once the machine is in service.
+</td></tr></table>
+
+  </div>
+<!--pager--><nav class="pager" aria-label="Previous and next page"><a class="pager-prev" href="AxisMapping.html"><span>Previous</span>Axis Mapping (HAL to Hardware)</a><a class="pager-contents" href="index.html"><span>Support Manual</span>Contents</a><a class="pager-next" href="HardwareBuild.html"><span>Next</span>Hardware Build for the <span class="rosetta">Rosetta</span></a></nav><!--/pager-->
+</main>
+<footer class="site-footer">
+  <p>Links marked <span class="online-eg">↗</span><span class="local-only"> and shown in brown</span> open on the Internet. Without a connection, use another computer or a phone.
+     The latest version of this manual is at <a class="online" href="https://rosetta.colvintools.com/Rosetta_Support_Manual/" target="_blank" rel="noopener">https://rosetta.colvintools.com/Rosetta_Support_Manual/</a>.</p>
+  <div class="footer-links">
+    <div><a href="../Rosetta_User_Manual/Overview.html">About the <span class="rosetta">Rosetta</span> System</a><br>
+      <a class="online" href="https://rosetta.colvintools.com/TermsofUse.html" target="_blank" rel="noopener">Terms of Use</a></div>
+    <div class="footer-contact">Questions or comments?<br>
+      <a href="mailto:ColvinTools@Gmail.com">ColvinTools@Gmail.com</a></div>
+  </div>
+  <p class="copyright">Copyright © 2026 Colvin Tools and Brainwave Embedded.</p>
+</footer>
+</body>
+</html>
