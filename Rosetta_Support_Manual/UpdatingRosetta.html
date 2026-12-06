@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Signal Tower Relays – Rosetta Support Manual</title>
+<title>Updating Rosetta - Branches, Local Changes, and Going Back – Rosetta Support Manual</title>
 <link rel="stylesheet" href="rosetta-docs.css">
 <script src="search-index.js" defer></script>
 <script src="rosetta-docs.js" defer></script>
@@ -21,24 +21,75 @@
   </nav>
 </header>
 <main class="page">
-  <p class="crumbs"><a href="index.html">Support Manual</a> <span aria-hidden="true">›</span> <span>Signal Tower Relays</span></p>
-  <h1>Signal Tower Relays</h1>
-  
+  <p class="crumbs"><a href="index.html">Support Manual</a> <span aria-hidden="true">›</span> <span>Updating <span class="rosetta">Rosetta</span></span></p>
+  <h1>Updating <span class="rosetta">Rosetta</span></h1>
+  <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li class="toc-l0"><a href="#Branches">Branches</a></li><li class="toc-l0"><a href="#Local-changes-you-made-by-hand-the-stash">Local changes you made by hand (the stash)</a></li><li class="toc-l0"><a href="#Going-back-to-an-earlier-version">Going back to an earlier version</a></li></ul></nav>
   <div class="content">
 
-<div class="img imgcaption"><span class="frame rfloat"> <img alt="" src="Images/SignalTowerRelays.png" width="600px"/><br/><span class="caption"><strong>Signal Tower Relay Connections</strong></span></span></div>
-<h1 id="Key-Notes">Key Notes</h1>
-<p>The connections to the Mesa 7i92 is based on the <a href="MesaBoardPinToAxisMapping.html">Mesa 7i92TH Pin Mapping</a>.
-</p>
-<p class="vspace">This is based on a relay operating at +5 VDC.
-</p>
-<p class="vspace">There are other relays which operate at +3 to 3.3 VDC, or other voltages.  The red VCC line will need to be adjusted to match the relay’s voltage requirements.
+<p>This page covers what <a href="RosettaUpdate.html">Rosetta_Update.sh</a> doesn't: which branch a machine updates, what happens to local edits the update can't cleanly reapply, and what to check before putting an older version of the software back on a machine. If you came here for how the update program itself runs, see <a href="RosettaUpdate.html">Rosetta_Update.sh - Update Rosetta</a> instead.
 </p>
 
-<table border="0" width="100%"><tr><td valign="top">  
+<table border="0" width="100%"><tr><td valign="top">
+<hr/>
 </td></tr></table>
+<h1 id="Branches">Branches</h1>
+<p><strong>git pull</strong> (the first thing Rosetta_Update.sh does) always updates whichever branch the machine is currently on - it doesn't switch branches itself. Check which one with:
+</p>
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<p>git branch --show-current
+</p></td></tr></table>
+<p class="vspace">Customer machines should be on <strong>main</strong> - that's the branch Rosetta_Launch.sh's menu entries, the installer, and the published manuals all assume. Development machines may be on <strong>dev-rich</strong> or a feature branch while something is being tried out before it reaches <strong>main</strong>.
+</p>
+<p class="vspace">To put a machine on a different branch, close <span class="rosetta">Rosetta</span> and <span class="rosetta">Rosetta</span> Settings first, then:
+</p>
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<p>cd ~/linuxcnc/configs/Rosetta <br class="clearboth"/>
+git checkout &lt;branch name&gt;
+</p></td></tr></table>
+<p class="vspace">Nothing needs to be run afterwards - Rosetta_Launch.sh regenerates Rosetta.local.ini and the .local HAL files from whichever files are now checked out, the next time <span class="rosetta">Rosetta</span> starts.
+</p>
 
+<table border="0" width="100%"><tr><td valign="top">
+<hr/>
+</td></tr></table>
+<h1 id="Local-changes-you-made-by-hand-the-stash">Local changes you made by hand (the stash)</h1>
+<p>If a machine has hand edits to a tracked file - most often Rosetta_Custom/Rosetta_Tool.tbl or Rosetta_Custom/Rosetta_Custom.hal - Rosetta_Update.sh sets them aside with <strong>git stash</strong> before pulling, and puts them back afterwards with <strong>git stash pop</strong>. That normally happens with no message at all.
+</p>
+<p class="vspace">It only becomes visible to the operator when the update changed the <em>same lines</em> the local edit touched: <strong>git stash pop</strong> then can't reapply the change cleanly, so it leaves the stash in place (rather than guessing) and the update prints <strong>"local changes could not be re-applied"</strong>. The pulled files are exactly as they came from GitHub - nothing is lost, the local edit is just sitting in the stash instead of back in the file.
+</p>
+<p class="vspace">To find it:
+</p>
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<p>cd ~/linuxcnc/configs/Rosetta <br class="clearboth"/>
+git stash list
+</p></td></tr></table>
+<p class="vspace">The one Rosetta_Update.sh made is named <strong>Rosetta_Update <em>date time</em></strong>. To see what's in it without touching anything:
+</p>
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<p>git stash show -p stash@{0}
+</p></td></tr></table>
+<p class="vspace">Use the edit shown there to make the same change again by hand in the current file, rather than running <strong>git stash pop</strong> straight away - popping a stash that no longer applies cleanly leaves conflict markers in the file instead of the change. Once the edit is back in by hand, drop the stash so it doesn't come up again:
+</p>
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<p>git stash drop stash@{0}
+</p></td></tr></table>
 
+<table border="0" width="100%"><tr><td valign="top">
+<hr/>
+</td></tr></table>
+<h1 id="Going-back-to-an-earlier-version">Going back to an earlier version</h1>
+<p>Checking out an older commit or tag works the same way as switching branches (<strong>git checkout &lt;commit or tag&gt;</strong>), but two things need to be checked by hand first if the version being gone back to predates the two-box design (merged into <strong>main</strong> 20 October 2026):
+</p><ul><li><strong>Copy ~/Documents/RosettaSet_v1.ini aside first.</strong> The two-box code changed what <strong>channel_assignments</strong> stores (10 channels instead of 8); an older version may not read a settings file the two-box code has since changed, or may read it in a way that doesn't match the channels the operator expects. Keep the current file somewhere safe before checking out the older version, so it can be put back afterwards.
+</li><li><strong>Put the network back if it's been moved.</strong> If this box's Mesa card(s) were ever moved onto the 10.10.10.x network (part of the two-box setup), an older version expects the base card at its pre-two-box address on 192.168.1.x instead. Run:
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px; margin-top: 10px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<p>bash ~/linuxcnc/configs/Rosetta/Rosetta_Change_Network.sh back
+</p></td></tr></table>
+<p class="vspace">before starting the older software, and move the card's jumpers back to the factory setting (both down) if they were changed. See <a href="RosettaChangeNetwork.html">Rosetta_Change_Network.sh</a> for what that command does.
+</p></li></ul><p class="vspace">Going back to <strong>main</strong> afterwards reverses both steps: put the network onto 10.10.10.x again (if this box uses it) with <strong>Rosetta_Change_Network.sh base</strong> (and <strong>expansion</strong>, if there's an expansion box), and put the saved RosettaSet_v1.ini back if it was replaced.
+</p>
+
+<table border="0" width="100%"><tr><td valign="top">
+</td></tr></table>
 
 
 
