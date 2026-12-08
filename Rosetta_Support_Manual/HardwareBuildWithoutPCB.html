@@ -23,7 +23,7 @@
 <main class="page">
   <p class="crumbs"><a href="index.html">Support Manual</a> <span aria-hidden="true">›</span> <span>Hardware Build - Without the <span class="rosetta">Rosetta</span> PCB</span></p>
   <h1>Hardware Build - Without the <span class="rosetta">Rosetta</span> PCB</h1>
-  <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li class="toc-l0"><a href="#Power-Connections">Power Connections</a></li><li class="toc-l0"><a href="#Network-Connections">Network Connections</a></li><li class="toc-l0"><a href="#Base-Box">Base Box</a></li><li class="toc-l1"><a href="#Stepper-motor-drivers-channels-00-05">Stepper motor drivers (channels 00 - 05)</a></li><li class="toc-l1"><a href="#Limit-jacks-E-stop-button-and-signal-tower">Limit jacks, E-stop button and signal tower</a></li><li class="toc-l1"><a href="#Other-terminals">Other terminals</a></li><li class="toc-l0"><a href="#Expansion-Box">Expansion Box</a></li><li class="toc-l1"><a href="#Stepper-motor-drivers-channels-06-09">Stepper motor drivers (channels 06 - 09)</a></li><li class="toc-l1"><a href="#Limit-jacks">Limit jacks</a></li><li class="toc-l1"><a href="#Other-terminals_">Other terminals</a></li><li class="toc-l0"><a href="#Connecting-a-DM542T-driver">Connecting a DM542T driver</a></li><li class="toc-l0"><a href="#Limit-switches-and-E-stop-button">Limit switches and E-stop button</a></li><li class="toc-l0"><a href="#Signal-tower">Signal tower</a></li></ul></nav>
+  <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li class="toc-l0"><a href="#Power-Connections">Power Connections</a></li><li class="toc-l0"><a href="#Network-Connections">Network Connections</a></li><li class="toc-l0"><a href="#Base-Box">Base Box</a></li><li class="toc-l1"><a href="#Stepper-motor-drivers-channels-00-05">Stepper motor drivers (channels 00 - 05)</a></li><li class="toc-l1"><a href="#Limit-jacks-E-stop-button-and-signal-tower">Limit jacks, E-stop button and signal tower</a></li><li class="toc-l1"><a href="#Other-terminals">Other terminals</a></li><li class="toc-l0"><a href="#Expansion-Box">Expansion Box</a></li><li class="toc-l1"><a href="#Stepper-motor-drivers-channels-06-09">Stepper motor drivers (channels 06 - 09)</a></li><li class="toc-l1"><a href="#Limit-jacks">Limit jacks</a></li><li class="toc-l1"><a href="#Other-terminals_">Other terminals</a></li><li class="toc-l0"><a href="#Connecting-a-DM542T-driver">Connecting a DM542T driver</a></li><li class="toc-l0"><a href="#Enable-pull-up-resistors">Enable pull-up resistors</a></li><li class="toc-l0"><a href="#Limit-switches-and-E-stop-button">Limit switches and E-stop button</a></li><li class="toc-l0"><a href="#Signal-tower">Signal tower</a></li></ul></nav>
   <div class="content">
 
 <p><span style="color: navy;"><strong>Building a <span class="rosetta">Rosetta</span>:</strong></span> <a href="HardwareParts.html">1. Parts</a> · <a href="HardwareBuildCommonSteps.html">2. Common build steps</a> · <a href="HardwareBuildWithRosettaPCB.html">3a. With the <span class="rosetta">Rosetta</span> PCB</a> · <a class="selflink" href="HardwareBuildWithoutPCB.html">3b. Without the PCB</a> · <a href="InstallationAndSetupForDebian13Trixie.html">4. Software</a>
@@ -137,7 +137,7 @@
 </td></tr></table>
 <h2 id="Other-terminals">Other terminals</h2>
 <ul><li><strong>GND:</strong> P2 terminals 10, 12, 14, 16, 18, 20, 22, 24; P1 terminals 10, 12, 14, 16.
-</li><li><strong>5 V:</strong> P1 terminals 18, 20, 22, 24 (with the card's W3 jumper up).  <span style="color: red;">Never connect these to a GND terminal or to the 24 V supply.</span>  Whether they can power the three relay modules is <span style="color: red;"><strong>To be confirmed</strong></span>.
+</li><li><strong>5 V:</strong> P1 terminals 18, 20, 22, 24 (with the card's W3 jumper up).  Terminals 18, 20 and 22 feed the <a href="#Enable-pull-up-resistors">enable pull-up resistors</a>.  <span style="color: red;">Never connect these to a GND terminal or to the 24 V supply.</span>  Whether they can power the three relay modules is <span style="color: red;"><strong>To be confirmed</strong></span>.
 </li><li><strong>Leave unconnected:</strong> P1 terminals 9, 11, 15, 17, 19, 23 (they drove channels 06 and 07 on the earlier 8-channel boxes) and terminal 26 on each header.
 </li><li><strong>Spare inputs:</strong> P2 terminal 21; P1 terminals 3, 7.
 </li></ul><hr/>
@@ -197,6 +197,7 @@
 </td></tr></table>
 <h2 id="Other-terminals_">Other terminals</h2>
 <ul><li><strong>GND:</strong> P2 terminals 10, 12, 14, 16, 18, 20, 22, 24.
+</li><li><strong>5 V:</strong> none - its P1 header isn't used.  The <a href="#Enable-pull-up-resistors">enable pull-up resistors</a> for channels 06 - 09 take 5 V from the base box.
 </li><li><strong>Leave unconnected:</strong> terminal 25 and terminal 26.
 </li><li><strong>Spare input:</strong> terminal 21.
 </li></ul>
@@ -214,12 +215,39 @@
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>DIR+</strong>
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> the channel's <strong>Dir</strong> terminal
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>ENA+</strong>
-</td><td style="padding: 4px; vertical-align: top;" valign="top"> the channel's <strong>Enable</strong> terminal
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> the channel's <strong>Enable</strong> terminal, which also has a 470 ohm resistor to 5 V - see <a href="#Enable-pull-up-resistors">Enable pull-up resistors</a>
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>PUL-</strong>, <strong>DIR-</strong>, <strong>ENA-</strong>
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> joined together, then to a <strong>GND</strong> terminal on the same breakout board - terminal 10 (the <strong>Common</strong> column above).  All the drivers on one breakout board can share that terminal.
 </td></tr></table>
 <p class="vspace"><span style="color: red;"><strong>On the P1 board, terminals 18, 20, 22 and 24 are 5 V, not GND</strong></span> - never connect the drivers' - terminals to them.
 </p>
+
+<table border="0" width="100%"><tr><td valign="top">
+<hr/>
+</td></tr></table>
+<h1 id="Enable-pull-up-resistors">Enable pull-up resistors</h1>
+<p>Each channel's <strong>Enable</strong> terminal needs a <strong>470 ohm resistor</strong> (1/4 W) from it to a <strong>5 V</strong> terminal - one resistor per channel, 10 in all with the expansion box.  The <span class="rosetta">Rosetta</span> PCB doesn't need them.
+</p>
+<p class="vspace"><strong>Why:</strong> before LinuxCNC starts, and after it exits, nothing drives the Enable pins - only the card's weak built-in pull-up holds them up, at about 2.1 - 2.3 V.  Some DM542T drivers read that as "off" and some as "on", so without the resistors some motors stay powered and locked while <span class="rosetta">Rosetta</span> isn't running (found on S/N 000: channels 00 and 01 stayed on, 02 - 05 didn't).  With the resistor the pin sits at about 3.4 V while the axis is off, so every driver is firmly off; when the axis is on, the card pulls the pin low (about 0.3 V) and the driver runs normally.
+</p>
+
+<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="90px"> <span style="color: white;"> <strong>Channels</strong></span>
+</td><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>One end of each resistor to</strong></span>
+</td><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>Other end to (5 V)</strong></span>
+</td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>00 - 03</strong>
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> Base box P2 board, Enable terminals 4, 8, 15, 23
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> Base box P1 board, terminal 18
+</td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>04 - 05</strong>
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> Base box P1 board, Enable terminals 4, 8
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> Base box P1 board, terminal 20
+</td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>06 - 09</strong>
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> Expansion box P2 board, Enable terminals 4, 8, 15, 23
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> Base box P1 board, terminal 22 (the expansion box has no 5 V terminal of its own)
+</td></tr></table>
+<ul><li>The resistor goes <strong>to 5 V</strong>, not to GND - to GND it does nothing.
+</li><li>Several resistors can share one 5 V terminal.  <span style="color: red;">Never connect a 5 V terminal to a GND terminal or to the 24 V supply.</span>
+</li><li><strong>Check each channel:</strong> with LinuxCNC not running, each motor shaft should turn freely by hand (driver off).  Start <span class="rosetta">Rosetta</span>, turn the machine on and switch the axis on: it should hold and jog normally.  Switch it off, close <span class="rosetta">Rosetta</span>, and it should turn freely again.
+</li></ul>
 
 <table border="0" width="100%"><tr><td valign="top">
 <hr/>
