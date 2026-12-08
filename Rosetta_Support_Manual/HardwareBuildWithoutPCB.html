@@ -137,7 +137,7 @@
 </td></tr></table>
 <h2 id="Other-terminals">Other terminals</h2>
 <ul><li><strong>GND:</strong> P2 terminals 10, 12, 14, 16, 18, 20, 22, 24; P1 terminals 10, 12, 14, 16.
-</li><li><strong>5 V:</strong> P1 terminals 18, 20, 22, 24 (with the card's W3 jumper up).  Terminals 18, 20 and 22 feed the <a href="#Enable-pull-up-resistors">enable pull-up resistors</a>.  <span style="color: red;">Never connect these to a GND terminal or to the 24 V supply.</span>  Whether they can power the three relay modules is <span style="color: red;"><strong>To be confirmed</strong></span>.
+</li><li><strong>5 V:</strong> P1 terminals 18, 20, 22, 24 (with the card's W3 jumper up).  Terminals 18, 20 and 22 feed the <a href="#Enable-pull-up-resistors">enable pull-up resistors</a>; terminal 24 feeds the <a href="#Signal-tower">signal tower relay modules</a>' VCC.  <span style="color: red;">Never connect these to a GND terminal or to the 24 V supply.</span>
 </li><li><strong>Leave unconnected:</strong> P1 terminals 9, 11, 15, 17, 19, 23 (they drove channels 06 and 07 on the earlier 8-channel boxes) and terminal 26 on each header.
 </li><li><strong>Spare inputs:</strong> P2 terminal 21; P1 terminals 3, 7.
 </li></ul><hr/>
@@ -269,7 +269,7 @@
 <table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="160px"> <span style="color: white;"> <strong>Relay module terminal</strong></span>
 </td><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>Connect to</strong></span>
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>VCC</strong>
-</td><td style="padding: 4px; vertical-align: top;" valign="top"> +5 VDC
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> +5 V - P1 terminal 24 (all three modules can share it)
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>IN</strong>
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> its breakout board terminal (table above): Relay Module 1 - P2 terminal 25; Relay Module 2 - P1 terminal 25; Relay Module 3 - P1 terminal 13
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>GND</strong>
