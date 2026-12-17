@@ -27,7 +27,7 @@
   <div class="content">
 <p class="note"><strong>Note:</strong> ~ is the Linux shorthand for the home folder of whoever is logged in: /home/<em>username</em>.  On a <span class="rosetta">Rosetta</span> that is /home/rosetta, or /home/reuben on machines built before November 2026, so commands written with ~ work on both.  The terminal and the file manager's address bar understand ~; a few other places don't (G-code's LOGOPEN, for one) and need the full path.</p>
 
-<p><span style="color: navy;"><strong><span class="rosetta">Rosetta</span>’s Key Programs:</strong></span> <a href="RosettaKeyPrograms.html">Overview</a> · <a href="RosettaLaunch.html">Rosetta_Launch.sh</a> · <a href="RosettaSettings.html">Rosetta_Settings.sh</a> · <a href="RosettaBackup.html">Rosetta_Backup.sh</a> · <a href="RosettaUpdate.html">Rosetta_Update.sh</a> · <a href="RosettaChangeNetwork.html">Rosetta_Change_Network.sh</a> · <a class="selflink" href="RosettaInstall.html">Rosetta_Install_Debian_13_Trixie.sh</a>
+<p><span style="color: #191970;"><strong><span class="rosetta">Rosetta</span>’s Key Programs:</strong></span> <a href="RosettaKeyPrograms.html">Overview</a> · <a href="RosettaLaunch.html">Rosetta_Launch.sh</a> · <a href="RosettaSettings.html">Rosetta_Settings.sh</a> · <a href="RosettaBackup.html">Rosetta_Backup.sh</a> · <a href="RosettaUpdate.html">Rosetta_Update.sh</a> · <a href="RosettaChangeNetwork.html">Rosetta_Change_Network.sh</a> · <a class="selflink" href="RosettaInstall.html">Rosetta_Install_Debian_13_Trixie.sh</a>
 </p><hr/>
 <h1 id="Purpose">Purpose</h1>
 <p>Rosetta_Setup/Rosetta_Install_Debian_13_Trixie.sh finishes setting up a new Raspberry Pi for <span class="rosetta">Rosetta</span>: the wired network, the Mesa card, the key files and the extra programs.  It is one step of <a href="InstallationAndSetupForDebian13Trixie.html">Installation and Setup for Debian 13 Trixie</a>; it does <strong>not</strong> install LinuxCNC or download <span class="rosetta">Rosetta</span> - both must already be done.
@@ -37,7 +37,7 @@
 <h1 id="How-it-is-run">How it is run</h1>
 <p>Once, on a new machine, from a terminal, as the Rosetta login (not with sudo - it asks for the password when needed):
 </p>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>cd ~/linuxcnc/configs/Rosetta/Rosetta_Setup <br class="clearboth"/>
 bash Rosetta_Install_Debian_13_Trixie.sh
 </p></td></tr></table>
@@ -71,8 +71,8 @@ bash Rosetta_Install_Debian_13_Trixie.sh
 </li><li><strong>Rosetta_Update.sh</strong>
 </li><li>Rosetta_Setup/<strong>RosettaSet_v1.ini</strong> - the starting settings
 </li></ul><h1 id="Files-and-folders-it-creates">Files and folders it creates</h1>
-<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="45%"> <span style="color: white;"> <strong>File or folder</strong></span>
-</td><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>Notes</strong></span>
+<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #191970; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="45%"> <span style="color: white;"> <strong>File or folder</strong></span>
+</td><td style="background-color: #191970; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>Notes</strong></span>
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> "Wired Ethernet" network connection
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> Moved to 10.10.10.100 by Rosetta_Change_Network.sh.
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> /usr/lib/firmware/hm2/hostmot2/<strong>7i92t_Rosetta.*</strong>, <strong>PIN_Rosetta_34.vhd</strong>
@@ -109,7 +109,7 @@ bash Rosetta_Install_Debian_13_Trixie.sh
 <h1 id="Install-check">Install check</h1>
 <p><strong>Rosetta_Setup/Rosetta_Install_Check.py</strong> checks the install without changing anything (except its report, and the Rosetta.local files every start of <span class="rosetta">Rosetta</span> makes).  It can be run at any time:
 </p>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>python3 ~/linuxcnc/configs/Rosetta/Rosetta_Setup/Rosetta_Install_Check.py
 </p></td></tr></table>
 <p class="vspace">It checks: the Mesa card files, .axisrc, the gcode and ClamAV folders and the settings file; that the weekly virus scan is scheduled and the virus signatures update themselves; that LinuxCNC, mesaflash, ClamAV, MenuLibre, galculator, xfce4-screenshooter, Chromium and Claude Code are installed; the Wired Ethernet connection (10.10.10.100, no gateway) and that the base card - and the expansion card, if Expansion Box is ticked - answers; WiFi; the serial number and computer name; every entry in the <span class="rosetta">Rosetta</span> submenu, Shut Down and the hidden menus; the four desktop icons (each running something that exists, executable and trusted); the file manager's Places, the bottom-panel launchers and the one-time steps' markers; and that Rosetta.local.ini can be made.
@@ -119,7 +119,7 @@ bash Rosetta_Install_Debian_13_Trixie.sh
 <h1 id="Notes-for-support">Notes for support</h1>
 <ul><li><strong>Settings file ownership on older machines:</strong> installers before 24 October 2026 copied RosettaSet_v1.ini (and the home-folder Rosetta_Update.sh) with sudo, so on a machine installed before then they may have belonged to root.  <span class="rosetta">Rosetta</span> now replaces the settings file each time it saves it, which gives it to the Rosetta login, so this normally fixes itself.  If a save still fails, check the owner and fix it with:
 </li></ul>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>ls -l ~/Documents/RosettaSet_v1.ini <br class="clearboth"/>
 sudo chown $USER:$USER ~/Documents/RosettaSet_v1.ini
 </p></td></tr></table>

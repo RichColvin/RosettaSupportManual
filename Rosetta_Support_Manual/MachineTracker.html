@@ -29,10 +29,10 @@
 <table border="0" style="float: right; border-collapse: collapse; margin-left: 6px; margin-bottom: 6px;"><tr><td style="text-align: left; border-style: solid; border-color: gray; border-top-width: thin; border-bottom-width: 0px; border-left-width: thin; border-right-width: thin;" valign="top"> <img alt="" height="45" src="Images/SNSettings.png"/>
 </td></tr><tr><td style="text-align: left; border-style: solid; border-color: gray; border-top-width: 0px; border-bottom-width: thin; border-left-width: thin; border-right-width: thin;" valign="top"> <strong><em>S/N on the both screens</em></strong>
 </td></tr></table>
-<p><strong><span style="color: #b22222;">Key Note:</span></strong>
+<p><strong><span style="color: #CD3C21;">Key Note:</span></strong>
 </p>
 <table border="0" style="border-collapse: collapse;"><tr><td style="width: 20px; text-align: right; padding-left: 5px; padding-right: 10px; " valign="top"> <span class="pmS1">①</span>
-</td><td style="text-align: left; " valign="top"> <span style="color: #b22222;">A user ID &amp; password are required to access this report.</span> This report is only available to ColvinTools.
+</td><td style="text-align: left; " valign="top"> <span style="color: #CD3C21;">A user ID &amp; password are required to access this report.</span> This report is only available to ColvinTools.
 </td></tr></table>
 <hr/>
 <p>Each <span class="rosetta">Rosetta</span> machine reports its serial number and the <span class="rosetta">Rosetta</span> O/S version it is running every time it is updated.  The reports are collected on the support manual web site, so we can see which machines are still in use, and which <span class="rosetta">Rosetta</span> O/S version each <span class="rosetta">Rosetta</span> system runs.  This will be quite useful when an owner calls for support.
@@ -51,13 +51,13 @@
 </li><li><strong>Every update sends a report.</strong>  After <strong>Update <span class="rosetta">Rosetta</span></strong> (<strong>Rosetta_Update.sh</strong>) pulls the latest files, <strong>Rosetta_Update_Settings.py</strong> runs <strong>Rosetta_Report_Version.py</strong>, which builds the report and sends it to the server.
 </li><li><strong>The machine keeps its own copy.</strong>  Every report is written to a log on the machine first, whether or not it reaches the server.
 </li><li><strong>The server stores it.</strong> <strong>reb_report.php</strong> (on the server) adds each report it receives, as one line, to <strong>reb_reports.jsonl</strong> (on the server) .
-</li><li><strong>The tracker shows it.</strong> <strong>reb_report_view.php</strong> (the <a class="online" href="https://rosetta.colvintools.com/Support/reb_report_view.php" rel="noopener" target="_blank" title="Opens on the Internet">Machine Tracker</a>) shows one row per machine - its most recent report - newest first.  <span style="color: #b22222;">A user ID &amp; password are required to access this report.</span>
+</li><li><strong>The tracker shows it.</strong> <strong>reb_report_view.php</strong> (the <a class="online" href="https://rosetta.colvintools.com/Support/reb_report_view.php" rel="noopener" target="_blank" title="Opens on the Internet">Machine Tracker</a>) shows one row per machine - its most recent report - newest first.  <span style="color: #CD3C21;">A user ID &amp; password are required to access this report.</span>
 </li></ol><p class="vspace">A machine that is offline when it updates simply isn't reported that time.  A failed report never stops the update.  The report is not sent again later; it goes at the next update.
 </p>
 <hr/>
 <h1 id="What-is-reported">What is reported</h1>
-<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="25%"> <span style="color: white;"> <strong>Field</strong></span>
-</td><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>What it is</strong></span>
+<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #191970; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="25%"> <span style="color: white;"> <strong>Field</strong></span>
+</td><td style="background-color: #191970; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>What it is</strong></span>
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>hardware_id</strong>
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> The Raspberry Pi's own serial number, built into the board (read from /proc/cpuinfo).  Every Pi's is different, so it identifies the machine - including a home-built one - with no chance of two machines clashing.  It changes only if the Pi itself is replaced (see below).
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>serial_number</strong>
@@ -71,8 +71,8 @@
 </p>
 <hr/>
 <h1 id="Files-on-the-machine">Files on the machine</h1>
-<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="45%"> <span style="color: white;"> <strong>File</strong></span>
-</td><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>Purpose</strong></span>
+<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #191970; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="45%"> <span style="color: white;"> <strong>File</strong></span>
+</td><td style="background-color: #191970; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>Purpose</strong></span>
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> ~/.config/Rosetta/<strong>serial</strong>
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> The machine's serial number - one line, just the number.
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> ~/.config/Rosetta/<strong>report_log.jsonl</strong>
@@ -87,8 +87,8 @@
 <p>These are on the support web site's hosting (GoDaddy), in the Support Manual's own folder, rosetta.colvintools.com/Support/ (until 04 November 2026, the top folder of support.roseenginebutler.com).  They are not in the GitHub repository; they are changed by hand through GoDaddy's File Manager (or FTP).
 </p>
 
-<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="30%"> <span style="color: white;"> <strong>File</strong></span>
-</td><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>Purpose</strong></span>
+<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #191970; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="30%"> <span style="color: white;"> <strong>File</strong></span>
+</td><td style="background-color: #191970; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>Purpose</strong></span>
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>reb_report.php</strong>
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> Receives each machine's report and adds it to reb_reports.jsonl.
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>reb_reports.jsonl</strong>

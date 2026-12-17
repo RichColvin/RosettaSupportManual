@@ -59,7 +59,7 @@
 <h2 id="1-2-Download-the-LinuxCNC-Image-File">1.2 Download the LinuxCNC Image File</h2>
 <p>Download the latest file from <a class="online" href="http://linuxcnc.org/downloads" rel="noopener" target="_blank" title="Opens on the Internet">http://linuxcnc.org/downloads</a>.  
 </p>
-<p class="vspace"><span style="background-color: yellow; color: red;">Be sure to get the one for the Raspberry Pi 5.  It is probably not the 1st one on the list.</span>
+<p class="vspace"><span style="background-color: yellow; color: #CD3C21;">Be sure to get the one for the Raspberry Pi 5.  It is probably not the 1st one on the list.</span>
 </p>
 <p class="vspace"><strong><ins>KEY NOTE</ins>:</strong>  When the system gets upgraded in a later step, it will upgrade the LinuxCNC to the latest version.
 </p>
@@ -70,15 +70,15 @@
 <ol><li value="1"> Insert the microSD card into the computer, and ensure the computer sees it. The card will be completely overwritten. A 16G card is the smallest acceptable. Larger is desirable.
 </li><li value="2"> Start the <strong>Raspberry Pi Imager</strong>.  For the settings, use:
 </li></ol>
-<table style="width: calc(100% - 60px); border-collapse: collapse; border: 0px solid darkgray; margin-left: 40px;"><tr><td style="width: 125px; background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Device</span>
-</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: red;"> Raspberry Pi 5</span>
-</td></tr><tr><td style="background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> OS</span>
-</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> Use <span style="color: red;">custom</span> (the bottom selection).  Select the file you just downloaded in the prior step.
-</td></tr><tr><td style="background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Storage</span>
-</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> This is for the microSD card you just added in step a, above.  
-<p><span style="background-color: yellow; color: red;">Be sure to not select your computer’s main hard drive.</span>
-</p></td></tr><tr><td style="background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Writing</span>
-</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> This will show a summary.
+<table style="width: calc(100% - 60px); border-collapse: collapse; border: 0px solid darkgray; margin-left: 40px;"><tr><td style="width: 125px; background-color: #191970; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Device</span>
+</td><td style="background-color: #E6E6E6; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: #CD3C21;"> Raspberry Pi 5</span>
+</td></tr><tr><td style="background-color: #191970; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> OS</span>
+</td><td style="background-color: #E6E6E6; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> Use <span style="color: #CD3C21;">custom</span> (the bottom selection).  Select the file you just downloaded in the prior step.
+</td></tr><tr><td style="background-color: #191970; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Storage</span>
+</td><td style="background-color: #E6E6E6; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> This is for the microSD card you just added in step a, above.  
+<p><span style="background-color: yellow; color: #CD3C21;">Be sure to not select your computer’s main hard drive.</span>
+</p></td></tr><tr><td style="background-color: #191970; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Writing</span>
+</td><td style="background-color: #E6E6E6; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> This will show a summary.
 </td></tr></table>
 <ol><li value="3"> Click <strong>WRITE</strong>
 </li></ol><p class="vspace">An alternative is to use <a class="online" href="https://gitlab.com/bztsrc/usbimager" rel="noopener" target="_blank" title="Opens on the Internet">usbimager</a> to copy an existing SD card.
@@ -88,37 +88,37 @@
 <hr/>
 </td></tr></table>
 <h1 id="Part-2-Configure-Linux-on-the-Raspberry-Pi">Part 2 - Configure Linux on the Raspberry Pi</h1>
-<p><span style="color: blue;">A Word about Network Connections</span> <br class="clearboth"/>
+<p><span style="color: #191970;">A Word about Network Connections</span> <br class="clearboth"/>
 The Raspberry Pi has two network connections, and each has its own job:
 </p><ul><li><strong>WiFi</strong> is the Raspberry Pi's connection to the internet (for setup, updates and web pages).
 </li><li>The <strong>wired</strong> connection goes only to the Ethernet switch in the base box, which connects the Raspberry Pi to the Mesa cards.  It has no gateway and no internet, and nothing else is plugged into that switch.
 </li></ul><p class="vspace">A new Mesa card answers at its factory address, 192.168.1.121.  So during setup the Raspberry Pi's wired connection starts on 192.168.1.120 to reach it.  In Part 3, each card is given its permanent address, and the Raspberry Pi moves to 10.10.10.100:
 </p>
 
-<table style="border-collapse: collapse; border: 0px solid darkgray; margin-left: 40px;"><tr><td rowspan="2" style="width: 180px; background-color: #555555; text-align: center; vertical-align: bottom; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> <strong>Part</strong></span>
-</td><td colspan="2" style="background-color: #555555; text-align: center; vertical-align: bottom; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> <strong>IP Address</strong></span>
-</td></tr><tr><td style="width: 120px; background-color: #555555; text-align: center; vertical-align: bottom; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> <strong>Initial</strong></span>
-</td><td style="width: 120px; background-color: #555555; text-align: center; vertical-align: bottom; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> <strong>Set To</strong> (later)</span>
-</td></tr><tr><td style="background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Raspberry Pi (wired)</span>
-</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> 192.168.1.120
-</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> 10.10.10.100
-</td></tr><tr><td style="background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Base card</span>
-</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> 192.168.1.121
-</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> 10.10.10.10
-</td></tr><tr><td style="background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Expansion card</span>
-</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> 192.168.1.121
-</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> 10.10.10.11
+<table style="border-collapse: collapse; border: 0px solid darkgray; margin-left: 40px;"><tr><td rowspan="2" style="width: 180px; background-color: #191970; text-align: center; vertical-align: bottom; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> <strong>Part</strong></span>
+</td><td colspan="2" style="background-color: #191970; text-align: center; vertical-align: bottom; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> <strong>IP Address</strong></span>
+</td></tr><tr><td style="width: 120px; background-color: #191970; text-align: center; vertical-align: bottom; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> <strong>Initial</strong></span>
+</td><td style="width: 120px; background-color: #191970; text-align: center; vertical-align: bottom; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> <strong>Set To</strong> (later)</span>
+</td></tr><tr><td style="background-color: #191970; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Raspberry Pi (wired)</span>
+</td><td style="background-color: #E6E6E6; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> 192.168.1.120
+</td><td style="background-color: #E6E6E6; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> 10.10.10.100
+</td></tr><tr><td style="background-color: #191970; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Base card</span>
+</td><td style="background-color: #E6E6E6; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> 192.168.1.121
+</td><td style="background-color: #E6E6E6; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> 10.10.10.10
+</td></tr><tr><td style="background-color: #191970; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Expansion card</span>
+</td><td style="background-color: #E6E6E6; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> 192.168.1.121
+</td><td style="background-color: #E6E6E6; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> 10.10.10.11
 </td></tr></table>
 <h2 id="2-1-Start-the-Raspberry-Pi">2.1 Start the Raspberry Pi</h2>
 <p>Install the microSD card into the Raspberry Pi and start the Raspberry Pi.  When presented with the boot-up screen, continue.
 </p>
-<p class="vspace"><span style="color: red;"> Do not try to configure the WiFi by clicking on the icon at the top right of the screen.  That will mess up the startup process.</span>
+<p class="vspace"><span style="color: #CD3C21;"> Do not try to configure the WiFi by clicking on the icon at the top right of the screen.  That will mess up the startup process.</span>
 </p>
 <h2 id="2-2-Set-System-Defaults">2.2 Set System Defaults</h2>
 <p>Open a terminal emulator and enter this command:
 </p>
 
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>sudo passwd rpi-first-boot-wizard
 </p></td></tr></table>
 <p class="vspace">Set the password to something simple like “rosetta”.  You may not need this, but if the screen locks before everything is changed over to the new username, you may need this.
@@ -126,12 +126,12 @@ The Raspberry Pi has two network connections, and each has its own job:
 <p class="vspace">In the pop-up window which came at start-up, select the values as outlined below:
 </p>
 
-<table style="width: calc(100% - 60px); border-collapse: collapse; border: 0px solid darkgray; margin-left: 40px;"><tr><td style="width: 125px; background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Country</span>
-</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: red;"> United States</span>
-</td></tr><tr><td style="background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Language</span>
-</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: red;"> American English</span>
-</td></tr><tr><td style="background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Timezone</span>
-</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <em>(whatever you wish)</em>
+<table style="width: calc(100% - 60px); border-collapse: collapse; border: 0px solid darkgray; margin-left: 40px;"><tr><td style="width: 125px; background-color: #191970; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Country</span>
+</td><td style="background-color: #E6E6E6; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: #CD3C21;"> United States</span>
+</td></tr><tr><td style="background-color: #191970; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Language</span>
+</td><td style="background-color: #E6E6E6; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: #CD3C21;"> American English</span>
+</td></tr><tr><td style="background-color: #191970; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Timezone</span>
+</td><td style="background-color: #E6E6E6; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <em>(whatever you wish)</em>
 </td></tr><tr><td colspan="2" style="text-align: center; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-top-width: 0px; border-bottom-width: 0px; border-left-width: 0px; border-right-width: 0px; " valign="top"> <span class="pmL2">☑</span> Use English Language             <span class="pmL2">☑</span> Use US keyboard
 </td></tr></table>
 <p class="vspace">Click <strong>Next</strong>, and then enter this information.  
@@ -139,12 +139,12 @@ The Raspberry Pi has two network connections, and each has its own job:
 <p class="vspace">Use the username “<em>rosetta</em>”.  (Machines built before November 2026 used “reuben”.  <span class="rosetta">Rosetta</span> works with any username, but the same one on every machine keeps support simple.)
 </p>
 
-<table style="width: calc(100% - 60px); border-collapse: collapse; border: 0px solid darkgray; margin-left: 40px;"><tr><td style="width: 125px; background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Username</span>
-</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: red;"> rosetta</span>
-</td></tr><tr><td style="background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Password</span>
-</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: red;"> rosetta</span>
-</td></tr><tr><td style="background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Confirm Password</span>
-</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: red;"> rosetta</span>
+<table style="width: calc(100% - 60px); border-collapse: collapse; border: 0px solid darkgray; margin-left: 40px;"><tr><td style="width: 125px; background-color: #191970; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Username</span>
+</td><td style="background-color: #E6E6E6; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: #CD3C21;"> rosetta</span>
+</td></tr><tr><td style="background-color: #191970; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Password</span>
+</td><td style="background-color: #E6E6E6; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: #CD3C21;"> rosetta</span>
+</td></tr><tr><td style="background-color: #191970; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Confirm Password</span>
+</td><td style="background-color: #E6E6E6; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: #CD3C21;"> rosetta</span>
 </td></tr></table>
 <p class="vspace">Click <strong>Next</strong>.  
 </p>
@@ -164,23 +164,23 @@ The Raspberry Pi has two network connections, and each has its own job:
 <p class="vspace">Open a terminal emulator, and enter this command (it is a single command line).
 </p>
 
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>nmcli con add type ethernet con-name 'Wired Ethernet' ipv4.method manual ipv4.addresses 192.168.1.120/24
 </p></td></tr></table>
 <p class="vspace">The automated install in Part 3 deletes and re-creates this connection, so it does no harm if you run this more than once.
 </p>
 <p class="vspace">Test that everything works.
 </p>
-<p class="vspace"><span style="color: navy;"> 2.3.1 Test 1 <br class="clearboth"/></span>
+<p class="vspace"><span style="color: #191970;"> 2.3.1 Test 1 <br class="clearboth"/></span>
 Open a web browser and ensure you can open some web page, e.g., Google.com.  This tests the WiFi connection.  If it doesn't work, check the WiFi.
 </p>
 <p class="vspace">Close the web browser.
 </p>
-<p class="vspace"><span style="color: navy;"> 2.3.2 Test 2 <br class="clearboth"/></span>
+<p class="vspace"><span style="color: #191970;"> 2.3.2 Test 2 <br class="clearboth"/></span>
 Ping the base card at its factory address by entering this command.  Press <strong>Ctrl-C</strong> to stop it.
 </p>
 
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>ping 192.168.1.121
 </p></td></tr></table>
 <p class="vspace">If there is no reply, check that the base box is switched on, the cables are plugged into the switch, and the card's W5/W6 jumpers are at the factory setting (both down).
@@ -191,7 +191,7 @@ Ping the base card at its factory address by entering this command.  Press <stro
 <p>Open a terminal emulator, and enter this command:
 </p>
 
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>sudo raspi-config
 </p></td></tr></table>
 <p class="vspace">Select
@@ -200,26 +200,26 @@ Ping the base card at its factory address by entering this command.  Press <stro
 <div class="indent">Enter <strong>rosetta</strong>
 </div><div class="indent">The installer renames it after the serial number later (e.g. <strong>rosetta-004</strong>), so an owner's machines don't share a name on the network.
 </div></div><div class="indent"><strong>S6  Auto Login</strong>
-<div class="indent">Select <span style="color: red;"><strong>Yes</strong></span> for the question, “Would you like to automatically login to the console?”
-</div><div class="indent">Select <span style="color: red;"><strong>OK</strong></span>
-</div><div class="indent">Select <span style="color: red;"><strong>OK</strong></span> for the question, “Would you like to automatically login to the desktop?”
-</div><div class="indent">Select <span style="color: red;"><strong>OK</strong></span>
+<div class="indent">Select <span style="color: #CD3C21;"><strong>Yes</strong></span> for the question, “Would you like to automatically login to the console?”
+</div><div class="indent">Select <span style="color: #CD3C21;"><strong>OK</strong></span>
+</div><div class="indent">Select <span style="color: #CD3C21;"><strong>OK</strong></span> for the question, “Would you like to automatically login to the desktop?”
+</div><div class="indent">Select <span style="color: #CD3C21;"><strong>OK</strong></span>
 </div></div></div><p class="vspace">Select
 </p>
 <div class="indent"><strong>2 Display Options</strong>
 <div class="indent"><strong>D2 Screen Blanking</strong>
-<div class="indent">Select <span style="color: red;"><strong>No</strong></span> for the question, “Would you like to enable screen blanking?”
-</div><div class="indent">Select <span style="color: red;"><strong>OK</strong></span>
+<div class="indent">Select <span style="color: #CD3C21;"><strong>No</strong></span> for the question, “Would you like to enable screen blanking?”
+</div><div class="indent">Select <span style="color: #CD3C21;"><strong>OK</strong></span>
 </div></div></div><p class="vspace">Select
 </p>
 <div class="indent"><strong>Finish</strong>
-</div><p class="vspace">For the question, “Would you like to reboot now?”, select <span style="color: red;"><strong>Yes</strong></span>.
+</div><p class="vspace">For the question, “Would you like to reboot now?”, select <span style="color: #CD3C21;"><strong>Yes</strong></span>.
 </p>
 <h2 id="2-5-Download-the-Files-Needed">2.5 Download the Files Needed</h2>
 <p>Open a terminal session, and enter these 5 commands (the git clone command is a single line):
 </p>
 
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>mkdir linuxcnc <br class="clearboth"/>
 cd linuxcnc <br class="clearboth"/>
 mkdir configs <br class="clearboth"/>
@@ -229,7 +229,7 @@ git clone https://github.com/RichColvin/Rosetta
 <p class="vspace">Once the files have been downloaded, they will be in 
 </p>
 
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>~/linuxcnc/configs/Rosetta
 </p></td></tr></table>
 <h2 id="2-6-Clean-Up-the-Desktop">2.6 Clean Up the Desktop</h2>
@@ -250,7 +250,7 @@ git clone https://github.com/RichColvin/Rosetta
 <p>The automated install sets up the <strong>base box</strong>.  If there is an expansion box, add it afterwards (<a href="#ExpansionBox">3.2</a>).  If a script fails, every step can also be done by hand (<a href="#ByHand">3.3</a>).
 </p>
 
-<table style="border-collapse: collapse; border: 0px solid darkgray; margin-bottom: 12px;"><tr><td style="text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin; background-color: yellow;" valign="top"> <span style="color: red;">The Raspberry Pi and the Mesa cards share one 5V power supply.  Whenever a card's jumpers are moved, shut the Raspberry Pi down and switch the whole machine off first.  Never switch a card on by itself while the Raspberry Pi is running - on some power supplies that restarts the Raspberry Pi without shutting it down.</span>
+<table style="border-collapse: collapse; border: 0px solid darkgray; margin-bottom: 12px;"><tr><td style="text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin; background-color: yellow;" valign="top"> <span style="color: #CD3C21;">The Raspberry Pi and the Mesa cards share one 5V power supply.  Whenever a card's jumpers are moved, shut the Raspberry Pi down and switch the whole machine off first.  Never switch a card on by itself while the Raspberry Pi is running - on some power supplies that restarts the Raspberry Pi without shutting it down.</span>
 </td></tr></table>
 <p class="vspace"><a id="AutoInstall"></a>
 </p><h2 id="3-1-Run-the-Automated-Install-Base-Box">3.1 Run the Automated Install (Base Box)</h2>
@@ -262,26 +262,26 @@ git clone https://github.com/RichColvin/Rosetta
 </li></ol><p class="vspace">Open a terminal emulator, and enter this command:
 </p>
 
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>bash ~/linuxcnc/configs/Rosetta/Rosetta_Setup/Rosetta_Install_Debian_13_Trixie.sh
 </p></td></tr></table>
 <p class="vspace">The install asks these questions while it sets up the base card:
 </p>
 
-<table style="width: calc(100% - 60px); border-collapse: collapse; border: 0px solid darkgray; margin-left: 40px;"><tr><td style="width: 330px; background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> “Connect ONLY the card being set up…”</span>
-</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> Check that only the base card is connected, then press <strong>Enter</strong>.
-</td></tr><tr><td style="background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> “Write the <span class="rosetta">Rosetta</span> firmware to it (needed on a new card)?”</span>
-</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <strong>y</strong> for a new card.  <strong>N</strong> if the card already has the <span class="rosetta">Rosetta</span> firmware.
-</td></tr><tr><td style="background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> “Store 10.10.10.10 as this card’s address?”</span>
-</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <strong>y</strong>
-</td></tr><tr><td style="background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> “Move the Pi’s wired connection to 10.10.10.100 now?”</span>
-</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <strong>y</strong>
-</td></tr><tr><td style="background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> “Delete them (the one in use is kept)?”</span>
-</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> Only asked if there are extra wired connections.  <strong>y</strong>
-</td></tr><tr><td style="background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> “Enter this system's serial number…”</span>
-</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> The number on the machine's label, e.g. <strong>4</strong>.  Press <strong>Enter</strong> to skip - it is asked again at each update.  The computer is then named after it, e.g. <strong>rosetta-004</strong> (nothing to answer; it takes effect at the restart that ends the install).
-</td></tr><tr><td style="background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> “Shut the Pi down now?” (at the end)</span>
-</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <strong>y</strong>
+<table style="width: calc(100% - 60px); border-collapse: collapse; border: 0px solid darkgray; margin-left: 40px;"><tr><td style="width: 330px; background-color: #191970; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> “Connect ONLY the card being set up…”</span>
+</td><td style="background-color: #E6E6E6; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> Check that only the base card is connected, then press <strong>Enter</strong>.
+</td></tr><tr><td style="background-color: #191970; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> “Write the <span class="rosetta">Rosetta</span> firmware to it (needed on a new card)?”</span>
+</td><td style="background-color: #E6E6E6; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <strong>y</strong> for a new card.  <strong>N</strong> if the card already has the <span class="rosetta">Rosetta</span> firmware.
+</td></tr><tr><td style="background-color: #191970; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> “Store 10.10.10.10 as this card’s address?”</span>
+</td><td style="background-color: #E6E6E6; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <strong>y</strong>
+</td></tr><tr><td style="background-color: #191970; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> “Move the Pi’s wired connection to 10.10.10.100 now?”</span>
+</td><td style="background-color: #E6E6E6; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <strong>y</strong>
+</td></tr><tr><td style="background-color: #191970; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> “Delete them (the one in use is kept)?”</span>
+</td><td style="background-color: #E6E6E6; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> Only asked if there are extra wired connections.  <strong>y</strong>
+</td></tr><tr><td style="background-color: #191970; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> “Enter this system's serial number…”</span>
+</td><td style="background-color: #E6E6E6; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> The number on the machine's label, e.g. <strong>4</strong>.  Press <strong>Enter</strong> to skip - it is asked again at each update.  The computer is then named after it, e.g. <strong>rosetta-004</strong> (nothing to answer; it takes effect at the restart that ends the install).
+</td></tr><tr><td style="background-color: #191970; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> “Shut the Pi down now?” (at the end)</span>
+</td><td style="background-color: #E6E6E6; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <strong>y</strong>
 </td></tr></table>
 <p class="vspace">The rest of the install runs by itself.  It installs the programs listed in <a href="#ByHandInstall">3.3.3</a> and sets up the desktop and menus (see <a href="#3-6-Desktop-Icons-and-Applications-Menu">3.6</a>):
 </p><ul><li>the <strong><span class="rosetta">Rosetta</span></strong> and <strong>Gcode</strong> folder shortcuts, in the file manager's Places list and as two Turk's head launchers on the bottom panel,
@@ -297,7 +297,7 @@ git clone https://github.com/RichColvin/Rosetta
 </li><li>Switch the machine on.
 </li><li>Once the Raspberry Pi has started, open a terminal emulator and enter:
 </li></ol>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>python3 ~/linuxcnc/configs/Rosetta/Rosetta_Setup/Rosetta_Install_Check.py
 </p></td></tr></table>
 <p class="vspace">This is the full check of the install.  It should say
@@ -317,12 +317,12 @@ git clone https://github.com/RichColvin/Rosetta
 </li><li>Unplug the <strong>base card's</strong> Ethernet cable from the switch.  Plug the expansion box's Ethernet cable into the switch.  The expansion card's W5/W6 jumpers must be at the factory setting (both down).
 </li><li>Switch the base box and the expansion box on.  Once the Raspberry Pi has started, open a terminal emulator.  Put the Raspberry Pi back on 192.168.1.120 (answer <strong>y</strong> to “Continue?”):
 </li></ol>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>bash ~/linuxcnc/configs/Rosetta/Rosetta_Change_Network.sh back
 </p></td></tr></table>
 <ol><li value="4"> Set up the expansion card:
 </li></ol>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>bash ~/linuxcnc/configs/Rosetta/Rosetta_Change_Network.sh expansion
 </p></td></tr></table>
 <div class="indent">Answer the questions as in <a href="#AutoInstall">3.1</a>.  The address it offers to store is <strong>10.10.10.11</strong>.  It then moves the Raspberry Pi to 10.10.10.100 and offers to shut it down - answer <strong>y</strong>.
@@ -331,152 +331,152 @@ git clone https://github.com/RichColvin/Rosetta
 </li><li>Plug the base card's Ethernet cable back into the switch.
 </li><li>Switch both boxes on.  Once the Raspberry Pi has started, enter:
 </li></ol>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>bash ~/linuxcnc/configs/Rosetta/Rosetta_Change_Network.sh check
 </p></td></tr></table>
 <div class="indent">It should say both <code>Card at 10.10.10.10 answers.</code> and <code>Card at 10.10.10.11 answers.</code>
 </div><ol><li value="9"> Open the <strong><span class="rosetta">Rosetta</span> Settings</strong> program.  On the <strong>Axis Selection</strong> tab, tick <strong>Expansion Box - Connected</strong>.  Channels 06 - 09 can now be assigned.  (The change takes effect the next time <span class="rosetta">Rosetta</span> starts.)
 </li></ol><p class="vspace"><a id="ByHand"></a>
-</p><h2 id="3-3-If-a-Script-Fails-Doing-It-by-Hand"><span style="color: #b22222;"> 3.3 If a Script Fails - Doing It by Hand</span></h2>
+</p><h2 id="3-3-If-a-Script-Fails-Doing-It-by-Hand"><span style="color: #CD3C21;"> 3.3 If a Script Fails - Doing It by Hand</span></h2>
 <p>Use these steps if the automated install or the network script (<strong>Rosetta_Change_Network.sh</strong>) stops with an error.  Start at the step where it stopped.  Close <span class="rosetta">Rosetta</span> (LinuxCNC) first - the network steps can't be done while it is running.
 </p>
 <p class="vspace"><span style="background-color: yellow;">If no errors were encountered, proceed to <a href="#Step_3.4">step 3.4</a>.</span>
 </p>
-<h3 id="3-3-1-Set-Up-a-Mesa-Card-by-Hand"><span style="color: #b22222;"> 3.3.1 Set Up a Mesa Card by Hand</span></h3>
+<h3 id="3-3-1-Set-Up-a-Mesa-Card-by-Hand"><span style="color: #CD3C21;"> 3.3.1 Set Up a Mesa Card by Hand</span></h3>
 <p>These are the commands Rosetta_Change_Network.sh runs.  Use <strong>10.10.10.10</strong> for the base card or <strong>10.10.10.11</strong> for the expansion card wherever the steps say <em>new address</em>.
 </p>
 <p class="vspace"><strong>Step 1 - Find the wired connection.</strong>  List the connections:
 </p>
 
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>nmcli -f NAME,UUID,DEVICE con show
 </p></td></tr></table>
 <div class="indent">There should be one connection called <strong>Wired Ethernet</strong>.  If there is none, create it:
 </div>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>sudo nmcli con add type ethernet con-name 'Wired Ethernet' ipv4.method manual ipv4.addresses 192.168.1.120/24
 </p></td></tr></table>
 <div class="indent">If there is more than one, delete the extras (keep the one with <strong>eth0</strong> in the DEVICE column), using the UUID shown for each:
 </div>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>sudo nmcli con delete &lt;UUID&gt;
 </p></td></tr></table>
 <p class="vspace"><strong>Step 2 - Put the Raspberry Pi on 192.168.1.120</strong> (to reach a card at its factory address):
 </p>
 
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>sudo nmcli con mod "Wired Ethernet" ipv4.method manual ipv4.addresses 192.168.1.120/24 ipv4.gateway "" ipv4.dns "" <br class="clearboth"/>
 sudo nmcli con up "Wired Ethernet"
 </p></td></tr></table>
 <p class="vspace"><strong>Step 3 - Check the card answers.</strong>  Connect only the card being set up, with its W5/W6 jumpers at the factory setting (both down), and switch it on.  Then:
 </p>
 
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>mesaflash --device 7i92t --addr 192.168.1.121 --readhmid
 </p></td></tr></table>
 <div class="indent">This lists the card's details.  If it says no board was found, check the cable, the card's power and its jumpers.
 </div><p class="vspace"><strong>Step 4 - Write the <span class="rosetta">Rosetta</span> firmware</strong> (a new card only):
 </p>
 
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>mesaflash --device 7i92t --addr 192.168.1.121 --write ~/linuxcnc/configs/Rosetta/Rosetta_Setup/MesaCard/7i92t_Rosetta.bin --reload
 </p></td></tr></table>
 <p class="vspace"><strong>Step 5 - Store the card's new address:</strong>
 </p>
 
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>mesaflash --device 7i92t --addr 192.168.1.121 --set ip=&lt;new address&gt;
 </p></td></tr></table>
 <div class="indent">For example, <code>--set ip=10.10.10.10</code> for the base card.  (The option is <code>--set ip=</code>, with a space.)
 </div><p class="vspace"><strong>Step 6 - Move the Raspberry Pi to 10.10.10.100:</strong>
 </p>
 
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>sudo nmcli con mod "Wired Ethernet" ipv4.method manual ipv4.addresses 10.10.10.100/24 ipv4.gateway "" ipv4.dns "" connection.autoconnect-priority 10 <br class="clearboth"/>
 sudo nmcli con up "Wired Ethernet"
 </p></td></tr></table>
 <p class="vspace"><strong>Step 7 - Shut down, move the jumper, and check.</strong>
 </p>
 
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>sudo poweroff
 </p></td></tr></table>
 <div class="indent">Switch the machine off, move the card's <strong>W6 jumper up</strong> (W5 stays down), reconnect any card you unplugged, and switch the machine on.  Then check each card:
 </div><p><a id="ByHandCheck"></a>
 </p>
 
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>ip -4 addr show eth0 <br class="clearboth"/>
 mesaflash --device 7i92t --addr 10.10.10.10 --readhmid <br class="clearboth"/>
 mesaflash --device 7i92t --addr 10.10.10.11 --readhmid
 </p></td></tr></table>
 <div class="indent">The first command should show <code>inet 10.10.10.100/24</code>.  If it doesn't, repeat Step 6.  Each card that is set up and connected should list its details.
-</div><h3 id="3-3-2-Undo-Put-a-Card-or-the-Raspberry-Pi-Back"><span style="color: #b22222;"> 3.3.2 Undo: Put a Card or the Raspberry Pi Back</span></h3>
+</div><h3 id="3-3-2-Undo-Put-a-Card-or-the-Raspberry-Pi-Back"><span style="color: #CD3C21;"> 3.3.2 Undo: Put a Card or the Raspberry Pi Back</span></h3>
 <ul><li><strong>A card:</strong> switch the machine off, put the card's W5/W6 jumpers back to the factory setting (both down), and switch on.  It answers at 192.168.1.121 again.
 </li><li><strong>The Raspberry Pi:</strong> run <code>bash ~/linuxcnc/configs/Rosetta/Rosetta_Change_Network.sh back</code>, or Step 2 above.
 </li></ul><p class="vspace"><a id="ByHandInstall"></a>
-</p><h3 id="3-3-3-Automated-Install-Programs"><span style="color: #b22222;"> 3.3.3 Automated Install Programs</span></h3>
+</p><h3 id="3-3-3-Automated-Install-Programs"><span style="color: #CD3C21;"> 3.3.3 Automated Install Programs</span></h3>
 <p>These programs should have been installed by the Automated Install program, <em>Rosetta_Install_Debian_13_Trixie.sh</em>.  If they are not, the commands are below for installing them.
 </p>
-<p class="vspace"><span style="color: navy;"> <strong>Copy the Mesa card files into /usr/lib/firmware/hm2/hostmot2</strong></span>
+<p class="vspace"><span style="color: #191970;"> <strong>Copy the Mesa card files into /usr/lib/firmware/hm2/hostmot2</strong></span>
 </p>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>sudo mkdir -p /usr/lib/firmware/hm2/hostmot2 <br class="clearboth"/>
 cd /usr/lib/firmware/hm2/hostmot2 <br class="clearboth"/>
 sudo cp ~/linuxcnc/configs/Rosetta/Rosetta_Setup/MesaCard/7i92t_Rosetta.bin . <br class="clearboth"/>
 sudo cp ~/linuxcnc/configs/Rosetta/Rosetta_Setup/MesaCard/7i92t_Rosetta.pin . <br class="clearboth"/>
 sudo cp ~/linuxcnc/configs/Rosetta/Rosetta_Setup/MesaCard/PIN_Rosetta_34.vhd .
 </p></td></tr></table>
-<p class="vspace"><span style="color: navy;"> <strong>Copy .axisrc into ~</strong></span>
+<p class="vspace"><span style="color: #191970;"> <strong>Copy .axisrc into ~</strong></span>
 </p>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>cd ~ <br class="clearboth"/>
 cp ~/linuxcnc/configs/Rosetta/Rosetta_Setup/axisrc .axisrc
 </p></td></tr></table>
-<p class="vspace"><span style="color: navy;"> <strong>Create the gcode library</strong></span>
+<p class="vspace"><span style="color: #191970;"> <strong>Create the gcode library</strong></span>
 </p>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>cd ~/linuxcnc/configs/Rosetta <br class="clearboth"/>
 mkdir gcode
 </p></td></tr></table>
-<p class="vspace"><span style="color: navy;"> <strong>Copy the starting settings file into Documents</strong></span>
+<p class="vspace"><span style="color: #191970;"> <strong>Copy the starting settings file into Documents</strong></span>
 </p>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>cd ~/Documents <br class="clearboth"/>
 cp ~/linuxcnc/configs/Rosetta/Rosetta_Setup/RosettaSet_v1.ini .
 </p></td></tr></table>
-<p class="vspace"><span style="color: navy;"> <strong>Install ClamAV</strong></span>
+<p class="vspace"><span style="color: #191970;"> <strong>Install ClamAV</strong></span>
 </p>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>cd ~ <br class="clearboth"/>
 mkdir ClamAv <br class="clearboth"/>
 cd ClamAv <br class="clearboth"/>
 mkdir SuspiciousFiles <br class="clearboth"/>
 sudo apt install clamav
 </p></td></tr></table>
-<p class="vspace"><span style="color: navy;"> <strong>Schedule the weekly virus scan</strong></span>
+<p class="vspace"><span style="color: #191970;"> <strong>Schedule the weekly virus scan</strong></span>
 </p>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>~/linuxcnc/configs/Rosetta/Rosetta_Setup/Rosetta_Add_Virus_Scan.sh --force
 </p></td></tr></table>
-<p class="vspace"><span style="color: navy;"> <strong>Install menulibre</strong></span>
+<p class="vspace"><span style="color: #191970;"> <strong>Install menulibre</strong></span>
 </p>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>sudo apt install menulibre
 </p></td></tr></table>
-<p class="vspace"><span style="color: navy;"> <strong>Install galculator</strong></span>
+<p class="vspace"><span style="color: #191970;"> <strong>Install galculator</strong></span>
 </p>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>sudo apt install galculator
 </p></td></tr></table>
-<p class="vspace"><span style="color: navy;"> <strong>Install xfce4-screenshooter</strong></span>
+<p class="vspace"><span style="color: #191970;"> <strong>Install xfce4-screenshooter</strong></span>
 </p>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>sudo apt install xfce4-screenshooter
 </p></td></tr></table>
-<p class="vspace"><span style="color: navy;"> <strong>Install Claude Code</strong></span>
+<p class="vspace"><span style="color: #191970;"> <strong>Install Claude Code</strong></span>
 </p>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p># Install Node 20 if you don't have it (Node 18+ required) <br class="clearboth"/>
 curl -fsSL https://deb.nodesource.com/setup_20.x | sudo -E bash - <br class="clearboth"/>
 sudo apt install -y nodejs
@@ -492,55 +492,55 @@ npm install -g @anthropic-ai/claude-code
 </p>
 <p class="vspace">claude --version
 </p></td></tr></table>
-<p class="vspace"><span style="color: navy;"> <strong>Install Chromium</strong></span>
+<p class="vspace"><span style="color: #191970;"> <strong>Install Chromium</strong></span>
 </p>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>sudo apt update <br class="clearboth"/>
 sudo apt install chromium -y
 </p></td></tr></table>
-<p class="vspace"><span style="color: navy;"> <strong>Add the folder shortcuts</strong></span>
+<p class="vspace"><span style="color: #191970;"> <strong>Add the folder shortcuts</strong></span>
 </p>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>~/linuxcnc/configs/Rosetta/Rosetta_Setup/Rosetta_Add_Shortcuts.sh
 </p></td></tr></table>
-<p class="vspace"><span style="color: navy;"> <strong>Record the serial number</strong></span>
+<p class="vspace"><span style="color: #191970;"> <strong>Record the serial number</strong></span>
 </p>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>~/linuxcnc/configs/Rosetta/Rosetta_Setup/Rosetta_Set_Serial_Number.sh
 </p></td></tr></table>
-<p class="vspace"><span style="color: navy;"> <strong>Name the computer after the serial number</strong></span>
+<p class="vspace"><span style="color: #191970;"> <strong>Name the computer after the serial number</strong></span>
 </p>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>~/linuxcnc/configs/Rosetta/Rosetta_Setup/Rosetta_Set_Machine_Name.sh --install
 </p></td></tr></table>
-<p class="vspace"><span style="color: navy;"> <strong>Set up the <span class="rosetta">Rosetta</span> menu and desktop icons</strong></span>
+<p class="vspace"><span style="color: #191970;"> <strong>Set up the <span class="rosetta">Rosetta</span> menu and desktop icons</strong></span>
 </p>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>~/linuxcnc/configs/Rosetta/Rosetta_Setup/Rosetta_Add_Menu_And_Desktop.sh --force
 </p></td></tr></table>
-<p class="vspace"><span style="color: navy;"> <strong>Add the Rosette Designer to the <span class="rosetta">Rosetta</span> menu</strong></span>
+<p class="vspace"><span style="color: #191970;"> <strong>Add the Rosette Designer to the <span class="rosetta">Rosetta</span> menu</strong></span>
 </p>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>~/linuxcnc/configs/Rosetta/Rosetta_Setup/Rosetta_Add_Rosette_Designer.sh --force
 </p></td></tr></table>
-<p class="vspace"><span style="color: navy;"> <strong>Add Shut Down to the menu and the bottom panel</strong></span>
+<p class="vspace"><span style="color: #191970;"> <strong>Add Shut Down to the menu and the bottom panel</strong></span>
 </p>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>~/linuxcnc/configs/Rosetta/Rosetta_Setup/Rosetta_Add_Shut_Down.sh --force
 </p></td></tr></table>
-<p class="vspace"><span style="color: navy;"> <strong>Add the Geometric Chuck Designer to the <span class="rosetta">Rosetta</span> menu</strong></span>
+<p class="vspace"><span style="color: #191970;"> <strong>Add the Geometric Chuck Designer to the <span class="rosetta">Rosetta</span> menu</strong></span>
 </p>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>~/linuxcnc/configs/Rosetta/Rosetta_Setup/Rosetta_Add_GeoChuck_Designer.sh --force
 </p></td></tr></table>
-<p class="vspace"><span style="color: navy;"> <strong>Add the User Manual and Gcode Library icons</strong></span>
+<p class="vspace"><span style="color: #191970;"> <strong>Add the User Manual and Gcode Library icons</strong></span>
 </p>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>~/linuxcnc/configs/Rosetta/Rosetta_Setup/Rosetta_Add_Manuals.sh --force
 </p></td></tr></table>
-<p class="vspace"><span style="color: navy;"> <strong>Check the install</strong></span>
+<p class="vspace"><span style="color: #191970;"> <strong>Check the install</strong></span>
 </p>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>python3 ~/linuxcnc/configs/Rosetta/Rosetta_Setup/Rosetta_Install_Check.py
 </p></td></tr></table>
 <p class="vspace">The menu and desktop steps must be run from a terminal emulator on the Raspberry Pi's own screen, not over SSH - they can't mark the desktop icons as trusted without it.  Run them in the order above: the <span class="rosetta">Rosetta</span> menu first, since the next three add to it.
@@ -553,7 +553,7 @@ sudo apt install chromium -y
 <p>Open the file manager. From the folder
 </p>
 
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>~/linuxcnc/configs/Rosetta/Rosetta_Setup/Images
 </p></td></tr></table>
 <p class="vspace">right-click on
@@ -564,16 +564,16 @@ sudo apt install chromium -y
 <h2 id="3-6-Desktop-Icons-and-Applications-Menu">3.6 Desktop Icons and Applications Menu</h2>
 <p>The automated install does this - nothing to do by hand.  (Until November 2026 it was done here with <strong>Create Launcher</strong> and MenuLibre.)  The install sets up:
 </p>
-<table style="width: calc(100% - 60px); margin-right: 10px; border-collapse: collapse; border: 0px solid darkgray; margin-left: 40px;"><tr><td style="width: 160px; background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Desktop</span>
-</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <strong><span class="rosetta">Rosetta</span></strong>, <strong><span class="rosetta">Rosetta</span> Settings</strong>, <strong><span class="rosetta">Rosetta</span> User Manual</strong> and <strong><span class="rosetta">Rosetta</span> Gcode Library</strong> - ready to use, with no &ldquo;Untrusted application launcher&rdquo; question the first time.
-</td></tr><tr><td style="background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Applications &gt; <span class="rosetta">Rosetta</span></span>
-</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span class="rosetta">Rosetta</span>, <span class="rosetta">Rosetta</span> Settings, Back Up to USB, Update <span class="rosetta">Rosetta</span> (runs in a terminal window), Rosette Designer, Geometric Chuck Designer, <span class="rosetta">Rosetta</span> User Manual and <span class="rosetta">Rosetta</span> Gcode Library.  The <span class="rosetta">Rosetta</span> menu sits above <strong>Terminal Emulator</strong>.
-</td></tr><tr><td style="background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Applications menu</span>
-</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <strong>Shut Down</strong> at the bottom.  Mail Reader, Games, Multimedia, Office and Science are hidden.
-</td></tr><tr><td style="background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Bottom panel</span>
-</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> The <strong><span class="rosetta">Rosetta</span></strong> and <strong>Gcode</strong> folders and <strong>Shut Down</strong>, after the File Manager.
-</td></tr><tr><td style="background-color: #555555; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> File manager</span>
-</td><td style="background-color: #dcdcdc; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <strong><span class="rosetta">Rosetta</span></strong> and <strong>Gcode</strong> in the Places list.
+<table style="width: calc(100% - 60px); margin-right: 10px; border-collapse: collapse; border: 0px solid darkgray; margin-left: 40px;"><tr><td style="width: 160px; background-color: #191970; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Desktop</span>
+</td><td style="background-color: #E6E6E6; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <strong><span class="rosetta">Rosetta</span></strong>, <strong><span class="rosetta">Rosetta</span> Settings</strong>, <strong><span class="rosetta">Rosetta</span> User Manual</strong> and <strong><span class="rosetta">Rosetta</span> Gcode Library</strong> - ready to use, with no &ldquo;Untrusted application launcher&rdquo; question the first time.
+</td></tr><tr><td style="background-color: #191970; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Applications &gt; <span class="rosetta">Rosetta</span></span>
+</td><td style="background-color: #E6E6E6; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span class="rosetta">Rosetta</span>, <span class="rosetta">Rosetta</span> Settings, Back Up to USB, Update <span class="rosetta">Rosetta</span> (runs in a terminal window), Rosette Designer, Geometric Chuck Designer, <span class="rosetta">Rosetta</span> User Manual and <span class="rosetta">Rosetta</span> Gcode Library.  The <span class="rosetta">Rosetta</span> menu sits above <strong>Terminal Emulator</strong>.
+</td></tr><tr><td style="background-color: #191970; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Applications menu</span>
+</td><td style="background-color: #E6E6E6; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <strong>Shut Down</strong> at the bottom.  Mail Reader, Games, Multimedia, Office and Science are hidden.
+</td></tr><tr><td style="background-color: #191970; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Bottom panel</span>
+</td><td style="background-color: #E6E6E6; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> The <strong><span class="rosetta">Rosetta</span></strong> and <strong>Gcode</strong> folders and <strong>Shut Down</strong>, after the File Manager.
+</td></tr><tr><td style="background-color: #191970; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> File manager</span>
+</td><td style="background-color: #E6E6E6; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <strong><span class="rosetta">Rosetta</span></strong> and <strong>Gcode</strong> in the Places list.
 </td></tr></table>
 <p class="vspace">The install check (<a href="#3-1-1-Move-the-Base-Card-s-Jumpers">3.1.1</a>) confirms each of these is there and opens what it should.  If one failed, run its step again from <a href="#ByHandInstall">3.3.3</a>.  Anything not finished is also tried again at each update.
 </p>
@@ -593,48 +593,48 @@ sudo apt install chromium -y
 <p>Everything should be good now.  Open a terminal emulator and enter this command:
 </p>
 
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>sudo reboot
 </p></td></tr></table>
 
 <table border="0" width="100%"><tr><td valign="top">
 <hr/>
 </td></tr></table>
-<h1 id="Part-4-Install-Development-System-Applications"><span style="color: #006400;"> Part 4 - Install Development System Applications</span></h1>
+<h1 id="Part-4-Install-Development-System-Applications"><span style="color: #191970;"> Part 4 - Install Development System Applications</span></h1>
 <p>Install these applications on a development system.  They are not needed on production systems, but can be installed if desired.
 </p>
-<h2 id="4-1-Glade"><span style="color: #006400;"> 4.1 Glade</span></h2>
+<h2 id="4-1-Glade"><span style="color: #191970;"> 4.1 Glade</span></h2>
 <p>Glade is used to develop the display panels used with GladeVCP.
 </p>
 <p class="vspace">Open a terminal emulator, and enter these commands:
 </p>
 
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>sudo apt install glade
 </p></td></tr></table>
-<h2 id="4-2-GIMP"><span style="color: #006400;"> 4.2 GIMP</span></h2>
+<h2 id="4-2-GIMP"><span style="color: #191970;"> 4.2 GIMP</span></h2>
 <p>The GNU Image Manipulation Program is useful for editing image files.
 </p>
 <p class="vspace">Open a terminal emulator, and enter these commands:
 </p>
 
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>sudo apt install gimp
 </p></td></tr></table>
 
 <table border="0" width="100%"><tr><td valign="top">
 <hr/>
 </td></tr></table>
-<h1 id="Part-5-Other-Notes"><span style="color: #006400;"> Part 5 - Other Notes</span></h1>
-<h2 id="5-1-To-SSH-In"><span style="color: #006400;"> 5.1 To SSH In </span></h2>
+<h1 id="Part-5-Other-Notes"><span style="color: #191970;"> Part 5 - Other Notes</span></h1>
+<h2 id="5-1-To-SSH-In"><span style="color: #191970;"> 5.1 To SSH In </span></h2>
 <p>To connect to the machine using SSH, use the command below, with the Raspberry Pi's <strong>WiFi</strong> address (the wired address, 10.10.10.100, can only be reached from the switch).  To find the WiFi address, enter <code>hostname -I</code> on the Raspberry Pi.
 </p>
 
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>ssh rosetta@&lt;WiFi address of the Pi&gt;
 </p></td></tr></table>
-<h2 id="5-2-To-Unzip"><span style="color: #006400;"> 5.2 To Unzip </span></h2>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<h2 id="5-2-To-Unzip"><span style="color: #191970;"> 5.2 To Unzip </span></h2>
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>sudo apt update <br class="clearboth"/>
 sudo apt install file-roller
 </p></td></tr></table>

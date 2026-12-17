@@ -35,14 +35,14 @@
 <h1 id="Branches">Branches</h1>
 <p><strong>git pull</strong> (the first thing Rosetta_Update.sh does) always updates whichever branch the machine is currently on - it doesn't switch branches itself. Check which one with:
 </p>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>git branch --show-current
 </p></td></tr></table>
 <p class="vspace">Customer machines should be on <strong>main</strong> - that's the branch Rosetta_Launch.sh's menu entries, the installer, and the published manuals all assume. Development machines may be on <strong>dev-rich</strong> or a feature branch while something is being tried out before it reaches <strong>main</strong>.
 </p>
 <p class="vspace">To put a machine on a different branch, close <span class="rosetta">Rosetta</span> and <span class="rosetta">Rosetta</span> Settings first, then:
 </p>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>cd ~/linuxcnc/configs/Rosetta <br class="clearboth"/>
 git checkout &lt;branch name&gt;
 </p></td></tr></table>
@@ -59,18 +59,18 @@ git checkout &lt;branch name&gt;
 </p>
 <p class="vspace">To find it:
 </p>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>cd ~/linuxcnc/configs/Rosetta <br class="clearboth"/>
 git stash list
 </p></td></tr></table>
 <p class="vspace">The one Rosetta_Update.sh made is named <strong>Rosetta_Update <em>date time</em></strong>. To see what's in it without touching anything:
 </p>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>git stash show -p stash@{0}
 </p></td></tr></table>
 <p class="vspace">Use the edit shown there to make the same change again by hand in the current file, rather than running <strong>git stash pop</strong> straight away - popping a stash that no longer applies cleanly leaves conflict markers in the file instead of the change. Once the edit is back in by hand, drop the stash so it doesn't come up again:
 </p>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>git stash drop stash@{0}
 </p></td></tr></table>
 
@@ -81,7 +81,7 @@ git stash list
 <p>Checking out an older commit or tag works the same way as switching branches (<strong>git checkout &lt;commit or tag&gt;</strong>), but two things need to be checked by hand first if the version being gone back to predates the two-box design (merged into <strong>main</strong> 20 October 2026):
 </p><ul><li><strong>Copy ~/Documents/RosettaSet_v1.ini aside first.</strong> The two-box code changed what <strong>channel_assignments</strong> stores (10 channels instead of 8); an older version may not read a settings file the two-box code has since changed, or may read it in a way that doesn't match the channels the operator expects. Keep the current file somewhere safe before checking out the older version, so it can be put back afterwards.
 </li><li><strong>Put the network back if it's been moved.</strong> If this box's Mesa card(s) were ever moved onto the 10.10.10.x network (part of the two-box setup), an older version expects the base card at its pre-two-box address on 192.168.1.x instead. Run:
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px; margin-top: 10px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px; margin-top: 10px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>bash ~/linuxcnc/configs/Rosetta/Rosetta_Change_Network.sh back
 </p></td></tr></table>
 <p class="vspace">before starting the older software, and move the card's jumpers back to the factory setting (both down) if they were changed. See <a href="RosettaChangeNetwork.html">Rosetta_Change_Network.sh</a> for what that command does.

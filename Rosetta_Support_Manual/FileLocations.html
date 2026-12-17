@@ -34,8 +34,8 @@
 </p>
 <hr/>
 <h1 id="Per-machine-files-not-in-the-repository">Per-machine files (not in the repository)</h1>
-<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="45%"> <span style="color: white;"> <strong>File</strong></span>
-</td><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>Purpose</strong></span>
+<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #191970; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="45%"> <span style="color: white;"> <strong>File</strong></span>
+</td><td style="background-color: #191970; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>Purpose</strong></span>
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> ~/Documents/<strong>RosettaSet_v1.ini</strong>
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> This machine's settings: axis/channel assignments (channels 00 - 09), whether the expansion box is connected, scale, Max Speed, Max Acceleration, stepgen limits, PID gains and PID Max Output, backlash, jog speeds, measurement system, device names, limit jacks and switch type, E-stop button, signal tower, sounds, and the main panel's remembered values.  Written by the Settings program, by Rosetta_Scale_Persist.py at LinuxCNC shutdown, and (new settings only) by an update.  JSON with comment lines, despite the .ini name - don't edit it by hand.  <strong>Back this up</strong>.
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> ~/Documents/<strong>*.ini</strong> (other than RosettaSet_v1.ini)
@@ -55,16 +55,16 @@
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> ~/<strong>Rosetta_Update.sh</strong>
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> An old copy left by the installer.  Not used - ignore it.
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> ~/linuxcnc/configs/Rosetta/<strong>Rosetta.local.ini</strong>, <strong>Rosetta.local.hal</strong>, Rosetta_Display/<strong>Rosetta_PostGUI_v1.local.hal</strong>, Rosetta_Display/<strong>Rosetta_Splash.local.ngc</strong>
-</td><td style="padding: 4px; vertical-align: top;" valign="top"> Generated at every launch from Rosetta.ini / Rosetta.hal / Rosetta_PostGUI_v1.hal and RosettaSet_v1.ini - these are what LinuxCNC actually loads.  <span style="color: red;">Never edit them</span> - they are overwritten at the next start.  See <a href="LaunchingRosetta.html">Launching <span class="rosetta">Rosetta</span></a>.
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> Generated at every launch from Rosetta.ini / Rosetta.hal / Rosetta_PostGUI_v1.hal and RosettaSet_v1.ini - these are what LinuxCNC actually loads.  <span style="color: #CD3C21;">Never edit them</span> - they are overwritten at the next start.  See <a href="LaunchingRosetta.html">Launching <span class="rosetta">Rosetta</span></a>.
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> ~/linuxcnc/configs/Rosetta/<strong>gcode/</strong>
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> Operator's G-code programs (not in the repository).  AXIS's Open dialog starts here.  No file here may start with <strong><span class="rosetta">Rosetta</span></strong> or be named <strong>M100</strong> - <strong>M199</strong> - startup stops if one does (see <a href="RosettaLaunch.html">Rosetta_Launch.sh</a>).
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> ~/linuxcnc/configs/Rosetta/<strong>sim.var</strong>
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> LinuxCNC's parameter file (written while it runs).
 </td></tr></table>
 <h1 id="home-linuxcnc-configs-Rosetta">~/linuxcnc/configs/Rosetta</h1>
-<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="30%"> <span style="color: white;"> <strong>File</strong></span>
-</td><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>Purpose</strong></span>
-</td><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="8%"> <span style="color: white;"> <strong>Edit?</strong></span>
+<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #191970; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="30%"> <span style="color: white;"> <strong>File</strong></span>
+</td><td style="background-color: #191970; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>Purpose</strong></span>
+</td><td style="background-color: #191970; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="8%"> <span style="color: white;"> <strong>Edit?</strong></span>
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>Rosetta_Launch.sh</strong>
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> What the desktop icon runs: generates the .local files, then starts LinuxCNC on Rosetta.local.ini.
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> No
@@ -97,9 +97,9 @@
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> No
 </td></tr></table>
 <h1 id="Rosetta-Custom">Rosetta_Custom/</h1>
-<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="30%"> <span style="color: white;"> <strong>File</strong></span>
-</td><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>Purpose</strong></span>
-</td><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="8%"> <span style="color: white;"> <strong>Edit?</strong></span>
+<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #191970; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="30%"> <span style="color: white;"> <strong>File</strong></span>
+</td><td style="background-color: #191970; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>Purpose</strong></span>
+</td><td style="background-color: #191970; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="8%"> <span style="color: white;"> <strong>Edit?</strong></span>
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>Rosetta_Custom.hal</strong>
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> The place for machine-specific HAL additions (loaded after Rosetta.hal).
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> Yes*
@@ -107,11 +107,11 @@
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> LinuxCNC tool table.
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> Yes*
 </td></tr></table>
-<p><span style="color: red;">*</span> These are tracked in Git, so <strong>Update <span class="rosetta">Rosetta</span></strong> stashes local changes to them - see <a href="UpdatingRosetta.html">Updating <span class="rosetta">Rosetta</span></a>.
+<p><span style="color: #CD3C21;">*</span> These are tracked in Git, so <strong>Update <span class="rosetta">Rosetta</span></strong> stashes local changes to them - see <a href="UpdatingRosetta.html">Updating <span class="rosetta">Rosetta</span></a>.
 </p>
 <h1 id="Rosetta-Display">Rosetta_Display/</h1>
-<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="35%"> <span style="color: white;"> <strong>File</strong></span>
-</td><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>Purpose</strong></span>
+<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #191970; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="35%"> <span style="color: white;"> <strong>File</strong></span>
+</td><td style="background-color: #191970; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>Purpose</strong></span>
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>Rosetta_main.py</strong>
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> Python handler for the side panel and the Help / License tabs (see <a href="GladeVCP.html">GladeVCP</a>).
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>Rosetta_Panel_v1.ui</strong>
@@ -140,8 +140,8 @@
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> Panel images.
 </td></tr></table>
 <h1 id="Rosetta-Setup">Rosetta_Setup/</h1>
-<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="35%"> <span style="color: white;"> <strong>File</strong></span>
-</td><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>Purpose</strong></span>
+<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #191970; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="35%"> <span style="color: white;"> <strong>File</strong></span>
+</td><td style="background-color: #191970; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>Purpose</strong></span>
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>Rosetta_Generate_Local_Ini.py</strong>
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> Builds Rosetta.local.ini and the .local.hal files at each launch (see <a href="LaunchingRosetta.html">Launching <span class="rosetta">Rosetta</span></a>).
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>Rosetta_Install_Debian_13_Trixie.sh</strong>
@@ -166,8 +166,8 @@
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> Desktop and menu icons (including the Gcode folder's Rosetta_Folder-Gcode.png), wallpaper, and logo.
 </td></tr></table>
 <h1 id="Rosetta-Subroutines">Rosetta_Subroutines/</h1>
-<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="35%"> <span style="color: white;"> <strong>File</strong></span>
-</td><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>Purpose</strong></span>
+<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #191970; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="35%"> <span style="color: white;"> <strong>File</strong></span>
+</td><td style="background-color: #191970; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>Purpose</strong></span>
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>rosetta_thread.ngc</strong>, <strong>rosetta_thread_return.ngc</strong>
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> G-code subroutines used by the Threading tab.
 </td></tr></table>

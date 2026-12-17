@@ -32,10 +32,10 @@
 <p class="vspace">A <span class="rosetta">Rosetta</span> has one card in the base box and, optionally, a second card in the expansion box.  Both run the same firmware (7i92t_Rosetta.bin) and are set up the same way; they differ only in their address:
 </p>
 
-<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>Card</strong></span>
-</td><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>Address</strong></span>
-</td><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>HAL name</strong></span>
-</td><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>Step generators used</strong></span>
+<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #191970; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>Card</strong></span>
+</td><td style="background-color: #191970; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>Address</strong></span>
+</td><td style="background-color: #191970; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>HAL name</strong></span>
+</td><td style="background-color: #191970; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>Step generators used</strong></span>
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> Base card
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> 10.10.10.10
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> hm2_7i92.0
@@ -57,12 +57,12 @@
 <p>Use <strong>Rosetta_Change_Network.sh</strong>, which asks before every change.  The full steps are in <a href="InstallationAndSetupForDebian13Trixie.html">Installation and Setup for Debian 13 Trixie</a> (Part 3), including how to do each step by hand.
 </p>
 
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>bash ~/linuxcnc/configs/Rosetta/Rosetta_Change_Network.sh <em>choice</em>
 </p></td></tr></table>
 
-<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: calc(100% - 40px); margin-left: 20px;"><tr><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>Choice</strong></span>
-</td><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>What it does</strong></span>
+<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: calc(100% - 40px); margin-left: 20px;"><tr><td style="background-color: #191970; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>Choice</strong></span>
+</td><td style="background-color: #191970; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>What it does</strong></span>
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>base</strong>
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> Set up the connected card as the base card (10.10.10.10).
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>expansion</strong>
@@ -80,7 +80,7 @@
 <p>With only that card connected, at its factory address:
 </p>
 
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>cd /usr/lib/firmware/hm2/hostmot2 <br class="clearboth"/>
 mesaflash --device 7i92t --addr 192.168.1.121 --write 7i92t_Rosetta.bin --reload
 </p></td></tr></table>
@@ -88,7 +88,7 @@ mesaflash --device 7i92t --addr 192.168.1.121 --write 7i92t_Rosetta.bin --reload
 <p>Use the card's address - 10.10.10.10 (base), 10.10.10.11 (expansion), or 192.168.1.121 for a card not yet set up:
 </p>
 
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>mesaflash --device 7i92t --addr 10.10.10.10 --readhmid <br class="clearboth"/>
 mesaflash --device 7i92t --addr 10.10.10.11 --readhmid
 </p></td></tr></table>

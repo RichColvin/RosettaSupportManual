@@ -26,7 +26,7 @@
   <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li class="toc-l0"><a href="#Purpose">Purpose</a></li><li class="toc-l0"><a href="#How-it-is-run">How it is run</a></li><li class="toc-l1"><a href="#Parameters">Parameters</a></li><li class="toc-l0"><a href="#What-it-does">What it does</a></li><li class="toc-l0"><a href="#Programs-it-calls">Programs it calls</a></li><li class="toc-l0"><a href="#Files-it-reads">Files it reads</a></li><li class="toc-l0"><a href="#Files-it-creates">Files it creates</a></li><li class="toc-l0"><a href="#Notes-for-support">Notes for support</a></li><li class="toc-l0"><a href="#Related-pages">Related pages</a></li></ul></nav>
   <div class="content">
 
-<p><span style="color: navy;"><strong><span class="rosetta">Rosetta</span>’s Key Programs:</strong></span> <a href="RosettaKeyPrograms.html">Overview</a> · <a class="selflink" href="RosettaLaunch.html">Rosetta_Launch.sh</a> · <a href="RosettaSettings.html">Rosetta_Settings.sh</a> · <a href="RosettaBackup.html">Rosetta_Backup.sh</a> · <a href="RosettaUpdate.html">Rosetta_Update.sh</a> · <a href="RosettaChangeNetwork.html">Rosetta_Change_Network.sh</a> · <a href="RosettaInstall.html">Rosetta_Install_Debian_13_Trixie.sh</a>
+<p><span style="color: #191970;"><strong><span class="rosetta">Rosetta</span>’s Key Programs:</strong></span> <a href="RosettaKeyPrograms.html">Overview</a> · <a class="selflink" href="RosettaLaunch.html">Rosetta_Launch.sh</a> · <a href="RosettaSettings.html">Rosetta_Settings.sh</a> · <a href="RosettaBackup.html">Rosetta_Backup.sh</a> · <a href="RosettaUpdate.html">Rosetta_Update.sh</a> · <a href="RosettaChangeNetwork.html">Rosetta_Change_Network.sh</a> · <a href="RosettaInstall.html">Rosetta_Install_Debian_13_Trixie.sh</a>
 </p><hr/>
 <h1 id="Purpose">Purpose</h1>
 <p>Rosetta_Launch.sh starts a <span class="rosetta">Rosetta</span> session.  It first builds this machine's own LinuxCNC configuration from the shipped templates and this machine's settings file, then starts LinuxCNC on that generated configuration.
@@ -39,7 +39,7 @@
 <ul><li>The <strong><span class="rosetta">Rosetta</span></strong> desktop icon, and Applications &gt; <span class="rosetta">Rosetta</span>.
 </li><li>From a terminal, which also shows everything it prints:
 </li></ul>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>~/linuxcnc/configs/Rosetta/Rosetta_Launch.sh
 </p></td></tr></table>
 <h2 id="Parameters">Parameters</h2>
@@ -50,8 +50,8 @@
 </li><li>If that fails, it stops there (the script uses <em>set -e</em>), so LinuxCNC never starts on a half-built configuration.
 </li><li>Otherwise it replaces itself with <strong>linuxcnc Rosetta.local.ini</strong>.
 </li></ol><h1 id="Programs-it-calls">Programs it calls</h1>
-<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="35%"> <span style="color: white;"> <strong>Program</strong></span>
-</td><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>What for</strong></span>
+<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #191970; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="35%"> <span style="color: white;"> <strong>Program</strong></span>
+</td><td style="background-color: #191970; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>What for</strong></span>
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> Rosetta_Setup/<strong>Rosetta_Generate_Local_Ini.py</strong>
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> Builds the .local files below.  Uses Rosetta_Display/<strong>rosetta_settings_io.py</strong> to read the settings file, and runs <strong>ip -4 addr show dev eth0</strong> to choose the base card's address (192.168.1.121 while the Raspberry Pi is still on 192.168.1.x, otherwise 10.10.10.10).
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>linuxcnc</strong>
@@ -67,10 +67,10 @@
 </li><li>~/Documents/<strong>RosettaSet_v1.ini</strong> - this machine's settings
 </li><li>~/<strong>.axisrc</strong> - AXIS window size (read by AXIS, through Rosetta_Axis_Commands.py)
 </li></ul><h1 id="Files-it-creates">Files it creates</h1>
-<p>These are rewritten at every launch.  <span style="color: red;">Never edit them</span> - change the settings (<span class="rosetta">Rosetta</span> Settings) or the templates instead.
+<p>These are rewritten at every launch.  <span style="color: #CD3C21;">Never edit them</span> - change the settings (<span class="rosetta">Rosetta</span> Settings) or the templates instead.
 </p>
-<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="35%"> <span style="color: white;"> <strong>File</strong></span>
-</td><td style="background-color: #00416a; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>Contents</strong></span>
+<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tr><td style="background-color: #191970; text-align: left; vertical-align: bottom; padding: 4px;" valign="top" width="35%"> <span style="color: white;"> <strong>File</strong></span>
+</td><td style="background-color: #191970; text-align: left; vertical-align: bottom; padding: 4px;" valign="top"> <span style="color: white;"> <strong>Contents</strong></span>
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>Rosetta.local.ini</strong>
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> Rosetta.ini with this machine's axis assignment, units, speed limits, jog speeds and backlash, pointing at the files below.  This is the file LinuxCNC runs on.
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>Rosetta.local.hal</strong>

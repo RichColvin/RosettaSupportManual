@@ -29,12 +29,12 @@
 <h1 id="Errors-in-LinuxCNC">Errors in LinuxCNC</h1>
 <p>One of the best tools to use when trying to diagnose errors in LinuxCNC, especially for Glade, is to run the system in diagnostic mode by adding the “-d” option.
 </p>
-<p class="vspace"><span style="color: red;"><strong>Do not run Rosetta.ini directly.</strong></span>  <span class="rosetta">Rosetta</span> is always started through the launch script, which first generates <strong>Rosetta.local.ini</strong> and the <strong>.local.hal</strong> files from this machine's settings (see <a href="LaunchingRosetta.html">Launching <span class="rosetta">Rosetta</span></a>).  Running Rosetta.ini directly would start LinuxCNC with the default axis layout, only the base box's card, and without the operator's limit switches, E-stop button, signal tower, lost-card E-stop, jog speeds, or units.
+<p class="vspace"><span style="color: #CD3C21;"><strong>Do not run Rosetta.ini directly.</strong></span>  <span class="rosetta">Rosetta</span> is always started through the launch script, which first generates <strong>Rosetta.local.ini</strong> and the <strong>.local.hal</strong> files from this machine's settings (see <a href="LaunchingRosetta.html">Launching <span class="rosetta">Rosetta</span></a>).  Running Rosetta.ini directly would start LinuxCNC with the default axis layout, only the base box's card, and without the operator's limit switches, E-stop button, signal tower, lost-card E-stop, jog speeds, or units.
 </p>
 <p class="vspace">To run in diagnostic mode, open a command prompt and enter this:
 </p>
 
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>cd ~/linuxcnc/configs/Rosetta <br class="clearboth"/>
 python3 Rosetta_Setup/Rosetta_Generate_Local_Ini.py <br class="clearboth"/>
 linuxcnc -d Rosetta.local.ini

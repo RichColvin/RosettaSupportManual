@@ -41,7 +41,7 @@
 <h2 id="loadrt">loadrt</h2>
 <div class="indent">The command loadrt loads a real time HAL component. Real time component functions need to be added to a thread to be updated at the rate of the thread. You cannot load a non-realtime component into the realtime space.
 </div><h4>Syntax and Example</h4>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>loadrt &lt;component&gt; &lt;options&gt;<br/>loadrt mux4 count=1
 </p></td></tr></table>
 <div class="indent"><strong>loadrt</strong> components list:   <a class="online" href="https://linuxcnc.org/docs/html/hal/components.html" rel="noopener" target="_blank" title="Opens on the Internet">https://linuxcnc.org/docs/html/hal/components.html</a>
@@ -52,7 +52,7 @@
 <h2 id="net">net</h2>
 <div class="indent">The command net creates a connection between a signal and one or more pins. If the signal does not exist net creates the new signal. This replaces the need to use the command newsig. The optional direction arrows &lt;=, =&gt; and &lt;=&gt; make it easier to follow the logic when reading a net command line and are not used by the net command. The direction arrows must be separated by a space from the pin names.
 </div><h4>Syntax and Example</h4>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>net signal-name pin-name &lt;optional arrow&gt; &lt;optional second pin-name&gt;<br/>net home-x joint.0.home-sw-in &lt;= parport.0.pin-11-in
 </p></td></tr></table>
 <div class="indent">In the above example home-x is the signal name, joint.0.home-sw-in is a Direction IN pin, &lt;= is the optional direction arrow, and parport.0.pin-11-in is a Direction OUT pin. This may seem confusing but the in and out labels for a parallel port pin indicates the physical way the pin works not how it is handled in HAL.
@@ -66,14 +66,14 @@
 <div class="indent">The command setp sets the value of a pin or parameter. The valid values will depend on the type of the pin or parameter. It is an error if the data types do not match.
 </div><div class="indent">Some components have parameters that need to be set before use. Parameters can be set before use or while running as needed. You cannot use setp on a pin that is connected to a signal.
 </div><h4>Syntax and Example</h4>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>setp &lt;pin/parameter-name&gt; &lt;value&gt;<br/>setp parport.0.pin-08-out TRUE
 </p></td></tr></table>
 <hr/>
 <h2 id="sets">sets</h2>
 <div class="indent">The command sets sets the value of a signal.
 </div><h4>Syntax and Example</h4>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>sets &lt;signal-name&gt; &lt;value&gt;<br/>net mysignal and2.0.in0 pyvcp.my-led<br/>sets mysignal 1
 </p></td></tr></table>
 <div class="indent">It is an error if:
@@ -84,7 +84,7 @@
 <h2 id="unlinkp">unlinkp</h2>
 <div class="indent">The command unlinkp unlinks a pin from the connected signal. If no signal was connected to the pin prior running the command, nothing happens. The unlinkp command is useful for troubleshooting.
 </div><h4>Syntax and Example</h4>
-<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #fff2cc; font-family: Courier; padding-left: 5px; padding-right: 5px;" valign="top">
+<table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>unlinkp &lt;pin-name&gt;<br/>unlinkp parport.0.pin-02-out
 </p></td></tr></table>
 
