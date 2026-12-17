@@ -5,7 +5,7 @@ installation, HAL files, Mesa card, diagnostics, …). It is not the starting pl
 for the general user — that is the
 [User Manual](https://rosetta.colvintools.com/Rosetta_User_Manual/).
 
-This manual is for the website only; unlike the User Manual and Gcode Library
+This manual is for the website only; unlike the User Manual and G-code Library
 (which live in the [Rosetta](https://github.com/RichColvin/Rosetta) repo and are
 installed on every Rosetta), it is not copied to the Raspberry Pi.
 

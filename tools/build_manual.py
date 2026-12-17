@@ -30,7 +30,7 @@
 #       Pages the contents page doesn't link get none.
 #   Running it twice changes nothing the second time. Standard library
 #   only. The same as the Rosetta repo's docs/build_manuals.py (User
-#   Manual and Gcode Library).
+#   Manual and G-code Library).
 #
 #   This manual has no software of its own to read a version from (it
 #   isn't shipped to the Pi - see the README), so its version line

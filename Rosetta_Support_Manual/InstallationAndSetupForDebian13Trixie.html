@@ -286,7 +286,7 @@ git clone https://github.com/RichColvin/Rosetta
 <p class="vspace">The rest of the install runs by itself.  It installs the programs listed in <a href="#ByHandInstall">3.3.3</a> and sets up the desktop and menus (see <a href="#3-6-Desktop-Icons-and-Applications-Menu">3.6</a>):
 </p><ul><li>the <strong><span class="rosetta">Rosetta</span></strong> and <strong>Gcode</strong> folder shortcuts, in the file manager's Places list and as two Turk's head launchers on the bottom panel,
 </li><li>the <strong><span class="rosetta">Rosetta</span></strong> menu under Applications,
-</li><li>the <strong><span class="rosetta">Rosetta</span></strong>, <strong><span class="rosetta">Rosetta</span> Settings</strong>, <strong><span class="rosetta">Rosetta</span> User Manual</strong> and <strong><span class="rosetta">Rosetta</span> Gcode Library</strong> icons on the desktop, and
+</li><li>the <strong><span class="rosetta">Rosetta</span></strong>, <strong><span class="rosetta">Rosetta</span> Settings</strong>, <strong><span class="rosetta">Rosetta</span> User Manual</strong> and <strong><span class="rosetta">Rosetta</span> G-code Library</strong> icons on the desktop, and
 </li><li><strong>Shut Down</strong>, at the bottom of the Applications menu and on the bottom panel.
 </li></ul><p class="vspace">Last, it <strong>checks the install</strong>.  Each check is listed as <strong>OK</strong>, <strong>WARN</strong> (works, but worth a look - e.g. no serial number) or <strong>FAIL</strong>.  The list is also saved in <em>~/Documents/Rosetta_Install_Check.txt</em>.  The base card can't answer yet (its jumper is moved next), so that is only a WARN for now.  If anything says FAIL, see <a href="#3-3-If-a-Script-Fails-Doing-It-by-Hand">3.3</a>.
 </p>
@@ -437,7 +437,7 @@ cp ~/linuxcnc/configs/Rosetta/Rosetta_Setup/axisrc .axisrc
 </p>
 <table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>cd ~/linuxcnc/configs/Rosetta <br class="clearboth"/>
-mkdir gcode
+mkdir G-code
 </p></td></tr></table>
 <p class="vspace"><span style="color: #191970;"> <strong>Copy the starting settings file into Documents</strong></span>
 </p>
@@ -533,7 +533,7 @@ sudo apt install chromium -y
 <table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>~/linuxcnc/configs/Rosetta/Rosetta_Setup/Rosetta_Add_GeoChuck_Designer.sh --force
 </p></td></tr></table>
-<p class="vspace"><span style="color: #191970;"> <strong>Add the User Manual and Gcode Library icons</strong></span>
+<p class="vspace"><span style="color: #191970;"> <strong>Add the User Manual and G-code Library icons</strong></span>
 </p>
 <table border="0" style="width: calc(100% - 40px); margin-left: 20px;"><tr><td style="width: 100%; background-color: #FFEE9C; font-family: 'Courier New', Courier, monospace; padding-left: 5px; padding-right: 5px;" valign="top">
 <p>~/linuxcnc/configs/Rosetta/Rosetta_Setup/Rosetta_Add_Manuals.sh --force
@@ -565,9 +565,9 @@ sudo apt install chromium -y
 <p>The automated install does this - nothing to do by hand.  (Until November 2026 it was done here with <strong>Create Launcher</strong> and MenuLibre.)  The install sets up:
 </p>
 <table style="width: calc(100% - 60px); margin-right: 10px; border-collapse: collapse; border: 0px solid darkgray; margin-left: 40px;"><tr><td style="width: 160px; background-color: #191970; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Desktop</span>
-</td><td style="background-color: #E6E6E6; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <strong><span class="rosetta">Rosetta</span></strong>, <strong><span class="rosetta">Rosetta</span> Settings</strong>, <strong><span class="rosetta">Rosetta</span> User Manual</strong> and <strong><span class="rosetta">Rosetta</span> Gcode Library</strong> - ready to use, with no &ldquo;Untrusted application launcher&rdquo; question the first time.
+</td><td style="background-color: #E6E6E6; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <strong><span class="rosetta">Rosetta</span></strong>, <strong><span class="rosetta">Rosetta</span> Settings</strong>, <strong><span class="rosetta">Rosetta</span> User Manual</strong> and <strong><span class="rosetta">Rosetta</span> G-code Library</strong> - ready to use, with no &ldquo;Untrusted application launcher&rdquo; question the first time.
 </td></tr><tr><td style="background-color: #191970; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Applications &gt; <span class="rosetta">Rosetta</span></span>
-</td><td style="background-color: #E6E6E6; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span class="rosetta">Rosetta</span>, <span class="rosetta">Rosetta</span> Settings, Back Up to USB, Update <span class="rosetta">Rosetta</span> (runs in a terminal window), Rosette Designer, Geometric Chuck Designer, <span class="rosetta">Rosetta</span> User Manual and <span class="rosetta">Rosetta</span> Gcode Library.  The <span class="rosetta">Rosetta</span> menu sits above <strong>Terminal Emulator</strong>.
+</td><td style="background-color: #E6E6E6; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span class="rosetta">Rosetta</span>, <span class="rosetta">Rosetta</span> Settings, Back Up to USB, Update <span class="rosetta">Rosetta</span> (runs in a terminal window), Rosette Designer, Geometric Chuck Designer, <span class="rosetta">Rosetta</span> User Manual and <span class="rosetta">Rosetta</span> G-code Library.  The <span class="rosetta">Rosetta</span> menu sits above <strong>Terminal Emulator</strong>.
 </td></tr><tr><td style="background-color: #191970; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Applications menu</span>
 </td><td style="background-color: #E6E6E6; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <strong>Shut Down</strong> at the bottom.  Mail Reader, Games, Multimedia, Office and Science are hidden.
 </td></tr><tr><td style="background-color: #191970; text-align: left; vertical-align: top; padding-left: 5px; padding-right: 5px; border-style: solid; border-color: black; border-width: thin;" valign="top"> <span style="color: white;"> Bottom panel</span>
