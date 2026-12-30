@@ -66,6 +66,12 @@
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> The <span class="rosetta">Rosetta</span> O/S version and date shown at the bottom of the main panel, e.g. <em>1.0 beta 1.1</em> and <em>23 October 2026</em>.
 </td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>reported_at</strong>
 </td><td style="padding: 4px; vertical-align: top;" valign="top"> When the machine sent the report, by the machine's own clock (local time).
+</td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>pi_...</strong> (Beta 1.8 and later)
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> The Raspberry Pi's temperature at the report, its highest since the previous report, and any undervoltage.  The tracker shows a temperature in orange from 75 °C and red from 82 °C.
+</td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>card_written_gb</strong>, <strong>card_size_gb</strong> and <strong>card_rewrites</strong>
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> The total ever written to the microSD card, its size, and how many times over that rewrites the whole card.  Orange from 100 times, red from 300.  The total starts again when a card is re-imaged or replaced.
+</td></tr><tr><td style="padding: 4px; vertical-align: top;" valign="top"> <strong>card_errors</strong> and <strong>card_last_error_at</strong>
+</td><td style="padding: 4px; vertical-align: top;" valign="top"> How many errors Linux has recorded on the card, and when it found the last one.  Any error is shown in red: ask the owner to run <strong>Back Up to USB</strong> right away, and plan to replace the card.  The count goes up each time Linux meets the same damage, so it is not the number of damaged files.  No errors doesn't prove a card is sound.
 </td></tr></table>
 <p class="vspace">Nothing else is sent - no owner name, no settings, no G-code.
 </p>
@@ -130,7 +136,7 @@
 </p>
 <hr/>
 <h1 id="Privacy">Privacy</h1>
-<p>The tracker holds no names or addresses - only the Pi's hardware ID, the serial number, the version and the date.  Matching a serial number to an owner is done from Colvin Tools' own build records, not here.  <strong>reb_reports.jsonl</strong> and <strong>.htpasswd</strong> can't be opened from a browser, and the Machine Tracker needs the password.
+<p>The tracker holds no names or addresses - only the Pi's hardware ID, the serial number, the version, the date, and the health figures for the Pi and its microSD card.  Matching a serial number to an owner is done from Colvin Tools' own build records, not here.  <strong>reb_reports.jsonl</strong> and <strong>.htpasswd</strong> can't be opened from a browser, and the Machine Tracker needs the password.
 </p>
 <table border="0" width="100%"><tr><td valign="top">  
 </td></tr></table>
